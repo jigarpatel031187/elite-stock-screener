@@ -1,6 +1,6 @@
 {
-"generated_at": "2026-12-05T18:24:16.743511+05:30",
-"trade_date": "2026-12-05",
+"generated_at": "2026-12-08T08:41:19.431022+05:30",
+"trade_date": "2026-12-08",
 "criteria": {
 "universe": "Nifty Midcap 150 + Smallcap 250 (primary) \u00b7 + Microcap 250 (radar only)",
 "hard_filters": [
@@ -36,14 +36,14 @@
 "data_honesty": "prices split/bonus-adjusted \u00b7 coverage penalty -2.0 x missing share \u00b7 promoter % display-only (yfinance field is not SEBI promoter category - verify NSE SHP) \u00b7 degraded runs refuse to publish \u00b7 attribution follows exits and counts unmatched names",
 "leaderboard": "manual ACE deep-dives only, entry bar 7.48, max 17"
 },
-"universe_size": 655,
-"scored": 645,
-"excluded_no_fundamentals": 3,
-"excluded_illiquid": 4,
-"excluded_low_coverage": 3,
+"universe_size": 652,
+"scored": 644,
+"excluded_no_fundamentals": 2,
+"excluded_illiquid": 5,
+"excluded_low_coverage": 1,
 "min_coverage": 0.6,
-"universe_source": "cache (2026-11-05)",
-"fundamentals_source": "yfinance statements (fresh)",
+"universe_source": "NSE index CSVs (fresh)",
+"fundamentals_source": "yfinance statements (cached, oldest 2026-12-05)",
 "framework_weights": {
 "buffett": 0.2,
 "jhunjhunwala": 0.15,
@@ -57,8 +57,8 @@
 "regime": {
 "universe_pe_median": 30.8,
 "nifty_above_200dma": true,
-"nifty_3m_pct": 7.5,
-"india_vix": 15.1,
+"nifty_3m_pct": 8.6,
+"india_vix": 15.0,
 "note": "valuation scored vs universe median PE; Nifty trend + India VIX shown as orthogonal context (fix #10)"
 },
 "attribution": {
@@ -69,69 +69,69 @@
 "status": "ok",
 "n": 643,
 "asof": "2026-11-04",
-"universe_median_ret_pct": 1.2,
+"universe_median_ret_pct": 1.8,
 "terminated_n": 0,
 "unmatched_n": 0,
 "by_grade": {
 "A-": {
 "n": 8,
-"median_ret_pct": 3.7
+"median_ret_pct": 3.3
 },
 "B": {
 "n": 59,
-"median_ret_pct": 1.8
+"median_ret_pct": 3.0
 },
 "B+": {
 "n": 43,
-"median_ret_pct": -0.1
+"median_ret_pct": 0.9
 },
 "B-": {
 "n": 88,
-"median_ret_pct": 2.4
+"median_ret_pct": 3.1
 },
 "C": {
 "n": 219,
-"median_ret_pct": 0.6
+"median_ret_pct": 0.9
 },
 "D": {
 "n": 151,
-"median_ret_pct": 1.3
+"median_ret_pct": 1.6
 },
 "F": {
 "n": 72,
-"median_ret_pct": 1.7
+"median_ret_pct": 2.0
 }
 },
 "framework_ic": {
-"buffett": 0.033,
-"jhunjhunwala": 0.033,
-"pabrai": -0.005,
-"kacholia": -0.046,
-"kedia": -0.073,
-"blackrock": 0.098,
-"vanguard": 0.085,
-"damani": -0.028
+"buffett": 0.045,
+"jhunjhunwala": 0.04,
+"pabrai": 0.014,
+"kacholia": -0.05,
+"kedia": -0.065,
+"blackrock": 0.109,
+"vanguard": 0.095,
+"damani": -0.023
 }
 },
 "3m": {
 "status": "ok",
 "n": 644,
 "asof": "2026-09-07",
-"universe_median_ret_pct": -6.9,
+"universe_median_ret_pct": -6.7,
 "terminated_n": 0,
 "unmatched_n": 0,
 "by_grade": {
 "A": {
 "n": 5,
-"median_ret_pct": 6.3
+"median_ret_pct": 4.6
 },
 "A-": {
 "n": 15,
-"median_ret_pct": -8.4
+"median_ret_pct": -3.0
 },
 "B": {
 "n": 77,
-"median_ret_pct": -4.8
+"median_ret_pct": -4.6
 },
 "B+": {
 "n": 49,
@@ -139,29 +139,29 @@
 },
 "B-": {
 "n": 113,
-"median_ret_pct": -6.9
+"median_ret_pct": -6.4
 },
 "C": {
 "n": 208,
-"median_ret_pct": -6.1
+"median_ret_pct": -6.0
 },
 "D": {
 "n": 129,
-"median_ret_pct": -8.3
+"median_ret_pct": -7.9
 },
 "F": {
 "n": 47,
-"median_ret_pct": -8.6
+"median_ret_pct": -8.7
 }
 },
 "framework_ic": {
-"buffett": 0.09,
-"jhunjhunwala": -0.028,
-"pabrai": 0.024,
-"kacholia": -0.0,
-"kedia": -0.102,
-"blackrock": 0.174,
-"vanguard": 0.131,
+"buffett": 0.092,
+"jhunjhunwala": -0.03,
+"pabrai": 0.025,
+"kacholia": -0.002,
+"kedia": -0.101,
+"blackrock": 0.176,
+"vanguard": 0.14,
 "damani": 0.024
 }
 },
@@ -203,7 +203,7 @@
 {
 "symbol": "SANDUMA",
 "name": "Sandur Manganese & Iron Ores Ltd.",
-"composite": 7.98,
+"composite": 7.97,
 "near_miss": "below 200DMA"
 },
 {
@@ -213,22 +213,28 @@
 "near_miss": "rev CAGR"
 },
 {
-"symbol": "GPPL",
-"name": "Gujarat Pipavav Port Ltd.",
-"composite": 7.86,
-"near_miss": "rev CAGR"
+"symbol": "SAGILITY",
+"name": "Sagility Ltd.",
+"composite": 7.85,
+"near_miss": "ROE"
 },
 {
 "symbol": "ENGINERSIN",
 "name": "Engineers India Ltd.",
-"composite": 7.83,
+"composite": 7.84,
 "near_miss": "rev CAGR"
 },
 {
-"symbol": "SAGILITY",
-"name": "Sagility Ltd.",
-"composite": 7.81,
-"near_miss": "ROE"
+"symbol": "GPPL",
+"name": "Gujarat Pipavav Port Ltd.",
+"composite": 7.82,
+"near_miss": "rev CAGR"
+},
+{
+"symbol": "KARURVYSYA",
+"name": "Karur Vysya Bank Ltd.",
+"composite": 7.82,
+"near_miss": "mcap > 25000cr"
 },
 {
 "symbol": "MARKSANS",
@@ -237,15 +243,9 @@
 "near_miss": "PAT CAGR"
 },
 {
-"symbol": "KARURVYSYA",
-"name": "Karur Vysya Bank Ltd.",
-"composite": 7.78,
-"near_miss": "mcap > 25000cr"
-},
-{
 "symbol": "ASTRAMICRO",
 "name": "Astra Microwave Products Ltd.",
-"composite": 7.74,
+"composite": 7.72,
 "near_miss": "rev CAGR"
 }
 ],
@@ -253,20 +253,20 @@
 "sector_concentration": {
 "counts": {
 "Industrials": 10,
-"Technology": 4,
+"Technology": 2,
 "Consumer Cyclical": 2,
 "Healthcare": 1,
 "Financial Services": 1
 },
 "warnings": [
-"Industrials: 10/18 names (56%) - exceeds 30% theme cap; this is one macro bet wearing 10 tickers"
+"Industrials: 10/16 names (62%) - exceeds 30% theme cap; this is one macro bet wearing 10 tickers"
 ]
 },
 "correlation_flags": [],
 "sizing_note": "inverse-volatility, capped 8%"
 },
 "tab": "multibagger",
-"count": 18,
+"count": 16,
 "stocks": [
 {
 "symbol": "ACE",
@@ -285,7 +285,7 @@
 "kacholia": 7.6,
 "kedia": 8.79,
 "blackrock": 8.77,
-"vanguard": 8.45,
+"vanguard": 8.46,
 "damani": 6.9
 },
 "framework_notes": {
@@ -313,7 +313,7 @@
 },
 "integrity": {
 "flags": [],
-"sessions": 247,
+"sessions": 246,
 "top3_vol_share": 0.54,
 "radar_ok": true
 },
@@ -335,20 +335,20 @@
 "dma200_dist_pct": 29.9,
 "dd_from_52wk": -2.7,
 "ret_6m_pct": 52.2,
-"turnover_cr": 66.15,
-"ann_vol_pct": 36.6,
-"rvol20": 0.32,
+"turnover_cr": 68.04,
+"ann_vol_pct": 36.5,
+"rvol20": 0.53,
 "swing_low_20": 1097.1,
 "swing_high_20": 1368.0,
-"atr14": 39.61
+"atr14": 39.86
 },
 "bear_case": [
 "No structural negatives surfaced from reported data - which itself deserves suspicion: the un-scorable risks (V1/V2/V4/V5/V6/V7 checklist) are exactly where clean screens die"
 ],
-"suggested_weight_pct": 6.3,
+"suggested_weight_pct": 6.9,
 "radar_age": {
 "first_seen": "2026-11-21",
-"runs": 12,
+"runs": 13,
 "stale": false
 }
 },
@@ -369,7 +369,7 @@
 "kacholia": 7.63,
 "kedia": 8.7,
 "blackrock": 8.72,
-"vanguard": 8.66,
+"vanguard": 8.7,
 "damani": 6.67
 },
 "framework_notes": {
@@ -397,7 +397,7 @@
 },
 "integrity": {
 "flags": [],
-"sessions": 246,
+"sessions": 245,
 "top3_vol_share": 0.45,
 "radar_ok": true
 },
@@ -419,20 +419,20 @@
 "dma200_dist_pct": 26.3,
 "dd_from_52wk": 0.0,
 "ret_6m_pct": 20.3,
-"turnover_cr": 38.05,
-"ann_vol_pct": 33.7,
-"rvol20": 0.43,
+"turnover_cr": 39.28,
+"ann_vol_pct": 33.2,
+"rvol20": 0.32,
 "swing_low_20": 1395.0,
 "swing_high_20": 1659.2,
-"atr14": 64.45
+"atr14": 61.48
 },
 "bear_case": [
 "PE 82.7 is 2.7x the current universe median (31) - priced for perfection in this regime"
 ],
-"suggested_weight_pct": 6.9,
+"suggested_weight_pct": 7.6,
 "radar_age": {
 "first_seen": "2026-11-07",
-"runs": 23,
+"runs": 24,
 "stale": false
 }
 },
@@ -440,8 +440,8 @@
 "symbol": "TDPOWERSYS",
 "name": "TD Power Systems Ltd.",
 "index": "smallcap250",
-"cmp": 684.2,
-"chg_pct": 1.11,
+"cmp": 682.25,
+"chg_pct": -0.29,
 "composite": 7.94,
 "grade": "B+",
 "coverage": 1.0,
@@ -449,7 +449,7 @@
 "frameworks": {
 "buffett": 9.07,
 "jhunjhunwala": 9.54,
-"pabrai": 6.41,
+"pabrai": 6.39,
 "kacholia": 8.8,
 "kedia": 8.25,
 "blackrock": 8.96,
@@ -481,8 +481,8 @@
 },
 "integrity": {
 "flags": [],
-"sessions": 247,
-"top3_vol_share": 0.48,
+"sessions": 246,
+"top3_vol_share": 0.49,
 "radar_ok": true
 },
 "fundamentals": {
@@ -500,24 +500,24 @@
 "technical": {
 "above_200dma": true,
 "above_50dma": false,
-"dma200_dist_pct": 12.5,
-"dd_from_52wk": -17.0,
-"ret_6m_pct": 3.4,
-"turnover_cr": 542.62,
-"ann_vol_pct": 57.2,
-"rvol20": 0.35,
+"dma200_dist_pct": 12.0,
+"dd_from_52wk": -17.3,
+"ret_6m_pct": 4.1,
+"turnover_cr": 534.23,
+"ann_vol_pct": 57.0,
+"rvol20": 0.29,
 "swing_low_20": 556.47,
-"swing_high_20": 732.83,
-"atr14": 29.22
+"swing_high_20": 693.8,
+"atr14": 28.79
 },
 "bear_case": [
 "Weakest lens: Damani scores just 3.0/10 (CFO/PAT conversion + margin + valuation)",
 "PE 60.9 is 2.0x the current universe median (31) - priced for perfection in this regime"
 ],
-"suggested_weight_pct": 4.0,
+"suggested_weight_pct": 4.4,
 "radar_age": {
 "first_seen": "2026-12-05",
-"runs": 1,
+"runs": 2,
 "stale": false
 }
 },
@@ -525,20 +525,20 @@
 "symbol": "CAMS",
 "name": "Computer Age Management Services Ltd.",
 "index": "smallcap250",
-"cmp": 734.6,
-"chg_pct": 1.75,
-"composite": 7.74,
+"cmp": 727.8,
+"chg_pct": -0.93,
+"composite": 7.73,
 "grade": "B+",
 "coverage": 1.0,
 "coverage_penalty": 0.0,
 "frameworks": {
 "buffett": 9.94,
 "jhunjhunwala": 6.44,
-"pabrai": 6.97,
+"pabrai": 6.9,
 "kacholia": 6.47,
 "kedia": 5.51,
 "blackrock": 8.99,
-"vanguard": 8.83,
+"vanguard": 8.84,
 "damani": 8.22
 },
 "framework_notes": {
@@ -566,8 +566,8 @@
 },
 "integrity": {
 "flags": [],
-"sessions": 247,
-"top3_vol_share": 0.28,
+"sessions": 246,
+"top3_vol_share": 0.29,
 "radar_ok": true
 },
 "fundamentals": {
@@ -585,40 +585,126 @@
 "technical": {
 "above_200dma": true,
 "above_50dma": true,
-"dma200_dist_pct": 1.0,
-"dd_from_52wk": -11.0,
-"ret_6m_pct": -2.0,
-"turnover_cr": 142.68,
-"ann_vol_pct": 31.4,
-"rvol20": 0.59,
+"dma200_dist_pct": 0.0,
+"dd_from_52wk": -11.9,
+"ret_6m_pct": -3.1,
+"turnover_cr": 136.74,
+"ann_vol_pct": 31.3,
+"rvol20": 0.24,
 "swing_low_20": 695.54,
 "swing_high_20": 772.0,
-"atr14": 22.89
+"atr14": 23.01
 },
 "bear_case": [
 "No structural negatives surfaced from reported data - which itself deserves suspicion: the un-scorable risks (V1/V2/V4/V5/V6/V7 checklist) are exactly where clean screens die"
 ],
-"suggested_weight_pct": 7.4,
+"suggested_weight_pct": 8.0,
 "radar_age": {
 "first_seen": "2026-12-05",
-"runs": 1,
+"runs": 2,
 "stale": false
 }
+},
+{
+"symbol": "BANCOINDIA",
+"name": "Banco Products (India) Ltd.",
+"index": "microcap250",
+"cmp": 700.35,
+"chg_pct": -0.33,
+"composite": 7.62,
+"grade": "B+",
+"coverage": 1.0,
+"coverage_penalty": 0.0,
+"frameworks": {
+"buffett": 8.35,
+"jhunjhunwala": 7.12,
+"pabrai": 8.17,
+"kacholia": 7.73,
+"kedia": 6.64,
+"blackrock": 8.08,
+"vanguard": 7.9,
+"damani": 6.16
+},
+"framework_notes": {
+"buffett": "ROE/margin/leverage/FCF quality",
+"jhunjhunwala": "earnings momentum vs valuation",
+"pabrai": "margin-of-safety / downside protection",
+"kacholia": "3y growth + operating leverage + size runway",
+"kedia": "size + growth runway (promoter % display-only, verify NSE SHP)",
+"blackrock": "liquidity / scale / quality stability",
+"vanguard": "profit consistency / low volatility",
+"damani": "CFO/PAT conversion + margin + valuation"
+},
+"vetoes_triggered": [],
+"veto_details": {
+"de_ratio": 0.36,
+"cfo_trend": "stable/rising"
+},
+"manual_veto_checklist": {
+"V1": "SEBI / ED / exchange action - verify on SEBI + NSE surveillance lists",
+"V2": "Promoter pledge > 50% - verify NSE shareholding pattern",
+"V4": "Qualified audit opinion - verify latest annual report",
+"V5": "Promoter stake drop > 10% in 12 months - verify shareholding history",
+"V6": "Related-party transactions - verify RPT disclosures in annual report; value siphoning via related entities destroys more Indian small/midcaps than pledges do",
+"V7": "Auditor change / resignation in last 24 months - verify NSE announcements; a resigning auditor is a fire alarm"
+},
+"integrity": {
+"flags": [
+"60% of 20d volume came from 3 sessions - volume concentration consistent with manufactured activity"
+],
+"sessions": 246,
+"top3_vol_share": 0.6,
+"radar_ok": true
+},
+"fundamentals": {
+"mcap_cr": 10041,
+"pe": 19.4,
+"roe_pct": 29.8,
+"op_margin_pct": 15.4,
+"de": 0.36,
+"rev_cagr3y_pct": 18.9,
+"pat_cagr3y_pct": 26.9,
+"promoter_pct": 70.0,
+"sector": "Consumer Cyclical",
+"latest_quarter": "2026-09-30"
+},
+"technical": {
+"above_200dma": true,
+"above_50dma": true,
+"dma200_dist_pct": 13.2,
+"dd_from_52wk": -1.5,
+"ret_6m_pct": 8.2,
+"turnover_cr": 31.06,
+"ann_vol_pct": 38.0,
+"rvol20": 0.19,
+"swing_low_20": 593.5,
+"swing_high_20": 731.55,
+"atr14": 25.22
+},
+"bear_case": [
+"Volume integrity: 60% of 20d volume came from 3 sessions - volume concentration consistent with manufactured activity"
+],
+"radar_age": {
+"first_seen": "2026-12-05",
+"runs": 3,
+"stale": false
+},
+"suggested_weight_pct": 6.6
 },
 {
 "symbol": "AEROFLEX",
 "name": "Aeroflex Industries Ltd.",
 "index": "microcap250",
-"cmp": 505.5,
-"chg_pct": -0.69,
-"composite": 7.59,
+"cmp": 488.6,
+"chg_pct": -3.34,
+"composite": 7.56,
 "grade": "B+",
 "coverage": 1.0,
 "coverage_penalty": 0.0,
 "frameworks": {
 "buffett": 6.83,
 "jhunjhunwala": 9.7,
-"pabrai": 6.72,
+"pabrai": 6.54,
 "kacholia": 7.4,
 "kedia": 9.59,
 "blackrock": 7.21,
@@ -650,8 +736,8 @@
 },
 "integrity": {
 "flags": [],
-"sessions": 247,
-"top3_vol_share": 0.36,
+"sessions": 246,
+"top3_vol_share": 0.34,
 "radar_ok": true
 },
 "fundamentals": {
@@ -669,109 +755,25 @@
 "technical": {
 "above_200dma": true,
 "above_50dma": false,
-"dma200_dist_pct": 22.6,
-"dd_from_52wk": -11.9,
-"ret_6m_pct": 15.2,
-"turnover_cr": 85.92,
-"ann_vol_pct": 65.6,
-"rvol20": 0.74,
+"dma200_dist_pct": 18.1,
+"dd_from_52wk": -14.8,
+"ret_6m_pct": 16.5,
+"turnover_cr": 78.37,
+"ann_vol_pct": 65.7,
+"rvol20": 0.51,
 "swing_low_20": 453.2,
-"swing_high_20": 584.95,
-"atr14": 17.15
+"swing_high_20": 519.4,
+"atr14": 17.3
 },
 "bear_case": [
 "PE 73.8 is 2.4x the current universe median (31) - priced for perfection in this regime"
 ],
 "radar_age": {
 "first_seen": "2026-11-07",
-"runs": 23,
+"runs": 24,
 "stale": false
 },
-"suggested_weight_pct": 3.5
-},
-{
-"symbol": "BANCOINDIA",
-"name": "Banco Products (India) Ltd.",
-"index": "microcap250",
-"cmp": 702.7,
-"chg_pct": 1.41,
-"composite": 7.59,
-"grade": "B+",
-"coverage": 1.0,
-"coverage_penalty": 0.0,
-"frameworks": {
-"buffett": 8.35,
-"jhunjhunwala": 7.12,
-"pabrai": 8.0,
-"kacholia": 7.73,
-"kedia": 6.64,
-"blackrock": 8.08,
-"vanguard": 7.86,
-"damani": 6.16
-},
-"framework_notes": {
-"buffett": "ROE/margin/leverage/FCF quality",
-"jhunjhunwala": "earnings momentum vs valuation",
-"pabrai": "margin-of-safety / downside protection",
-"kacholia": "3y growth + operating leverage + size runway",
-"kedia": "size + growth runway (promoter % display-only, verify NSE SHP)",
-"blackrock": "liquidity / scale / quality stability",
-"vanguard": "profit consistency / low volatility",
-"damani": "CFO/PAT conversion + margin + valuation"
-},
-"vetoes_triggered": [],
-"veto_details": {
-"de_ratio": 0.36,
-"cfo_trend": "stable/rising"
-},
-"manual_veto_checklist": {
-"V1": "SEBI / ED / exchange action - verify on SEBI + NSE surveillance lists",
-"V2": "Promoter pledge > 50% - verify NSE shareholding pattern",
-"V4": "Qualified audit opinion - verify latest annual report",
-"V5": "Promoter stake drop > 10% in 12 months - verify shareholding history",
-"V6": "Related-party transactions - verify RPT disclosures in annual report; value siphoning via related entities destroys more Indian small/midcaps than pledges do",
-"V7": "Auditor change / resignation in last 24 months - verify NSE announcements; a resigning auditor is a fire alarm"
-},
-"integrity": {
-"flags": [],
-"sessions": 247,
-"top3_vol_share": 0.6,
-"radar_ok": true
-},
-"fundamentals": {
-"mcap_cr": 10041,
-"pe": 19.4,
-"roe_pct": 29.8,
-"op_margin_pct": 15.4,
-"de": 0.36,
-"rev_cagr3y_pct": 18.9,
-"pat_cagr3y_pct": 26.9,
-"promoter_pct": 70.0,
-"sector": "Consumer Cyclical",
-"latest_quarter": "2026-09-30"
-},
-"technical": {
-"above_200dma": true,
-"above_50dma": true,
-"dma200_dist_pct": 13.6,
-"dd_from_52wk": -3.5,
-"ret_6m_pct": 8.0,
-"turnover_cr": 31.13,
-"ann_vol_pct": 38.5,
-"rvol20": 0.77,
-"swing_low_20": 593.5,
-"swing_high_20": 731.55,
-"atr14": 25.51
-},
-"bear_case": [
-"No structural negatives surfaced from reported data - which itself deserves suspicion: the un-scorable risks (V1/V2/V4/V5/V6/V7 checklist) are exactly where clean screens die"
-],
-"radar_age": {
-"first_seen": "2026-12-05",
-"runs": 2,
-"stale": false
-},
-"suggested_weight_pct": 6.0
+"suggested_weight_pct": 3.8
 },
 {
 "symbol": "KPIL",
@@ -789,8 +791,8 @@
 "pabrai": 7.31,
 "kacholia": 7.56,
 "kedia": 5.99,
-"blackrock": 7.28,
-"vanguard": 8.85,
+"blackrock": 7.3,
+"vanguard": 8.84,
 "damani": 6.19
 },
 "framework_notes": {
@@ -818,7 +820,7 @@
 },
 "integrity": {
 "flags": [],
-"sessions": 246,
+"sessions": 245,
 "top3_vol_share": 0.31,
 "radar_ok": true
 },
@@ -840,20 +842,20 @@
 "dma200_dist_pct": 2.0,
 "dd_from_52wk": -9.9,
 "ret_6m_pct": 2.5,
-"turnover_cr": 16.94,
-"ann_vol_pct": 29.8,
-"rvol20": 0.48,
+"turnover_cr": 17.12,
+"ann_vol_pct": 29.9,
+"rvol20": 0.58,
 "swing_low_20": 1277.3,
 "swing_high_20": 1399.9,
-"atr14": 36.19
+"atr14": 32.47
 },
 "bear_case": [
 "No structural negatives surfaced from reported data - which itself deserves suspicion: the un-scorable risks (V1/V2/V4/V5/V6/V7 checklist) are exactly where clean screens die"
 ],
-"suggested_weight_pct": 7.8,
+"suggested_weight_pct": 8.0,
 "radar_age": {
 "first_seen": "2026-11-14",
-"runs": 18,
+"runs": 19,
 "stale": false
 }
 },
@@ -861,16 +863,16 @@
 "symbol": "BALUFORGE",
 "name": "Balu Forge Industries Ltd.",
 "index": "microcap250",
-"cmp": 519.1,
-"chg_pct": -0.59,
-"composite": 7.08,
+"cmp": 512.35,
+"chg_pct": -1.3,
+"composite": 7.06,
 "grade": "B",
 "coverage": 1.0,
 "coverage_penalty": 0.0,
 "frameworks": {
 "buffett": 7.09,
 "jhunjhunwala": 6.84,
-"pabrai": 7.09,
+"pabrai": 6.99,
 "kacholia": 9.94,
 "kedia": 5.36,
 "blackrock": 7.13,
@@ -902,8 +904,8 @@
 },
 "integrity": {
 "flags": [],
-"sessions": 247,
-"top3_vol_share": 0.33,
+"sessions": 246,
+"top3_vol_share": 0.34,
 "radar_ok": true
 },
 "fundamentals": {
@@ -921,43 +923,43 @@
 "technical": {
 "above_200dma": true,
 "above_50dma": true,
-"dma200_dist_pct": 6.8,
-"dd_from_52wk": -20.5,
-"ret_6m_pct": 9.1,
-"turnover_cr": 45.84,
-"ann_vol_pct": 53.9,
-"rvol20": 0.58,
+"dma200_dist_pct": 5.4,
+"dd_from_52wk": -21.6,
+"ret_6m_pct": 6.9,
+"turnover_cr": 44.57,
+"ann_vol_pct": 53.8,
+"rvol20": 0.63,
 "swing_low_20": 488.0,
 "swing_high_20": 555.95,
-"atr14": 20.04
+"atr14": 17.34
 },
 "bear_case": [
 "Operating cash flow is DECLINING year-over-year while the score rests on reported profits"
 ],
 "radar_age": {
 "first_seen": "2026-11-28",
-"runs": 6,
+"runs": 7,
 "stale": false
 },
-"suggested_weight_pct": 4.3
+"suggested_weight_pct": 4.7
 },
 {
 "symbol": "POWERMECH",
 "name": "Power Mech Projects Ltd.",
 "index": "microcap250",
-"cmp": 2527.2,
-"chg_pct": 0.3,
-"composite": 6.77,
+"cmp": 2459.0,
+"chg_pct": -2.7,
+"composite": 6.74,
 "grade": "B-",
 "coverage": 1.0,
 "coverage_penalty": 0.0,
 "frameworks": {
 "buffett": 6.77,
 "jhunjhunwala": 5.83,
-"pabrai": 7.47,
+"pabrai": 7.28,
 "kacholia": 7.35,
 "kedia": 7.14,
-"blackrock": 5.88,
+"blackrock": 5.87,
 "vanguard": 7.69,
 "damani": 5.94
 },
@@ -986,8 +988,8 @@
 },
 "integrity": {
 "flags": [],
-"sessions": 246,
-"top3_vol_share": 0.48,
+"sessions": 245,
+"top3_vol_share": 0.49,
 "radar_ok": true
 },
 "fundamentals": {
@@ -1005,116 +1007,32 @@
 "technical": {
 "above_200dma": true,
 "above_50dma": true,
-"dma200_dist_pct": 5.6,
-"dd_from_52wk": -12.7,
-"ret_6m_pct": -3.7,
-"turnover_cr": 15.51,
+"dma200_dist_pct": 2.7,
+"dd_from_52wk": -15.0,
+"ret_6m_pct": -5.4,
+"turnover_cr": 15.38,
 "ann_vol_pct": 38.5,
-"rvol20": 3.63,
+"rvol20": 0.36,
 "swing_low_20": 2211.2,
 "swing_high_20": 2574.9,
-"atr14": 66.66
+"atr14": 68.74
 },
 "bear_case": [
 "No structural negatives surfaced from reported data - which itself deserves suspicion: the un-scorable risks (V1/V2/V4/V5/V6/V7 checklist) are exactly where clean screens die"
 ],
 "radar_age": {
 "first_seen": "2026-11-28",
-"runs": 7,
+"runs": 8,
 "stale": false
 },
-"suggested_weight_pct": 6.0
-},
-{
-"symbol": "CEMPRO",
-"name": "Cemindia Projects Ltd.",
-"index": "smallcap250",
-"cmp": 1281.6,
-"chg_pct": -0.46,
-"composite": 6.63,
-"grade": "B-",
-"coverage": 0.85,
-"coverage_penalty": 0.3,
-"frameworks": {
-"buffett": 7.47,
-"jhunjhunwala": null,
-"pabrai": 5.29,
-"kacholia": 8.7,
-"kedia": 6.35,
-"blackrock": 9.05,
-"vanguard": 6.78,
-"damani": 4.02
-},
-"framework_notes": {
-"buffett": "ROE/margin/leverage/FCF quality",
-"jhunjhunwala": "earnings momentum vs valuation",
-"pabrai": "margin-of-safety / downside protection",
-"kacholia": "3y growth + operating leverage + size runway",
-"kedia": "size + growth runway (promoter % display-only, verify NSE SHP)",
-"blackrock": "liquidity / scale / quality stability",
-"vanguard": "profit consistency / low volatility",
-"damani": "CFO/PAT conversion + margin + valuation"
-},
-"vetoes_triggered": [],
-"veto_details": {
-"de_ratio": 0.42,
-"cfo_trend": "stable/rising"
-},
-"manual_veto_checklist": {
-"V1": "SEBI / ED / exchange action - verify on SEBI + NSE surveillance lists",
-"V2": "Promoter pledge > 50% - verify NSE shareholding pattern",
-"V4": "Qualified audit opinion - verify latest annual report",
-"V5": "Promoter stake drop > 10% in 12 months - verify shareholding history",
-"V6": "Related-party transactions - verify RPT disclosures in annual report; value siphoning via related entities destroys more Indian small/midcaps than pledges do",
-"V7": "Auditor change / resignation in last 24 months - verify NSE announcements; a resigning auditor is a fire alarm"
-},
-"integrity": {
-"flags": [],
-"sessions": 247,
-"top3_vol_share": 0.42,
-"radar_ok": true
-},
-"fundamentals": {
-"mcap_cr": 23643,
-"pe": 35.3,
-"roe_pct": 26.7,
-"op_margin_pct": 8.9,
-"de": 0.42,
-"rev_cagr3y_pct": 25.5,
-"pat_cagr3y_pct": 68.8,
-"promoter_pct": 67.6,
-"sector": "Industrials",
-"latest_quarter": "2026-09-30"
-},
-"technical": {
-"above_200dma": true,
-"above_50dma": true,
-"dma200_dist_pct": 19.3,
-"dd_from_52wk": -21.8,
-"ret_6m_pct": 14.0,
-"turnover_cr": 51.92,
-"ann_vol_pct": 53.0,
-"rvol20": 0.51,
-"swing_low_20": 1239.6,
-"swing_high_20": 1457.2,
-"atr14": 57.93
-},
-"bear_case": [
-"Weakest lens: Damani scores just 4.0/10 (CFO/PAT conversion + margin + valuation)"
-],
-"radar_age": {
-"first_seen": "2026-12-05",
-"runs": 1,
-"stale": false
-},
-"suggested_weight_pct": 4.4
+"suggested_weight_pct": 6.6
 },
 {
 "symbol": "INOXINDIA",
 "name": "INOX India Ltd.",
 "index": "smallcap250",
-"cmp": 2310.2,
-"chg_pct": 3.11,
+"cmp": 2319.1,
+"chg_pct": 0.39,
 "composite": 6.61,
 "grade": "B-",
 "coverage": 1.0,
@@ -1154,7 +1072,7 @@
 },
 "integrity": {
 "flags": [],
-"sessions": 246,
+"sessions": 245,
 "top3_vol_share": 0.6,
 "radar_ok": true
 },
@@ -1173,15 +1091,15 @@
 "technical": {
 "above_200dma": true,
 "above_50dma": true,
-"dma200_dist_pct": 32.6,
+"dma200_dist_pct": 32.7,
 "dd_from_52wk": 0.0,
-"ret_6m_pct": 53.7,
-"turnover_cr": 90.6,
+"ret_6m_pct": 47.1,
+"turnover_cr": 90.75,
 "ann_vol_pct": 45.1,
-"rvol20": 1.96,
+"rvol20": 0.36,
 "swing_low_20": 1821.7,
 "swing_high_20": 2371.4,
-"atr14": 98.66
+"atr14": 96.09
 },
 "bear_case": [
 "Weakest lens: Damani scores just 2.9/10 (CFO/PAT conversion + margin + valuation)",
@@ -1190,25 +1108,109 @@
 ],
 "radar_age": {
 "first_seen": "2026-12-05",
+"runs": 3,
+"stale": false
+},
+"suggested_weight_pct": 5.6
+},
+{
+"symbol": "CEMPRO",
+"name": "Cemindia Projects Ltd.",
+"index": "smallcap250",
+"cmp": 1239.4,
+"chg_pct": -3.29,
+"composite": 6.6,
+"grade": "B-",
+"coverage": 0.85,
+"coverage_penalty": 0.3,
+"frameworks": {
+"buffett": 7.47,
+"jhunjhunwala": null,
+"pabrai": 5.07,
+"kacholia": 8.7,
+"kedia": 6.35,
+"blackrock": 9.05,
+"vanguard": 6.78,
+"damani": 4.02
+},
+"framework_notes": {
+"buffett": "ROE/margin/leverage/FCF quality",
+"jhunjhunwala": "earnings momentum vs valuation",
+"pabrai": "margin-of-safety / downside protection",
+"kacholia": "3y growth + operating leverage + size runway",
+"kedia": "size + growth runway (promoter % display-only, verify NSE SHP)",
+"blackrock": "liquidity / scale / quality stability",
+"vanguard": "profit consistency / low volatility",
+"damani": "CFO/PAT conversion + margin + valuation"
+},
+"vetoes_triggered": [],
+"veto_details": {
+"de_ratio": 0.42,
+"cfo_trend": "stable/rising"
+},
+"manual_veto_checklist": {
+"V1": "SEBI / ED / exchange action - verify on SEBI + NSE surveillance lists",
+"V2": "Promoter pledge > 50% - verify NSE shareholding pattern",
+"V4": "Qualified audit opinion - verify latest annual report",
+"V5": "Promoter stake drop > 10% in 12 months - verify shareholding history",
+"V6": "Related-party transactions - verify RPT disclosures in annual report; value siphoning via related entities destroys more Indian small/midcaps than pledges do",
+"V7": "Auditor change / resignation in last 24 months - verify NSE announcements; a resigning auditor is a fire alarm"
+},
+"integrity": {
+"flags": [],
+"sessions": 246,
+"top3_vol_share": 0.36,
+"radar_ok": true
+},
+"fundamentals": {
+"mcap_cr": 23643,
+"pe": 35.3,
+"roe_pct": 26.7,
+"op_margin_pct": 8.9,
+"de": 0.42,
+"rev_cagr3y_pct": 25.5,
+"pat_cagr3y_pct": 68.8,
+"promoter_pct": 67.6,
+"sector": "Industrials",
+"latest_quarter": "2026-09-30"
+},
+"technical": {
+"above_200dma": true,
+"above_50dma": false,
+"dma200_dist_pct": 15.1,
+"dd_from_52wk": -24.4,
+"ret_6m_pct": 11.7,
+"turnover_cr": 42.07,
+"ann_vol_pct": 53.1,
+"rvol20": 0.39,
+"swing_low_20": 1232.3,
+"swing_high_20": 1457.2,
+"atr14": 59.7
+},
+"bear_case": [
+"Weakest lens: Damani scores just 4.0/10 (CFO/PAT conversion + margin + valuation)"
+],
+"radar_age": {
+"first_seen": "2026-12-05",
 "runs": 2,
 "stale": false
 },
-"suggested_weight_pct": 5.1
+"suggested_weight_pct": 4.8
 },
 {
 "symbol": "AVALON",
 "name": "Avalon Technologies Ltd.",
 "index": "microcap250",
-"cmp": 1974.8,
-"chg_pct": -2.14,
-"composite": 6.51,
+"cmp": 2046.1,
+"chg_pct": 3.61,
+"composite": 6.54,
 "grade": "B-",
 "coverage": 1.0,
 "coverage_penalty": 0.0,
 "frameworks": {
 "buffett": 7.23,
 "jhunjhunwala": 8.34,
-"pabrai": 4.19,
+"pabrai": 4.42,
 "kacholia": 7.78,
 "kedia": 9.02,
 "blackrock": 7.5,
@@ -1240,7 +1242,7 @@
 },
 "integrity": {
 "flags": [],
-"sessions": 247,
+"sessions": 246,
 "top3_vol_share": 0.32,
 "radar_ok": true
 },
@@ -1259,15 +1261,15 @@
 "technical": {
 "above_200dma": true,
 "above_50dma": false,
-"dma200_dist_pct": 19.2,
-"dd_from_52wk": -22.2,
-"ret_6m_pct": 20.6,
-"turnover_cr": 80.98,
-"ann_vol_pct": 59.8,
-"rvol20": 0.55,
+"dma200_dist_pct": 23.2,
+"dd_from_52wk": -19.4,
+"ret_6m_pct": 27.3,
+"turnover_cr": 80.8,
+"ann_vol_pct": 59.9,
+"rvol20": 0.46,
 "swing_low_20": 1662.8,
 "swing_high_20": 2164.4,
-"atr14": 101.16
+"atr14": 92.04
 },
 "bear_case": [
 "Weakest lens: Damani scores just 1.5/10 (CFO/PAT conversion + margin + valuation)",
@@ -1275,180 +1277,10 @@
 ],
 "radar_age": {
 "first_seen": "2026-11-21",
-"runs": 12,
+"runs": 13,
 "stale": false
 },
-"suggested_weight_pct": 3.9
-},
-{
-"symbol": "UTLSOLAR",
-"name": "Fujiyama Power Systems Ltd.",
-"index": "microcap250",
-"cmp": 326.4,
-"chg_pct": 4.99,
-"composite": 6.49,
-"grade": "C",
-"coverage": 1.0,
-"coverage_penalty": 0.0,
-"frameworks": {
-"buffett": 6.43,
-"jhunjhunwala": 7.93,
-"pabrai": 4.09,
-"kacholia": 9.77,
-"kedia": 9.3,
-"blackrock": 6.47,
-"vanguard": 3.4,
-"damani": 2.59
-},
-"framework_notes": {
-"buffett": "ROE/margin/leverage/FCF quality",
-"jhunjhunwala": "earnings momentum vs valuation (high PAT growth but declining CFO - capped)",
-"pabrai": "margin-of-safety / downside protection",
-"kacholia": "3y growth + operating leverage + size runway",
-"kedia": "size + growth runway (promoter % display-only, verify NSE SHP)",
-"blackrock": "liquidity / scale / quality stability",
-"vanguard": "profit consistency / low volatility",
-"damani": "CFO/PAT conversion + margin + valuation"
-},
-"vetoes_triggered": [],
-"veto_details": {
-"de_ratio": 0.41,
-"cfo_trend": "declining"
-},
-"manual_veto_checklist": {
-"V1": "SEBI / ED / exchange action - verify on SEBI + NSE surveillance lists",
-"V2": "Promoter pledge > 50% - verify NSE shareholding pattern",
-"V4": "Qualified audit opinion - verify latest annual report",
-"V5": "Promoter stake drop > 10% in 12 months - verify shareholding history",
-"V6": "Related-party transactions - verify RPT disclosures in annual report; value siphoning via related entities destroys more Indian small/midcaps than pledges do",
-"V7": "Auditor change / resignation in last 24 months - verify NSE announcements; a resigning auditor is a fire alarm"
-},
-"integrity": {
-"flags": [],
-"sessions": 247,
-"top3_vol_share": 0.37,
-"radar_ok": true
-},
-"fundamentals": {
-"mcap_cr": 10031,
-"pe": 40.0,
-"roe_pct": 36.6,
-"op_margin_pct": 16.5,
-"de": 0.41,
-"rev_cagr3y_pct": 58.7,
-"pat_cagr3y_pct": 132.0,
-"promoter_pct": 87.7,
-"sector": "Technology",
-"latest_quarter": "2026-09-30"
-},
-"technical": {
-"above_200dma": true,
-"above_50dma": false,
-"dma200_dist_pct": 0.2,
-"dd_from_52wk": -32.6,
-"ret_6m_pct": -7.4,
-"turnover_cr": 16.14,
-"ann_vol_pct": 49.3,
-"rvol20": 2.74,
-"swing_low_20": 265.05,
-"swing_high_20": 405.0,
-"atr14": 18.39
-},
-"bear_case": [
-"Weakest lens: Damani scores just 2.6/10 (CFO/PAT conversion + margin + valuation)",
-"Operating cash flow is DECLINING year-over-year while the score rests on reported profits"
-],
-"radar_age": {
-"first_seen": "2026-12-05",
-"runs": 1,
-"stale": false
-},
-"suggested_weight_pct": 4.7
-},
-{
-"symbol": "EBGNG",
-"name": "GNG Electronics Ltd.",
-"index": "microcap250",
-"cmp": 521.25,
-"chg_pct": -0.65,
-"composite": 6.36,
-"grade": "C",
-"coverage": 1.0,
-"coverage_penalty": 0.0,
-"frameworks": {
-"buffett": 5.16,
-"jhunjhunwala": 7.77,
-"pabrai": 4.25,
-"kacholia": 9.96,
-"kedia": 9.66,
-"blackrock": 7.19,
-"vanguard": 3.33,
-"damani": 2.53
-},
-"framework_notes": {
-"buffett": "ROE/margin/leverage/FCF quality",
-"jhunjhunwala": "earnings momentum vs valuation (high PAT growth but declining CFO - capped)",
-"pabrai": "margin-of-safety / downside protection",
-"kacholia": "3y growth + operating leverage + size runway",
-"kedia": "size + growth runway (promoter % display-only, verify NSE SHP)",
-"blackrock": "liquidity / scale / quality stability",
-"vanguard": "profit consistency / low volatility",
-"damani": "CFO/PAT conversion + margin + valuation"
-},
-"vetoes_triggered": [],
-"veto_details": {
-"de_ratio": 0.59,
-"cfo_trend": "declining"
-},
-"manual_veto_checklist": {
-"V1": "SEBI / ED / exchange action - verify on SEBI + NSE surveillance lists",
-"V2": "Promoter pledge > 50% - verify NSE shareholding pattern",
-"V4": "Qualified audit opinion - verify latest annual report",
-"V5": "Promoter stake drop > 10% in 12 months - verify shareholding history",
-"V6": "Related-party transactions - verify RPT disclosures in annual report; value siphoning via related entities destroys more Indian small/midcaps than pledges do",
-"V7": "Auditor change / resignation in last 24 months - verify NSE announcements; a resigning auditor is a fire alarm"
-},
-"integrity": {
-"flags": [],
-"sessions": 246,
-"top3_vol_share": 0.49,
-"radar_ok": true
-},
-"fundamentals": {
-"mcap_cr": 5917,
-"pe": 36.6,
-"roe_pct": 21.8,
-"op_margin_pct": 11.4,
-"de": 0.59,
-"rev_cagr3y_pct": 43.1,
-"pat_cagr3y_pct": 59.7,
-"promoter_pct": 76.3,
-"sector": "Technology",
-"latest_quarter": "2026-09-30"
-},
-"technical": {
-"above_200dma": true,
-"above_50dma": false,
-"dma200_dist_pct": 0.1,
-"dd_from_52wk": -28.7,
-"ret_6m_pct": 16.5,
-"turnover_cr": 47.2,
-"ann_vol_pct": 59.8,
-"rvol20": 0.19,
-"swing_low_20": 460.7,
-"swing_high_20": 750.0,
-"atr14": 25.21
-},
-"bear_case": [
-"Weakest lens: Damani scores just 2.5/10 (CFO/PAT conversion + margin + valuation)",
-"Operating cash flow is DECLINING year-over-year while the score rests on reported profits"
-],
-"radar_age": {
-"first_seen": "2026-11-28",
-"runs": 6,
-"stale": false
-},
-"suggested_weight_pct": 3.9
+"suggested_weight_pct": 4.2
 },
 {
 "symbol": "CHOICEIN",
@@ -1495,8 +1327,8 @@
 },
 "integrity": {
 "flags": [],
-"sessions": 247,
-"top3_vol_share": 0.34,
+"sessions": 246,
+"top3_vol_share": 0.35,
 "radar_ok": true
 },
 "fundamentals": {
@@ -1517,12 +1349,12 @@
 "dma200_dist_pct": 5.5,
 "dd_from_52wk": -9.2,
 "ret_6m_pct": 15.0,
-"turnover_cr": 46.0,
+"turnover_cr": 46.16,
 "ann_vol_pct": 32.4,
-"rvol20": 1.76,
+"rvol20": 0.62,
 "swing_low_20": 709.5,
 "swing_high_20": 785.0,
-"atr14": 16.32
+"atr14": 16.66
 },
 "bear_case": [
 "Weakest lens: Damani scores just 3.3/10 (CFO/PAT conversion + margin + valuation)",
@@ -1530,10 +1362,10 @@
 ],
 "radar_age": {
 "first_seen": "2026-11-25",
-"runs": 10,
+"runs": 11,
 "stale": false
 },
-"suggested_weight_pct": 7.1
+"suggested_weight_pct": 7.8
 },
 {
 "symbol": "PRECWIRE",
@@ -1551,7 +1383,7 @@
 "pabrai": 5.17,
 "kacholia": 8.99,
 "kedia": 7.99,
-"blackrock": 6.56,
+"blackrock": 6.57,
 "vanguard": 6.18,
 "damani": 4.55
 },
@@ -1580,7 +1412,7 @@
 },
 "integrity": {
 "flags": [],
-"sessions": 247,
+"sessions": 246,
 "top3_vol_share": 0.5,
 "radar_ok": true
 },
@@ -1602,22 +1434,22 @@
 "dma200_dist_pct": 5.2,
 "dd_from_52wk": -19.3,
 "ret_6m_pct": -3.2,
-"turnover_cr": 19.08,
-"ann_vol_pct": 59.8,
-"rvol20": 7.11,
+"turnover_cr": 19.18,
+"ann_vol_pct": 60.0,
+"rvol20": 0.76,
 "swing_low_20": 365.5,
 "swing_high_20": 447.06,
-"atr14": 15.81
+"atr14": 15.96
 },
 "bear_case": [
 "Weakest lens: Damani scores just 4.5/10 (CFO/PAT conversion + margin + valuation)"
 ],
 "radar_age": {
 "first_seen": "2026-12-05",
-"runs": 1,
+"runs": 2,
 "stale": false
 },
-"suggested_weight_pct": 3.9
+"suggested_weight_pct": 4.2
 },
 {
 "symbol": "DOMS",
@@ -1625,7 +1457,7 @@
 "index": "smallcap250",
 "cmp": 2258.1,
 "chg_pct": 2.12,
-"composite": 5.8,
+"composite": 5.79,
 "grade": "C",
 "coverage": 1.0,
 "coverage_penalty": 0.0,
@@ -1635,8 +1467,8 @@
 "pabrai": 5.13,
 "kacholia": 8.59,
 "kedia": 4.27,
-"blackrock": 6.12,
-"vanguard": 9.12,
+"blackrock": 6.03,
+"vanguard": 9.11,
 "damani": 3.99
 },
 "framework_notes": {
@@ -1664,8 +1496,8 @@
 },
 "integrity": {
 "flags": [],
-"sessions": 247,
-"top3_vol_share": 0.4,
+"sessions": 246,
+"top3_vol_share": 0.41,
 "radar_ok": true
 },
 "fundamentals": {
@@ -1686,12 +1518,12 @@
 "dma200_dist_pct": 2.3,
 "dd_from_52wk": -15.4,
 "ret_6m_pct": 6.6,
-"turnover_cr": 11.68,
-"ann_vol_pct": 27.3,
-"rvol20": 0.41,
-"swing_low_20": 1997.2,
+"turnover_cr": 10.82,
+"ann_vol_pct": 27.4,
+"rvol20": 1.43,
+"swing_low_20": 2000.0,
 "swing_high_20": 2345.9,
-"atr14": 74.92
+"atr14": 78.39
 },
 "bear_case": [
 "Weakest lens: Damani scores just 4.0/10 (CFO/PAT conversion + margin + valuation)",
@@ -1699,7 +1531,7 @@
 ],
 "radar_age": {
 "first_seen": "2026-11-27",
-"runs": 8,
+"runs": 9,
 "stale": false
 },
 "suggested_weight_pct": 8.0
@@ -1710,7 +1542,7 @@
 "index": "smallcap250",
 "cmp": 1501.4,
 "chg_pct": -2.26,
-"composite": 5.42,
+"composite": 5.41,
 "grade": "D",
 "coverage": 1.0,
 "coverage_penalty": 0.0,
@@ -1720,7 +1552,7 @@
 "pabrai": 5.81,
 "kacholia": 6.51,
 "kedia": 7.16,
-"blackrock": 6.4,
+"blackrock": 6.34,
 "vanguard": 5.43,
 "damani": 1.35
 },
@@ -1749,7 +1581,7 @@
 },
 "integrity": {
 "flags": [],
-"sessions": 247,
+"sessions": 246,
 "top3_vol_share": 0.27,
 "radar_ok": true
 },
@@ -1771,12 +1603,12 @@
 "dma200_dist_pct": 4.3,
 "dd_from_52wk": -14.0,
 "ret_6m_pct": 22.9,
-"turnover_cr": 12.55,
+"turnover_cr": 12.0,
 "ann_vol_pct": 35.9,
-"rvol20": 1.35,
+"rvol20": 0.28,
 "swing_low_20": 1461.5,
 "swing_high_20": 1634.9,
-"atr14": 52.57
+"atr14": 51.99
 },
 "bear_case": [
 "Weakest lens: Damani scores just 1.4/10 (CFO/PAT conversion + margin + valuation)",
@@ -1786,10 +1618,10 @@
 ],
 "radar_age": {
 "first_seen": "2026-11-07",
-"runs": 23,
+"runs": 24,
 "stale": false
 },
-"suggested_weight_pct": 6.4
+"suggested_weight_pct": 7.0
 }
 ]
 }
