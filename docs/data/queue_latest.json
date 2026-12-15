@@ -1,6 +1,6 @@
 {
-"generated_at": "2026-12-13T00:44:52.250373+05:30",
-"trade_date": "2026-12-13",
+"generated_at": "2026-12-15T16:29:32.298396+05:30",
+"trade_date": "2026-12-15",
 "criteria": {
 "universe": "Nifty Midcap 150 + Smallcap 250 (primary) \u00b7 + Microcap 250 (radar only)",
 "hard_filters": [
@@ -37,13 +37,13 @@
 "leaderboard": "manual ACE deep-dives only, entry bar 7.48, max 17"
 },
 "universe_size": 652,
-"scored": 644,
+"scored": 645,
 "excluded_no_fundamentals": 2,
-"excluded_illiquid": 5,
+"excluded_illiquid": 4,
 "excluded_low_coverage": 1,
 "min_coverage": 0.6,
 "universe_source": "cache (2026-12-08)",
-"fundamentals_source": "yfinance statements (fresh)",
+"fundamentals_source": "yfinance statements (cached, oldest 2026-12-12)",
 "framework_weights": {
 "buffett": 0.2,
 "jhunjhunwala": 0.15,
@@ -57,116 +57,112 @@
 "regime": {
 "universe_pe_median": 30.9,
 "nifty_above_200dma": true,
-"nifty_3m_pct": 10.6,
-"india_vix": 14.9,
+"nifty_3m_pct": 10.7,
+"india_vix": 14.2,
 "note": "valuation scored vs universe median PE; Nifty trend + India VIX shown as orthogonal context (fix #10)"
 },
 "attribution": {
 "status": "ok",
-"sessions_logged": 119,
+"sessions_logged": 120,
 "horizons": {
 "1m": {
 "status": "ok",
-"n": 647,
-"asof": "2026-11-11",
-"universe_median_ret_pct": -1.5,
+"n": 646,
+"asof": "2026-11-13",
+"universe_median_ret_pct": -2.5,
 "terminated_n": 0,
 "unmatched_n": 0,
 "by_grade": {
 "A-": {
-"n": 6,
-"median_ret_pct": -0.8
+"n": 7,
+"median_ret_pct": -4.1
 },
 "B": {
 "n": 59,
-"median_ret_pct": -1.1
+"median_ret_pct": -2.0
 },
 "B+": {
 "n": 47,
-"median_ret_pct": -1.9
+"median_ret_pct": -3.1
 },
 "B-": {
-"n": 94,
-"median_ret_pct": -1.1
+"n": 100,
+"median_ret_pct": -1.7
 },
 "C": {
-"n": 212,
-"median_ret_pct": -0.8
+"n": 208,
+"median_ret_pct": -1.3
 },
 "D": {
 "n": 152,
-"median_ret_pct": -2.0
+"median_ret_pct": -3.3
 },
 "F": {
-"n": 75,
-"median_ret_pct": -3.9
+"n": 71,
+"median_ret_pct": -3.0
 }
 },
 "framework_ic": {
-"buffett": 0.06,
-"jhunjhunwala": 0.071,
-"pabrai": 0.024,
-"kacholia": -0.02,
-"kedia": -0.061,
-"blackrock": 0.117,
-"vanguard": 0.086,
-"damani": -0.064
+"buffett": 0.049,
+"jhunjhunwala": 0.031,
+"pabrai": -0.013,
+"kacholia": -0.034,
+"kedia": -0.105,
+"blackrock": 0.143,
+"vanguard": 0.147,
+"damani": -0.046
 }
 },
 "3m": {
 "status": "ok",
 "n": 647,
-"asof": "2026-09-12",
-"universe_median_ret_pct": -3.5,
+"asof": "2026-09-15",
+"universe_median_ret_pct": -3.6,
 "terminated_n": 0,
 "unmatched_n": 0,
 "by_grade": {
-"A": {
-"n": 5,
-"median_ret_pct": 7.0
-},
 "A-": {
-"n": 14,
-"median_ret_pct": -7.5
+"n": 11,
+"median_ret_pct": -8.2
 },
 "B": {
-"n": 75,
-"median_ret_pct": -5.7
+"n": 70,
+"median_ret_pct": -5.0
 },
 "B+": {
 "n": 44,
-"median_ret_pct": -5.9
+"median_ret_pct": -7.1
 },
 "B-": {
-"n": 113,
-"median_ret_pct": -1.1
+"n": 115,
+"median_ret_pct": -1.3
 },
 "C": {
-"n": 213,
-"median_ret_pct": -3.4
+"n": 220,
+"median_ret_pct": -3.3
 },
 "D": {
-"n": 131,
-"median_ret_pct": -3.5
+"n": 128,
+"median_ret_pct": -5.8
 },
 "F": {
-"n": 51,
-"median_ret_pct": -7.1
+"n": 54,
+"median_ret_pct": -7.9
 }
 },
 "framework_ic": {
-"buffett": 0.067,
-"jhunjhunwala": -0.016,
-"pabrai": 0.027,
-"kacholia": 0.012,
+"buffett": 0.06,
+"jhunjhunwala": -0.007,
+"pabrai": 0.018,
+"kacholia": 0.003,
 "kedia": -0.075,
-"blackrock": 0.171,
-"vanguard": 0.131,
-"damani": 0.002
+"blackrock": 0.19,
+"vanguard": 0.148,
+"damani": -0.01
 }
 },
 "6m": {
-"status": "insufficient history (119/127 sessions)"
+"status": "insufficient history (120/127 sessions)"
 }
 },
 "method": "both return endpoints from this run's split-adjusted series; delisted/exited names measured to last trade (terminated); unmatched names counted, never silently dropped"
@@ -176,22 +172,23 @@
 "tab": "queue",
 "lane1_volume_confirmed": [
 {
-"symbol": "VIJAYA",
-"name": "Vijaya Diagnostic Centre Ltd.",
+"symbol": "LALPATHLAB",
+"name": "Dr. Lal Path Labs Ltd.",
 "index": "smallcap250",
-"composite": 8.0,
-"grade": "A-",
-"cmp": 1611.6,
-"chg_pct": 1.9,
-"rvol20": 1.55,
+"composite": 7.7,
+"grade": "B+",
+"cmp": 2042.4,
+"chg_pct": 2.14,
+"rvol20": 1.98,
 "integrity_flags": [],
 "bear_case": [
-"PE 81.8 is 2.6x the current universe median (31) - priced for perfection in this regime"
+"PE 57.4 is 1.9x the current universe median (31) - priced for perfection in this regime",
+"Only 73% framework coverage - jhunjhunwala, kedia could not be scored; the composite flatters what the data cannot see"
 ],
 "sector": "Healthcare",
 "ace_worksheet": {
-"generated_for": "VIJAYA",
-"name": "Vijaya Diagnostic Centre Ltd.",
+"generated_for": "LALPATHLAB",
+"name": "Dr. Lal Path Labs Ltd.",
 "mode": "AUTO-DRAFTED PREP - not a decision. Fill MANUAL fields, then set your own ace_score/grade/verdict in leaderboard.json.",
 "sections": [
 {
@@ -201,7 +198,7 @@
 "data": {
 "sector": "Healthcare",
 "index": "smallcap250",
-"mcap_cr": 16636,
+"mcap_cr": 33442,
 "latest_quarter": "2026-09-30"
 }
 },
@@ -210,12 +207,12 @@
 "title": "Financial snapshot",
 "status": "AUTO",
 "data": {
-"pe": 81.8,
-"roe_pct": 21.2,
-"op_margin_pct": 32.1,
-"de": 0.44,
-"rev_cagr3y_pct": 21.0,
-"pat_cagr3y_pct": 26.9
+"pe": 57.4,
+"roe_pct": 22.6,
+"op_margin_pct": 23.8,
+"de": 0.08,
+"rev_cagr3y_pct": 11.1,
+"pat_cagr3y_pct": 28.3
 }
 },
 {
@@ -223,19 +220,19 @@
 "title": "8-framework ACE scorecard",
 "status": "AUTO",
 "data": {
-"composite": 8.0,
-"grade": "A-",
-"coverage": 1.0,
-"coverage_penalty": 0.0,
+"composite": 7.7,
+"grade": "B+",
+"coverage": 0.73,
+"coverage_penalty": 0.54,
 "frameworks": {
-"buffett": 8.97,
-"jhunjhunwala": 8.32,
-"pabrai": 5.54,
-"kacholia": 7.64,
-"kedia": 8.72,
-"blackrock": 8.7,
-"vanguard": 8.7,
-"damani": 6.67
+"buffett": 9.45,
+"jhunjhunwala": null,
+"pabrai": 7.36,
+"kacholia": 5.98,
+"kedia": null,
+"blackrock": 10.0,
+"vanguard": 8.99,
+"damani": 6.93
 },
 "notes": {
 "buffett": "ROE/margin/leverage/FCF quality",
@@ -255,7 +252,7 @@
 "status": "PARTIAL-AUTO",
 "data": {
 "V3_automated": {
-"de_ratio": 0.44,
+"de_ratio": 0.08,
 "cfo_trend": "stable/rising"
 },
 "triggered": [],
@@ -275,13 +272,13 @@
 "title": "Technical structure",
 "status": "AUTO",
 "data": {
-"cmp": 1611.6,
+"cmp": 2042.4,
 "above_200dma": true,
-"dma200_dist_pct": 23.2,
-"dd_from_52wk": -1.7,
-"ret_6m_pct": 26.2,
-"rvol20": 1.55,
-"turnover_cr": 38.16,
+"dma200_dist_pct": 18.9,
+"dd_from_52wk": -0.2,
+"ret_6m_pct": 27.3,
+"rvol20": 1.98,
+"turnover_cr": 70.99,
 "volume_integrity_flags": []
 }
 },
@@ -294,9 +291,16 @@
 {
 "symbol": "LUPIN",
 "grade": "A-",
-"composite": 8.0,
+"composite": 8.01,
 "pe": 18.3,
 "roe_pct": 23.9
+},
+{
+"symbol": "VIJAYA",
+"grade": "B+",
+"composite": 7.98,
+"pe": 81.8,
+"roe_pct": 21.2
 },
 {
 "symbol": "PGHL",
@@ -308,7 +312,7 @@
 {
 "symbol": "GLAXO",
 "grade": "B+",
-"composite": 7.85,
+"composite": 7.84,
 "pe": 42.8,
 "roe_pct": 63.9
 },
@@ -318,13 +322,6 @@
 "composite": 7.81,
 "pe": 20.3,
 "roe_pct": 10.7
-},
-{
-"symbol": "MARKSANS",
-"grade": "B+",
-"composite": 7.8,
-"pe": 23.7,
-"roe_pct": 18.6
 }
 ]
 }
@@ -335,7 +332,8 @@
 "status": "AUTO",
 "data": {
 "bullets": [
-"PE 81.8 is 2.6x the current universe median (31) - priced for perfection in this regime"
+"PE 57.4 is 1.9x the current universe median (31) - priced for perfection in this regime",
+"Only 73% framework coverage - jhunjhunwala, kedia could not be scored; the composite flatters what the data cannot see"
 ]
 }
 },
@@ -345,12 +343,12 @@
 "status": "MANUAL",
 "data": {
 "queries": [
-"\"Vijaya Diagnostic Centre Ltd.\" promoter pledge shareholding pattern 2026",
-"\"Vijaya Diagnostic Centre Ltd.\" SEBI NSE BSE surveillance action order",
-"\"Vijaya Diagnostic Centre Ltd.\" related party transactions annual report",
-"\"Vijaya Diagnostic Centre Ltd.\" auditor resignation qualified opinion",
-"\"Vijaya Diagnostic Centre Ltd.\" management commentary concall latest quarter",
-"\"VIJAYA\" NSE stock news multibagger analysis 2026"
+"\"Dr. Lal Path Labs Ltd.\" promoter pledge shareholding pattern 2026",
+"\"Dr. Lal Path Labs Ltd.\" SEBI NSE BSE surveillance action order",
+"\"Dr. Lal Path Labs Ltd.\" related party transactions annual report",
+"\"Dr. Lal Path Labs Ltd.\" auditor resignation qualified opinion",
+"\"Dr. Lal Path Labs Ltd.\" management commentary concall latest quarter",
+"\"LALPATHLAB\" NSE stock news multibagger analysis 2026"
 ],
 "instruction": "Run these 6 searches; log findings before scoring moat/management/governance below.",
 "ai_research": {
@@ -381,13 +379,13 @@
 "status": "PARTIAL-AUTO",
 "data": {
 "technical_reference": {
-"cmp": 1611.6,
-"recent_swing_low_20d": 1395.0,
-"recent_swing_high_20d": 1663.2,
-"atr14": 56.11,
-"illustrative_stop_ref": 1338.89,
-"illustrative_target_ref": 1663.2,
-"illustrative_rr": 0.19,
+"cmp": 2042.4,
+"recent_swing_low_20d": 1940.0,
+"recent_swing_high_20d": 2076.9,
+"atr14": 54.39,
+"illustrative_stop_ref": 1885.61,
+"illustrative_target_ref": 2076.9,
+"illustrative_rr": 0.22,
 "note": "Reference levels from price structure only (20-session swing low/high, ATR). NOT a recommendation - no position size, no entry timing, no directional call. Your own trade plan (entry zone, actual stop, target, theme tag) still goes in the fields below."
 },
 "entry_zone": null,
@@ -413,23 +411,24 @@
 }
 },
 {
-"symbol": "MSUMI",
-"name": "Motherson Sumi Wiring India Ltd.",
+"symbol": "CUPID",
+"name": "Cupid Ltd.",
 "index": "smallcap250",
-"composite": 7.34,
-"grade": "B",
-"cmp": 41.12,
-"chg_pct": 2.19,
-"rvol20": 1.69,
+"composite": 7.52,
+"grade": "B+",
+"cmp": 442.25,
+"chg_pct": 1.03,
+"rvol20": 2.66,
 "integrity_flags": [],
 "bear_case": [
-"Weakest lens: Kacholia scores just 4.0/10 (3y growth + operating leverage + size runway)",
-"PAT compounding slower than revenue - margins are being given up to buy growth"
+"Weakest lens: Damani scores just 3.4/10 (CFO/PAT conversion + margin + valuation)",
+"PE 372.5 is 12.1x the current universe median (31) - priced for perfection in this regime",
+"98% above its 200 DMA - buying here is paying for a move that already happened"
 ],
-"sector": "Consumer Cyclical",
+"sector": "Consumer Defensive",
 "ace_worksheet": {
-"generated_for": "MSUMI",
-"name": "Motherson Sumi Wiring India Ltd.",
+"generated_for": "CUPID",
+"name": "Cupid Ltd.",
 "mode": "AUTO-DRAFTED PREP - not a decision. Fill MANUAL fields, then set your own ace_score/grade/verdict in leaderboard.json.",
 "sections": [
 {
@@ -437,10 +436,10 @@
 "title": "Company overview",
 "status": "AUTO",
 "data": {
-"sector": "Consumer Cyclical",
+"sector": "Consumer Defensive",
 "index": "smallcap250",
-"mcap_cr": 27409,
-"latest_quarter": "2026-09-30"
+"mcap_cr": 62614,
+"latest_quarter": "2026-06-30"
 }
 },
 {
@@ -448,12 +447,12 @@
 "title": "Financial snapshot",
 "status": "AUTO",
 "data": {
-"pe": 39.7,
-"roe_pct": 34.4,
-"op_margin_pct": 6.7,
-"de": 0.11,
-"rev_cagr3y_pct": 17.6,
-"pat_cagr3y_pct": 8.7
+"pe": 372.5,
+"roe_pct": 35.9,
+"op_margin_pct": 32.7,
+"de": 0.13,
+"rev_cagr3y_pct": 31.2,
+"pat_cagr3y_pct": 50.8
 }
 },
 {
@@ -461,19 +460,19 @@
 "title": "8-framework ACE scorecard",
 "status": "AUTO",
 "data": {
-"composite": 7.34,
-"grade": "B",
+"composite": 7.52,
+"grade": "B+",
 "coverage": 1.0,
 "coverage_penalty": 0.0,
 "frameworks": {
-"buffett": 7.58,
-"jhunjhunwala": 9.21,
-"pabrai": 5.84,
-"kacholia": 4.01,
-"kedia": 7.77,
-"blackrock": 9.78,
-"vanguard": 8.8,
-"damani": 5.11
+"buffett": 9.84,
+"jhunjhunwala": 7.87,
+"pabrai": 6.92,
+"kacholia": 7.5,
+"kedia": 6.67,
+"blackrock": 10.0,
+"vanguard": 5.0,
+"damani": 3.44
 },
 "notes": {
 "buffett": "ROE/margin/leverage/FCF quality",
@@ -493,7 +492,7 @@
 "status": "PARTIAL-AUTO",
 "data": {
 "V3_automated": {
-"de_ratio": 0.11,
+"de_ratio": 0.13,
 "cfo_trend": "stable/rising"
 },
 "triggered": [],
@@ -513,13 +512,13 @@
 "title": "Technical structure",
 "status": "AUTO",
 "data": {
-"cmp": 41.12,
+"cmp": 442.25,
 "above_200dma": true,
-"dma200_dist_pct": 6.5,
-"dd_from_52wk": -19.9,
-"ret_6m_pct": 14.7,
-"rvol20": 1.69,
-"turnover_cr": 39.08,
+"dma200_dist_pct": 97.7,
+"dd_from_52wk": -5.9,
+"ret_6m_pct": 168.3,
+"rvol20": 2.66,
+"turnover_cr": 640.64,
 "volume_integrity_flags": []
 }
 },
@@ -530,39 +529,39 @@
 "data": {
 "peers": [
 {
-"symbol": "SJS",
-"grade": "A-",
-"composite": 8.27,
-"pe": 30.5,
-"roe_pct": 25.7
+"symbol": "COLPAL",
+"grade": "B",
+"composite": 7.49,
+"pe": 34.5,
+"roe_pct": 85.1
 },
 {
-"symbol": "HEROMOTOCO",
-"grade": "A-",
-"composite": 8.0,
-"pe": 18.4,
-"roe_pct": 26.9
+"symbol": "MANORAMA",
+"grade": "B",
+"composite": 7.47,
+"pe": 40.3,
+"roe_pct": 30.1
 },
 {
-"symbol": "INDIAMART",
-"grade": "B+",
-"composite": 7.77,
-"pe": 18.2,
-"roe_pct": 22.5
+"symbol": "HONASA",
+"grade": "B",
+"composite": 7.43,
+"pe": 61.7,
+"roe_pct": 20.6
 },
 {
-"symbol": "JAMNAAUTO",
-"grade": "B+",
-"composite": 7.77,
-"pe": 19.8,
-"roe_pct": 22.5
+"symbol": "BAJAJCON",
+"grade": "B",
+"composite": 7.4,
+"pe": 19.3,
+"roe_pct": 32.5
 },
 {
-"symbol": "GOLDIAM",
-"grade": "B+",
-"composite": 7.67,
-"pe": 15.5,
-"roe_pct": 20.2
+"symbol": "KRBL",
+"grade": "B",
+"composite": 7.23,
+"pe": 10.8,
+"roe_pct": 14.4
 }
 ]
 }
@@ -573,8 +572,10 @@
 "status": "AUTO",
 "data": {
 "bullets": [
-"Weakest lens: Kacholia scores just 4.0/10 (3y growth + operating leverage + size runway)",
-"PAT compounding slower than revenue - margins are being given up to buy growth"
+"Weakest lens: Damani scores just 3.4/10 (CFO/PAT conversion + margin + valuation)",
+"PE 372.5 is 12.1x the current universe median (31) - priced for perfection in this regime",
+"98% above its 200 DMA - buying here is paying for a move that already happened",
+"Already up 168% in 6 months - entry now is momentum confirmation, not discovery"
 ]
 }
 },
@@ -584,12 +585,12 @@
 "status": "MANUAL",
 "data": {
 "queries": [
-"\"Motherson Sumi Wiring India Ltd.\" promoter pledge shareholding pattern 2026",
-"\"Motherson Sumi Wiring India Ltd.\" SEBI NSE BSE surveillance action order",
-"\"Motherson Sumi Wiring India Ltd.\" related party transactions annual report",
-"\"Motherson Sumi Wiring India Ltd.\" auditor resignation qualified opinion",
-"\"Motherson Sumi Wiring India Ltd.\" management commentary concall latest quarter",
-"\"MSUMI\" NSE stock news multibagger analysis 2026"
+"\"Cupid Ltd.\" promoter pledge shareholding pattern 2026",
+"\"Cupid Ltd.\" SEBI NSE BSE surveillance action order",
+"\"Cupid Ltd.\" related party transactions annual report",
+"\"Cupid Ltd.\" auditor resignation qualified opinion",
+"\"Cupid Ltd.\" management commentary concall latest quarter",
+"\"CUPID\" NSE stock news multibagger analysis 2026"
 ],
 "instruction": "Run these 6 searches; log findings before scoring moat/management/governance below.",
 "ai_research": {
@@ -620,13 +621,489 @@
 "status": "PARTIAL-AUTO",
 "data": {
 "technical_reference": {
-"cmp": 41.12,
-"recent_swing_low_20d": 38.37,
-"recent_swing_high_20d": 43.0,
-"atr14": 1.16,
-"illustrative_stop_ref": 37.21,
-"illustrative_target_ref": 43.0,
-"illustrative_rr": 0.48,
+"cmp": 442.25,
+"recent_swing_low_20d": 351.85,
+"recent_swing_high_20d": 475.0,
+"atr14": 21.5,
+"illustrative_stop_ref": 330.35,
+"illustrative_target_ref": 475.0,
+"illustrative_rr": 0.29,
+"note": "Reference levels from price structure only (20-session swing low/high, ATR). NOT a recommendation - no position size, no entry timing, no directional call. Your own trade plan (entry zone, actual stop, target, theme tag) still goes in the fields below."
+},
+"entry_zone": null,
+"stop": null,
+"target": null,
+"rr": null,
+"theme_tag": null,
+"instruction": "Reference levels above are illustrative only (see note) - set your actual entry/stop/target/sizing here."
+}
+},
+{
+"n": 11,
+"title": "Verdict",
+"status": "MANUAL",
+"data": {
+"ace_score": null,
+"grade": null,
+"verdict": null,
+"instruction": "Once decided, add/update this stock in data/leaderboard.json (or ask Claude to)."
+}
+}
+]
+}
+},
+{
+"symbol": "PRIVISCL",
+"name": "Privi Speciality Chemicals Ltd.",
+"index": "smallcap250",
+"composite": 7.35,
+"grade": "B",
+"cmp": 3957.0,
+"chg_pct": 0.99,
+"rvol20": 1.62,
+"integrity_flags": [],
+"bear_case": [
+"Only 73% framework coverage - jhunjhunwala, kedia could not be scored; the composite flatters what the data cannot see"
+],
+"sector": "Basic Materials",
+"ace_worksheet": {
+"generated_for": "PRIVISCL",
+"name": "Privi Speciality Chemicals Ltd.",
+"mode": "AUTO-DRAFTED PREP - not a decision. Fill MANUAL fields, then set your own ace_score/grade/verdict in leaderboard.json.",
+"sections": [
+{
+"n": 1,
+"title": "Company overview",
+"status": "AUTO",
+"data": {
+"sector": "Basic Materials",
+"index": "smallcap250",
+"mcap_cr": 15169,
+"latest_quarter": "2026-09-30"
+}
+},
+{
+"n": 2,
+"title": "Financial snapshot",
+"status": "AUTO",
+"data": {
+"pe": 40.7,
+"roe_pct": 25.9,
+"op_margin_pct": 19.5,
+"de": 0.72,
+"rev_cagr3y_pct": 16.6,
+"pat_cagr3y_pct": 145.2
+}
+},
+{
+"n": 3,
+"title": "8-framework ACE scorecard",
+"status": "AUTO",
+"data": {
+"composite": 7.35,
+"grade": "B",
+"coverage": 0.73,
+"coverage_penalty": 0.54,
+"frameworks": {
+"buffett": 8.41,
+"jhunjhunwala": null,
+"pabrai": 6.07,
+"kacholia": 8.19,
+"kedia": null,
+"blackrock": 8.72,
+"vanguard": 8.77,
+"damani": 6.94
+},
+"notes": {
+"buffett": "ROE/margin/leverage/FCF quality",
+"jhunjhunwala": "earnings momentum vs valuation",
+"pabrai": "margin-of-safety / downside protection",
+"kacholia": "3y growth + operating leverage + size runway",
+"kedia": "size + growth runway (promoter % display-only, verify NSE SHP)",
+"blackrock": "liquidity / scale / quality stability",
+"vanguard": "profit consistency / low volatility",
+"damani": "CFO/PAT conversion + margin + valuation"
+}
+}
+},
+{
+"n": 4,
+"title": "Veto checklist",
+"status": "PARTIAL-AUTO",
+"data": {
+"V3_automated": {
+"de_ratio": 0.72,
+"cfo_trend": "stable/rising"
+},
+"triggered": [],
+"manual_verify": {
+"V1": "SEBI / ED / exchange action - verify on SEBI + NSE surveillance lists",
+"V2": "Promoter pledge > 50% - verify NSE shareholding pattern",
+"V4": "Qualified audit opinion - verify latest annual report",
+"V5": "Promoter stake drop > 10% in 12 months - verify shareholding history",
+"V6": "Related-party transactions - verify RPT disclosures in annual report; value siphoning via related entities destroys more Indian small/midcaps than pledges do",
+"V7": "Auditor change / resignation in last 24 months - verify NSE announcements; a resigning auditor is a fire alarm"
+},
+"instruction": "V1/V2/V4-V7 need your read of NSE/BSE/SEBI filings - use the search queries in section 8."
+}
+},
+{
+"n": 5,
+"title": "Technical structure",
+"status": "AUTO",
+"data": {
+"cmp": 3957.0,
+"above_200dma": true,
+"dma200_dist_pct": 17.5,
+"dd_from_52wk": 0.0,
+"ret_6m_pct": 14.6,
+"rvol20": 1.62,
+"turnover_cr": 46.91,
+"volume_integrity_flags": []
+}
+},
+{
+"n": 6,
+"title": "Sector peer comparison",
+"status": "AUTO",
+"data": {
+"peers": [
+{
+"symbol": "IGIL",
+"grade": "A-",
+"composite": 8.37,
+"pe": 31.8,
+"roe_pct": null
+},
+{
+"symbol": "SANDUMA",
+"grade": "B+",
+"composite": 7.97,
+"pe": 9.3,
+"roe_pct": 25.3
+},
+{
+"symbol": "HINDCOPPER",
+"grade": "B+",
+"composite": 7.8,
+"pe": 26.2,
+"roe_pct": 40.9
+},
+{
+"symbol": "ACUTAAS",
+"grade": "B+",
+"composite": 7.75,
+"pe": 79.6,
+"roe_pct": 26.1
+},
+{
+"symbol": "WELCORP",
+"grade": "B+",
+"composite": 7.72,
+"pe": 24.6,
+"roe_pct": 24.5
+}
+]
+}
+},
+{
+"n": 7,
+"title": "Auto-generated bear case",
+"status": "AUTO",
+"data": {
+"bullets": [
+"Only 73% framework coverage - jhunjhunwala, kedia could not be scored; the composite flatters what the data cannot see"
+]
+}
+},
+{
+"n": 8,
+"title": "Mandatory web searches (6)",
+"status": "MANUAL",
+"data": {
+"queries": [
+"\"Privi Speciality Chemicals Ltd.\" promoter pledge shareholding pattern 2026",
+"\"Privi Speciality Chemicals Ltd.\" SEBI NSE BSE surveillance action order",
+"\"Privi Speciality Chemicals Ltd.\" related party transactions annual report",
+"\"Privi Speciality Chemicals Ltd.\" auditor resignation qualified opinion",
+"\"Privi Speciality Chemicals Ltd.\" management commentary concall latest quarter",
+"\"PRIVISCL\" NSE stock news multibagger analysis 2026"
+],
+"instruction": "Run these 6 searches; log findings before scoring moat/management/governance below.",
+"ai_research": {
+"status": "auth_error",
+"note": "\u26a0 API NOT WORKING \u2014 the ANTHROPIC_API_KEY secret was rejected (invalid or revoked). Check it in repo Settings \u2192 Secrets and variables \u2192 Actions."
+}
+}
+},
+{
+"n": 9,
+"title": "Qualitative judgment",
+"status": "MANUAL",
+"data": {
+"moat_narrative": null,
+"management_candor": null,
+"scuttlebutt_notes": null,
+"governance_read": null,
+"ai_draft": {
+"status": "auth_error",
+"note": "\u26a0 API NOT WORKING \u2014 the ANTHROPIC_API_KEY secret was rejected (invalid or revoked). Check it in repo Settings \u2192 Secrets and variables \u2192 Actions."
+},
+"instruction": "This is the layer ACE exists for - the fields above stay None until YOU fill them. If an ai_draft is present below, it's an unreviewed starting point from web search, not a conclusion - confirm, edit, or reject it."
+}
+},
+{
+"n": 10,
+"title": "Trade plan / scenario",
+"status": "PARTIAL-AUTO",
+"data": {
+"technical_reference": {
+"cmp": 3957.0,
+"recent_swing_low_20d": 3320.0,
+"recent_swing_high_20d": 4010.0,
+"atr14": 84.09,
+"illustrative_stop_ref": 3235.91,
+"illustrative_target_ref": 4010.0,
+"illustrative_rr": 0.07,
+"note": "Reference levels from price structure only (20-session swing low/high, ATR). NOT a recommendation - no position size, no entry timing, no directional call. Your own trade plan (entry zone, actual stop, target, theme tag) still goes in the fields below."
+},
+"entry_zone": null,
+"stop": null,
+"target": null,
+"rr": null,
+"theme_tag": null,
+"instruction": "Reference levels above are illustrative only (see note) - set your actual entry/stop/target/sizing here."
+}
+},
+{
+"n": 11,
+"title": "Verdict",
+"status": "MANUAL",
+"data": {
+"ace_score": null,
+"grade": null,
+"verdict": null,
+"instruction": "Once decided, add/update this stock in data/leaderboard.json (or ask Claude to)."
+}
+}
+]
+}
+},
+{
+"symbol": "IPCALAB",
+"name": "Ipca Laboratories Ltd.",
+"index": "midcap150",
+"composite": 7.18,
+"grade": "B",
+"cmp": 1784.3,
+"chg_pct": 0.94,
+"rvol20": 1.57,
+"integrity_flags": [],
+"bear_case": [
+"Weakest lens: Kedia scores just 4.3/10 (size + growth runway (promoter % display-only, verify NSE SHP))",
+"Operating cash flow is DECLINING year-over-year while the score rests on reported profits"
+],
+"sector": "Healthcare",
+"ace_worksheet": {
+"generated_for": "IPCALAB",
+"name": "Ipca Laboratories Ltd.",
+"mode": "AUTO-DRAFTED PREP - not a decision. Fill MANUAL fields, then set your own ace_score/grade/verdict in leaderboard.json.",
+"sections": [
+{
+"n": 1,
+"title": "Company overview",
+"status": "AUTO",
+"data": {
+"sector": "Healthcare",
+"index": "midcap150",
+"mcap_cr": 45920,
+"latest_quarter": "2026-09-30"
+}
+},
+{
+"n": 2,
+"title": "Financial snapshot",
+"status": "AUTO",
+"data": {
+"pe": 32.7,
+"roe_pct": 15.6,
+"op_margin_pct": 18.9,
+"de": 0.1,
+"rev_cagr3y_pct": 15.5,
+"pat_cagr3y_pct": 34.3
+}
+},
+{
+"n": 3,
+"title": "8-framework ACE scorecard",
+"status": "AUTO",
+"data": {
+"composite": 7.18,
+"grade": "B",
+"coverage": 1.0,
+"coverage_penalty": 0.0,
+"frameworks": {
+"buffett": 7.94,
+"jhunjhunwala": 7.22,
+"pabrai": 7.05,
+"kacholia": 6.28,
+"kedia": 4.27,
+"blackrock": 8.86,
+"vanguard": 9.12,
+"damani": 6.55
+},
+"notes": {
+"buffett": "ROE/margin/leverage/FCF quality",
+"jhunjhunwala": "earnings momentum vs valuation (high PAT growth but declining CFO - capped)",
+"pabrai": "margin-of-safety / downside protection",
+"kacholia": "3y growth + operating leverage + size runway",
+"kedia": "size + growth runway (promoter % display-only, verify NSE SHP)",
+"blackrock": "liquidity / scale / quality stability",
+"vanguard": "profit consistency / low volatility",
+"damani": "CFO/PAT conversion + margin + valuation"
+}
+}
+},
+{
+"n": 4,
+"title": "Veto checklist",
+"status": "PARTIAL-AUTO",
+"data": {
+"V3_automated": {
+"de_ratio": 0.1,
+"cfo_trend": "declining"
+},
+"triggered": [],
+"manual_verify": {
+"V1": "SEBI / ED / exchange action - verify on SEBI + NSE surveillance lists",
+"V2": "Promoter pledge > 50% - verify NSE shareholding pattern",
+"V4": "Qualified audit opinion - verify latest annual report",
+"V5": "Promoter stake drop > 10% in 12 months - verify shareholding history",
+"V6": "Related-party transactions - verify RPT disclosures in annual report; value siphoning via related entities destroys more Indian small/midcaps than pledges do",
+"V7": "Auditor change / resignation in last 24 months - verify NSE announcements; a resigning auditor is a fire alarm"
+},
+"instruction": "V1/V2/V4-V7 need your read of NSE/BSE/SEBI filings - use the search queries in section 8."
+}
+},
+{
+"n": 5,
+"title": "Technical structure",
+"status": "AUTO",
+"data": {
+"cmp": 1784.3,
+"above_200dma": true,
+"dma200_dist_pct": 3.2,
+"dd_from_52wk": -11.2,
+"ret_6m_pct": 13.6,
+"rvol20": 1.57,
+"turnover_cr": 63.58,
+"volume_integrity_flags": []
+}
+},
+{
+"n": 6,
+"title": "Sector peer comparison",
+"status": "AUTO",
+"data": {
+"peers": [
+{
+"symbol": "LUPIN",
+"grade": "A-",
+"composite": 8.01,
+"pe": 18.3,
+"roe_pct": 23.9
+},
+{
+"symbol": "VIJAYA",
+"grade": "B+",
+"composite": 7.98,
+"pe": 81.8,
+"roe_pct": 21.2
+},
+{
+"symbol": "PGHL",
+"grade": "B+",
+"composite": 7.91,
+"pe": 27.6,
+"roe_pct": 59.5
+},
+{
+"symbol": "GLAXO",
+"grade": "B+",
+"composite": 7.84,
+"pe": 42.8,
+"roe_pct": 63.9
+},
+{
+"symbol": "SAGILITY",
+"grade": "B+",
+"composite": 7.81,
+"pe": 20.3,
+"roe_pct": 10.7
+}
+]
+}
+},
+{
+"n": 7,
+"title": "Auto-generated bear case",
+"status": "AUTO",
+"data": {
+"bullets": [
+"Weakest lens: Kedia scores just 4.3/10 (size + growth runway (promoter % display-only, verify NSE SHP))",
+"Operating cash flow is DECLINING year-over-year while the score rests on reported profits"
+]
+}
+},
+{
+"n": 8,
+"title": "Mandatory web searches (6)",
+"status": "MANUAL",
+"data": {
+"queries": [
+"\"Ipca Laboratories Ltd.\" promoter pledge shareholding pattern 2026",
+"\"Ipca Laboratories Ltd.\" SEBI NSE BSE surveillance action order",
+"\"Ipca Laboratories Ltd.\" related party transactions annual report",
+"\"Ipca Laboratories Ltd.\" auditor resignation qualified opinion",
+"\"Ipca Laboratories Ltd.\" management commentary concall latest quarter",
+"\"IPCALAB\" NSE stock news multibagger analysis 2026"
+],
+"instruction": "Run these 6 searches; log findings before scoring moat/management/governance below.",
+"ai_research": {
+"status": "auth_error",
+"note": "\u26a0 API NOT WORKING \u2014 the ANTHROPIC_API_KEY secret was rejected (invalid or revoked). Check it in repo Settings \u2192 Secrets and variables \u2192 Actions."
+}
+}
+},
+{
+"n": 9,
+"title": "Qualitative judgment",
+"status": "MANUAL",
+"data": {
+"moat_narrative": null,
+"management_candor": null,
+"scuttlebutt_notes": null,
+"governance_read": null,
+"ai_draft": {
+"status": "auth_error",
+"note": "\u26a0 API NOT WORKING \u2014 the ANTHROPIC_API_KEY secret was rejected (invalid or revoked). Check it in repo Settings \u2192 Secrets and variables \u2192 Actions."
+},
+"instruction": "This is the layer ACE exists for - the fields above stay None until YOU fill them. If an ai_draft is present below, it's an unreviewed starting point from web search, not a conclusion - confirm, edit, or reject it."
+}
+},
+{
+"n": 10,
+"title": "Trade plan / scenario",
+"status": "PARTIAL-AUTO",
+"data": {
+"technical_reference": {
+"cmp": 1784.3,
+"recent_swing_low_20d": 1458.4,
+"recent_swing_high_20d": 1890.5,
+"atr14": 76.43,
+"illustrative_stop_ref": 1381.97,
+"illustrative_target_ref": 1890.5,
+"illustrative_rr": 0.26,
 "note": "Reference levels from price structure only (20-session swing low/high, ATR). NOT a recommendation - no position size, no entry timing, no directional call. Your own trade plan (entry zone, actual stop, target, theme tag) still goes in the fields below."
 },
 "entry_zone": null,
@@ -657,11 +1134,11 @@
 "symbol": "MCX",
 "name": "Multi Commodity Exchange of India Ltd.",
 "index": "midcap150",
-"composite": 9.04,
+"composite": 9.01,
 "grade": "A+",
-"cmp": 4106.5,
-"chg_pct": 0.16,
-"rvol20": 0.69,
+"cmp": 3963.0,
+"chg_pct": -3.97,
+"rvol20": 1.23,
 "integrity_flags": [],
 "bear_case": [
 "PE 70.8 is 2.3x the current universe median (31) - priced for perfection in this regime"
@@ -701,18 +1178,18 @@
 "title": "8-framework ACE scorecard",
 "status": "AUTO",
 "data": {
-"composite": 9.04,
+"composite": 9.01,
 "grade": "A+",
 "coverage": 1.0,
 "coverage_penalty": 0.0,
 "frameworks": {
 "buffett": 10.0,
 "jhunjhunwala": 9.36,
-"pabrai": 7.43,
+"pabrai": 7.22,
 "kacholia": 10.0,
 "kedia": 10.0,
 "blackrock": 9.66,
-"vanguard": 7.67,
+"vanguard": 7.66,
 "damani": 6.67
 },
 "notes": {
@@ -753,13 +1230,13 @@
 "title": "Technical structure",
 "status": "AUTO",
 "data": {
-"cmp": 4106.5,
+"cmp": 3963.0,
 "above_200dma": true,
-"dma200_dist_pct": 35.4,
-"dd_from_52wk": -1.0,
-"ret_6m_pct": 48.1,
-"rvol20": 0.69,
-"turnover_cr": 920.39,
+"dma200_dist_pct": 29.9,
+"dd_from_52wk": -4.4,
+"ret_6m_pct": 37.2,
+"rvol20": 1.23,
+"turnover_cr": 927.1,
 "volume_integrity_flags": []
 }
 },
@@ -772,21 +1249,21 @@
 {
 "symbol": "INDIANB",
 "grade": "A-",
-"composite": 8.2,
+"composite": 8.19,
 "pe": 9.4,
 "roe_pct": 16.1
 },
 {
 "symbol": "ANANDRATHI",
 "grade": "B+",
-"composite": 7.95,
+"composite": 7.94,
 "pe": 90.1,
 "roe_pct": 43.0
 },
 {
 "symbol": "DCBBANK",
 "grade": "B+",
-"composite": 7.91,
+"composite": 7.89,
 "pe": 8.4,
 "roe_pct": 13.0
 },
@@ -800,7 +1277,7 @@
 {
 "symbol": "KARURVYSYA",
 "grade": "B+",
-"composite": 7.77,
+"composite": 7.76,
 "pe": 10.6,
 "roe_pct": 21.0
 }
@@ -878,11 +1355,11 @@
 "symbol": "GESHIP",
 "name": "Great Eastern Shipping Co. Ltd.",
 "index": "smallcap250",
-"composite": 8.69,
+"composite": 8.68,
 "grade": "A",
-"cmp": 1582.9,
-"chg_pct": -2.53,
-"rvol20": 0.73,
+"cmp": 1553.0,
+"chg_pct": -5.3,
+"rvol20": 0.78,
 "integrity_flags": [],
 "bear_case": [
 "Weakest lens: Kacholia scores just 4.3/10 (3y growth + operating leverage + size runway)"
@@ -922,18 +1399,18 @@
 "title": "8-framework ACE scorecard",
 "status": "AUTO",
 "data": {
-"composite": 8.69,
+"composite": 8.68,
 "grade": "A",
 "coverage": 1.0,
 "coverage_penalty": 0.0,
 "frameworks": {
 "buffett": 9.92,
 "jhunjhunwala": 9.93,
-"pabrai": 9.37,
+"pabrai": 9.27,
 "kacholia": 4.27,
 "kedia": 8.33,
 "blackrock": 9.23,
-"vanguard": 8.42,
+"vanguard": 8.39,
 "damani": 9.04
 },
 "notes": {
@@ -974,13 +1451,13 @@
 "title": "Technical structure",
 "status": "AUTO",
 "data": {
-"cmp": 1582.9,
+"cmp": 1553.0,
 "above_200dma": true,
-"dma200_dist_pct": 10.6,
-"dd_from_52wk": -8.3,
-"ret_6m_pct": 16.3,
-"rvol20": 0.73,
-"turnover_cr": 102.12,
+"dma200_dist_pct": 8.3,
+"dd_from_52wk": -10.0,
+"ret_6m_pct": 14.5,
+"rvol20": 0.78,
+"turnover_cr": 91.23,
 "volume_integrity_flags": []
 }
 },
@@ -993,35 +1470,35 @@
 {
 "symbol": "ACE",
 "grade": "A",
-"composite": 8.53,
+"composite": 8.54,
 "pe": 30.9,
 "roe_pct": 25.2
 },
 {
 "symbol": "TDPOWERSYS",
 "grade": "B+",
-"composite": 7.92,
+"composite": 7.88,
 "pe": 60.8,
 "roe_pct": 29.4
 },
 {
 "symbol": "ENGINERSIN",
 "grade": "B+",
-"composite": 7.83,
+"composite": 7.81,
 "pe": 19.3,
 "roe_pct": 29.7
 },
 {
 "symbol": "GPPL",
 "grade": "B+",
-"composite": 7.83,
+"composite": 7.74,
 "pe": 14.5,
 "roe_pct": 22.7
 },
 {
 "symbol": "QPOWER",
 "grade": "B+",
-"composite": 7.69,
+"composite": 7.66,
 "pe": 85.9,
 "roe_pct": 29.4
 }
@@ -1099,11 +1576,11 @@
 "symbol": "ACE",
 "name": "Action Construction Equipment Ltd.",
 "index": "smallcap250",
-"composite": 8.53,
+"composite": 8.54,
 "grade": "A",
 "cmp": 1329.2,
-"chg_pct": -0.65,
-"rvol20": 0.35,
+"chg_pct": -0.54,
+"rvol20": 0.38,
 "integrity_flags": [],
 "bear_case": [
 "No structural negatives surfaced from reported data - which itself deserves suspicion: the un-scorable risks (V1/V2/V4/V5/V6/V7 checklist) are exactly where clean screens die"
@@ -1143,7 +1620,7 @@
 "title": "8-framework ACE scorecard",
 "status": "AUTO",
 "data": {
-"composite": 8.53,
+"composite": 8.54,
 "grade": "A",
 "coverage": 1.0,
 "coverage_penalty": 0.0,
@@ -1154,7 +1631,7 @@
 "kacholia": 7.59,
 "kedia": 8.79,
 "blackrock": 8.78,
-"vanguard": 8.47,
+"vanguard": 8.52,
 "damani": 6.9
 },
 "notes": {
@@ -1197,11 +1674,11 @@
 "data": {
 "cmp": 1329.2,
 "above_200dma": true,
-"dma200_dist_pct": 29.4,
+"dma200_dist_pct": 28.8,
 "dd_from_52wk": -2.0,
-"ret_6m_pct": 49.3,
-"rvol20": 0.35,
-"turnover_cr": 63.71,
+"ret_6m_pct": 43.3,
+"rvol20": 0.38,
+"turnover_cr": 55.71,
 "volume_integrity_flags": []
 }
 },
@@ -1214,35 +1691,35 @@
 {
 "symbol": "GESHIP",
 "grade": "A",
-"composite": 8.69,
+"composite": 8.68,
 "pe": 5.3,
 "roe_pct": 26.0
 },
 {
 "symbol": "TDPOWERSYS",
 "grade": "B+",
-"composite": 7.92,
+"composite": 7.88,
 "pe": 60.8,
 "roe_pct": 29.4
 },
 {
 "symbol": "ENGINERSIN",
 "grade": "B+",
-"composite": 7.83,
+"composite": 7.81,
 "pe": 19.3,
 "roe_pct": 29.7
 },
 {
 "symbol": "GPPL",
 "grade": "B+",
-"composite": 7.83,
+"composite": 7.74,
 "pe": 14.5,
 "roe_pct": 22.7
 },
 {
 "symbol": "QPOWER",
 "grade": "B+",
-"composite": 7.69,
+"composite": 7.66,
 "pe": 85.9,
 "roe_pct": 29.4
 }
@@ -1320,11 +1797,11 @@
 "symbol": "IGIL",
 "name": "International Gemological Institute Ltd.",
 "index": "smallcap250",
-"composite": 8.38,
+"composite": 8.37,
 "grade": "A-",
-"cmp": 474.6,
-"chg_pct": 2.57,
-"rvol20": 1.02,
+"cmp": 467.65,
+"chg_pct": 1.12,
+"rvol20": 0.43,
 "integrity_flags": [],
 "bear_case": [
 "PAT compounding slower than revenue - margins are being given up to buy growth"
@@ -1364,18 +1841,18 @@
 "title": "8-framework ACE scorecard",
 "status": "AUTO",
 "data": {
-"composite": 8.38,
+"composite": 8.37,
 "grade": "A-",
 "coverage": 1.0,
 "coverage_penalty": 0.0,
 "frameworks": {
 "buffett": 9.83,
 "jhunjhunwala": 9.18,
-"pabrai": 7.62,
+"pabrai": 7.5,
 "kacholia": 6.39,
 "kedia": 8.38,
 "blackrock": 8.36,
-"vanguard": 7.72,
+"vanguard": 7.71,
 "damani": 8.36
 },
 "notes": {
@@ -1416,13 +1893,13 @@
 "title": "Technical structure",
 "status": "AUTO",
 "data": {
-"cmp": 474.6,
+"cmp": 467.65,
 "above_200dma": true,
-"dma200_dist_pct": 33.6,
-"dd_from_52wk": -5.1,
-"ret_6m_pct": 35.1,
-"rvol20": 1.02,
-"turnover_cr": 81.05,
+"dma200_dist_pct": 31.1,
+"dd_from_52wk": -6.5,
+"ret_6m_pct": 27.6,
+"rvol20": 0.43,
+"turnover_cr": 80.17,
 "volume_integrity_flags": []
 }
 },
@@ -1435,7 +1912,7 @@
 {
 "symbol": "SANDUMA",
 "grade": "B+",
-"composite": 7.96,
+"composite": 7.97,
 "pe": 9.3,
 "roe_pct": 25.3
 },
@@ -1449,9 +1926,16 @@
 {
 "symbol": "ACUTAAS",
 "grade": "B+",
-"composite": 7.76,
+"composite": 7.75,
 "pe": 79.6,
 "roe_pct": 26.1
+},
+{
+"symbol": "WELCORP",
+"grade": "B+",
+"composite": 7.72,
+"pe": 24.6,
+"roe_pct": 24.5
 },
 {
 "symbol": "NATIONALUM",
@@ -1459,13 +1943,6 @@
 "composite": 7.71,
 "pe": 7.6,
 "roe_pct": 32.0
-},
-{
-"symbol": "WELCORP",
-"grade": "B+",
-"composite": 7.71,
-"pe": 24.6,
-"roe_pct": 24.5
 }
 ]
 }
@@ -1541,11 +2018,11 @@
 "symbol": "INDIANB",
 "name": "Indian Bank",
 "index": "midcap150",
-"composite": 8.2,
+"composite": 8.19,
 "grade": "A-",
-"cmp": 928.35,
-"chg_pct": 0.15,
-"rvol20": 0.63,
+"cmp": 918.55,
+"chg_pct": 0.6,
+"rvol20": 1.05,
 "integrity_flags": [],
 "bear_case": [
 "Weakest lens: Kacholia scores just 4.7/10 (3y growth + operating leverage + size runway)"
@@ -1585,14 +2062,14 @@
 "title": "8-framework ACE scorecard",
 "status": "AUTO",
 "data": {
-"composite": 8.2,
+"composite": 8.19,
 "grade": "A-",
 "coverage": 1.0,
 "coverage_penalty": 0.0,
 "frameworks": {
 "buffett": 8.32,
 "jhunjhunwala": 9.81,
-"pabrai": 8.8,
+"pabrai": 8.73,
 "kacholia": 4.69,
 "kedia": 6.67,
 "blackrock": 8.95,
@@ -1637,13 +2114,13 @@
 "title": "Technical structure",
 "status": "AUTO",
 "data": {
-"cmp": 928.35,
+"cmp": 918.55,
 "above_200dma": true,
-"dma200_dist_pct": 7.3,
-"dd_from_52wk": -4.4,
-"ret_6m_pct": 12.4,
-"rvol20": 0.63,
-"turnover_cr": 150.51,
+"dma200_dist_pct": 6.2,
+"dd_from_52wk": -5.4,
+"ret_6m_pct": 8.1,
+"rvol20": 1.05,
+"turnover_cr": 152.82,
 "volume_integrity_flags": []
 }
 },
@@ -1656,21 +2133,21 @@
 {
 "symbol": "MCX",
 "grade": "A+",
-"composite": 9.04,
+"composite": 9.01,
 "pe": 70.8,
 "roe_pct": 44.4
 },
 {
 "symbol": "ANANDRATHI",
 "grade": "B+",
-"composite": 7.95,
+"composite": 7.94,
 "pe": 90.1,
 "roe_pct": 43.0
 },
 {
 "symbol": "DCBBANK",
 "grade": "B+",
-"composite": 7.91,
+"composite": 7.89,
 "pe": 8.4,
 "roe_pct": 13.0
 },
@@ -1684,7 +2161,7 @@
 {
 "symbol": "KARURVYSYA",
 "grade": "B+",
-"composite": 7.77,
+"composite": 7.76,
 "pe": 10.6,
 "roe_pct": 21.0
 }
@@ -1759,14 +2236,235 @@
 }
 },
 {
+"symbol": "VIJAYA",
+"name": "Vijaya Diagnostic Centre Ltd.",
+"index": "smallcap250",
+"composite": 7.98,
+"grade": "B+",
+"cmp": 1585.4,
+"chg_pct": -2.87,
+"rvol20": 0.48,
+"integrity_flags": [],
+"bear_case": [
+"PE 81.8 is 2.6x the current universe median (31) - priced for perfection in this regime"
+],
+"sector": "Healthcare",
+"ace_worksheet": {
+"generated_for": "VIJAYA",
+"name": "Vijaya Diagnostic Centre Ltd.",
+"mode": "AUTO-DRAFTED PREP - not a decision. Fill MANUAL fields, then set your own ace_score/grade/verdict in leaderboard.json.",
+"sections": [
+{
+"n": 1,
+"title": "Company overview",
+"status": "AUTO",
+"data": {
+"sector": "Healthcare",
+"index": "smallcap250",
+"mcap_cr": 16636,
+"latest_quarter": "2026-09-30"
+}
+},
+{
+"n": 2,
+"title": "Financial snapshot",
+"status": "AUTO",
+"data": {
+"pe": 81.8,
+"roe_pct": 21.2,
+"op_margin_pct": 32.1,
+"de": 0.44,
+"rev_cagr3y_pct": 21.0,
+"pat_cagr3y_pct": 26.9
+}
+},
+{
+"n": 3,
+"title": "8-framework ACE scorecard",
+"status": "AUTO",
+"data": {
+"composite": 7.98,
+"grade": "B+",
+"coverage": 1.0,
+"coverage_penalty": 0.0,
+"frameworks": {
+"buffett": 8.97,
+"jhunjhunwala": 8.32,
+"pabrai": 5.41,
+"kacholia": 7.64,
+"kedia": 8.72,
+"blackrock": 8.7,
+"vanguard": 8.69,
+"damani": 6.67
+},
+"notes": {
+"buffett": "ROE/margin/leverage/FCF quality",
+"jhunjhunwala": "earnings momentum vs valuation",
+"pabrai": "margin-of-safety / downside protection",
+"kacholia": "3y growth + operating leverage + size runway",
+"kedia": "size + growth runway (promoter % display-only, verify NSE SHP)",
+"blackrock": "liquidity / scale / quality stability",
+"vanguard": "profit consistency / low volatility",
+"damani": "CFO/PAT conversion + margin + valuation"
+}
+}
+},
+{
+"n": 4,
+"title": "Veto checklist",
+"status": "PARTIAL-AUTO",
+"data": {
+"V3_automated": {
+"de_ratio": 0.44,
+"cfo_trend": "stable/rising"
+},
+"triggered": [],
+"manual_verify": {
+"V1": "SEBI / ED / exchange action - verify on SEBI + NSE surveillance lists",
+"V2": "Promoter pledge > 50% - verify NSE shareholding pattern",
+"V4": "Qualified audit opinion - verify latest annual report",
+"V5": "Promoter stake drop > 10% in 12 months - verify shareholding history",
+"V6": "Related-party transactions - verify RPT disclosures in annual report; value siphoning via related entities destroys more Indian small/midcaps than pledges do",
+"V7": "Auditor change / resignation in last 24 months - verify NSE announcements; a resigning auditor is a fire alarm"
+},
+"instruction": "V1/V2/V4-V7 need your read of NSE/BSE/SEBI filings - use the search queries in section 8."
+}
+},
+{
+"n": 5,
+"title": "Technical structure",
+"status": "AUTO",
+"data": {
+"cmp": 1585.4,
+"above_200dma": true,
+"dma200_dist_pct": 20.7,
+"dd_from_52wk": -3.3,
+"ret_6m_pct": 23.7,
+"rvol20": 0.48,
+"turnover_cr": 33.61,
+"volume_integrity_flags": []
+}
+},
+{
+"n": 6,
+"title": "Sector peer comparison",
+"status": "AUTO",
+"data": {
+"peers": [
+{
+"symbol": "LUPIN",
+"grade": "A-",
+"composite": 8.01,
+"pe": 18.3,
+"roe_pct": 23.9
+},
+{
+"symbol": "PGHL",
+"grade": "B+",
+"composite": 7.91,
+"pe": 27.6,
+"roe_pct": 59.5
+},
+{
+"symbol": "GLAXO",
+"grade": "B+",
+"composite": 7.84,
+"pe": 42.8,
+"roe_pct": 63.9
+},
+{
+"symbol": "SAGILITY",
+"grade": "B+",
+"composite": 7.81,
+"pe": 20.3,
+"roe_pct": 10.7
+},
+{
+"symbol": "MARKSANS",
+"grade": "B+",
+"composite": 7.78,
+"pe": 23.7,
+"roe_pct": 18.6
+}
+]
+}
+},
+{
+"n": 7,
+"title": "Auto-generated bear case",
+"status": "AUTO",
+"data": {
+"bullets": [
+"PE 81.8 is 2.6x the current universe median (31) - priced for perfection in this regime"
+]
+}
+},
+{
+"n": 8,
+"title": "Mandatory web searches (6)",
+"status": "MANUAL",
+"data": {
+"queries": [
+"\"Vijaya Diagnostic Centre Ltd.\" promoter pledge shareholding pattern 2026",
+"\"Vijaya Diagnostic Centre Ltd.\" SEBI NSE BSE surveillance action order",
+"\"Vijaya Diagnostic Centre Ltd.\" related party transactions annual report",
+"\"Vijaya Diagnostic Centre Ltd.\" auditor resignation qualified opinion",
+"\"Vijaya Diagnostic Centre Ltd.\" management commentary concall latest quarter",
+"\"VIJAYA\" NSE stock news multibagger analysis 2026"
+],
+"instruction": "Run these 6 searches; log findings before scoring moat/management/governance below."
+}
+},
+{
+"n": 9,
+"title": "Qualitative judgment",
+"status": "MANUAL",
+"data": {
+"moat_narrative": null,
+"management_candor": null,
+"scuttlebutt_notes": null,
+"governance_read": null,
+"ai_draft": null,
+"instruction": "This is the layer ACE exists for - the fields above stay None until YOU fill them. If an ai_draft is present below, it's an unreviewed starting point from web search, not a conclusion - confirm, edit, or reject it."
+}
+},
+{
+"n": 10,
+"title": "Trade plan / scenario",
+"status": "MANUAL",
+"data": {
+"technical_reference": null,
+"entry_zone": null,
+"stop": null,
+"target": null,
+"rr": null,
+"theme_tag": null,
+"instruction": "Fill this in during your deep-dive."
+}
+},
+{
+"n": 11,
+"title": "Verdict",
+"status": "MANUAL",
+"data": {
+"ace_score": null,
+"grade": null,
+"verdict": null,
+"instruction": "Once decided, add/update this stock in data/leaderboard.json (or ask Claude to)."
+}
+}
+]
+}
+},
+{
 "symbol": "HEROMOTOCO",
 "name": "Hero MotoCorp Ltd.",
 "index": "midcap150",
-"composite": 8.0,
-"grade": "A-",
-"cmp": 5502.5,
-"chg_pct": 1.73,
-"rvol20": 0.72,
+"composite": 7.97,
+"grade": "B+",
+"cmp": 5352.0,
+"chg_pct": 1.8,
+"rvol20": 0.85,
 "integrity_flags": [],
 "bear_case": [
 "Weakest lens: Kacholia scores just 4.7/10 (3y growth + operating leverage + size runway)"
@@ -1806,18 +2504,18 @@
 "title": "8-framework ACE scorecard",
 "status": "AUTO",
 "data": {
-"composite": 8.0,
-"grade": "A-",
+"composite": 7.97,
+"grade": "B+",
 "coverage": 1.0,
 "coverage_penalty": 0.0,
 "frameworks": {
 "buffett": 8.38,
 "jhunjhunwala": 9.52,
-"pabrai": 8.54,
+"pabrai": 8.33,
 "kacholia": 4.74,
 "kedia": 5.84,
 "blackrock": 10.0,
-"vanguard": 8.98,
+"vanguard": 8.95,
 "damani": 7.76
 },
 "notes": {
@@ -1858,13 +2556,13 @@
 "title": "Technical structure",
 "status": "AUTO",
 "data": {
-"cmp": 5502.5,
+"cmp": 5352.0,
 "above_200dma": true,
-"dma200_dist_pct": 5.6,
-"dd_from_52wk": -6.7,
-"ret_6m_pct": 15.5,
-"rvol20": 0.72,
-"turnover_cr": 438.81,
+"dma200_dist_pct": 2.7,
+"dd_from_52wk": -9.2,
+"ret_6m_pct": 8.1,
+"rvol20": 0.85,
+"turnover_cr": 493.2,
 "volume_integrity_flags": []
 }
 },
@@ -1877,35 +2575,35 @@
 {
 "symbol": "SJS",
 "grade": "A-",
-"composite": 8.27,
+"composite": 8.3,
 "pe": 30.5,
 "roe_pct": 25.7
 },
 {
+"symbol": "GOLDIAM",
+"grade": "B+",
+"composite": 7.91,
+"pe": 15.5,
+"roe_pct": 20.2
+},
+{
 "symbol": "INDIAMART",
 "grade": "B+",
-"composite": 7.77,
+"composite": 7.76,
 "pe": 18.2,
 "roe_pct": 22.5
 },
 {
 "symbol": "JAMNAAUTO",
 "grade": "B+",
-"composite": 7.77,
+"composite": 7.75,
 "pe": 19.8,
 "roe_pct": 22.5
 },
 {
-"symbol": "GOLDIAM",
-"grade": "B+",
-"composite": 7.67,
-"pe": 15.5,
-"roe_pct": 20.2
-},
-{
 "symbol": "CHALET",
 "grade": "B+",
-"composite": 7.66,
+"composite": 7.68,
 "pe": 32.7,
 "roe_pct": 15.9
 }
@@ -1983,11 +2681,11 @@
 "symbol": "ANANDRATHI",
 "name": "Anand Rathi Wealth Ltd.",
 "index": "smallcap250",
-"composite": 7.95,
+"composite": 7.94,
 "grade": "B+",
-"cmp": 2440.0,
-"chg_pct": 0.12,
-"rvol20": 0.46,
+"cmp": 2414.4,
+"chg_pct": -1.05,
+"rvol20": 2.32,
 "integrity_flags": [],
 "bear_case": [
 "Weakest lens: Damani scores just 4.6/10 (CFO/PAT conversion + margin + valuation)",
@@ -2029,14 +2727,14 @@
 "title": "8-framework ACE scorecard",
 "status": "AUTO",
 "data": {
-"composite": 7.95,
+"composite": 7.94,
 "grade": "B+",
 "coverage": 0.73,
 "coverage_penalty": 0.54,
 "frameworks": {
 "buffett": 9.9,
 "jhunjhunwala": null,
-"pabrai": 7.34,
+"pabrai": 7.27,
 "kacholia": 7.68,
 "kedia": null,
 "blackrock": 10.0,
@@ -2081,13 +2779,13 @@
 "title": "Technical structure",
 "status": "AUTO",
 "data": {
-"cmp": 2440.0,
+"cmp": 2414.4,
 "above_200dma": true,
-"dma200_dist_pct": 22.9,
-"dd_from_52wk": -0.4,
-"ret_6m_pct": 40.2,
-"rvol20": 0.46,
-"turnover_cr": 54.1,
+"dma200_dist_pct": 21.1,
+"dd_from_52wk": -1.4,
+"ret_6m_pct": 35.8,
+"rvol20": 2.32,
+"turnover_cr": 57.69,
 "volume_integrity_flags": []
 }
 },
@@ -2100,21 +2798,21 @@
 {
 "symbol": "MCX",
 "grade": "A+",
-"composite": 9.04,
+"composite": 9.01,
 "pe": 70.8,
 "roe_pct": 44.4
 },
 {
 "symbol": "INDIANB",
 "grade": "A-",
-"composite": 8.2,
+"composite": 8.19,
 "pe": 9.4,
 "roe_pct": 16.1
 },
 {
 "symbol": "DCBBANK",
 "grade": "B+",
-"composite": 7.91,
+"composite": 7.89,
 "pe": 8.4,
 "roe_pct": 13.0
 },
@@ -2128,7 +2826,7 @@
 {
 "symbol": "KARURVYSYA",
 "grade": "B+",
-"composite": 7.77,
+"composite": 7.76,
 "pe": 10.6,
 "roe_pct": 21.0
 }
@@ -2208,11 +2906,11 @@
 "symbol": "TDPOWERSYS",
 "name": "TD Power Systems Ltd.",
 "index": "smallcap250",
-"composite": 7.92,
+"composite": 7.88,
 "grade": "B+",
-"cmp": 654.45,
-"chg_pct": -0.98,
-"rvol20": 0.4,
+"cmp": 617.25,
+"chg_pct": -2.1,
+"rvol20": 0.47,
 "integrity_flags": [],
 "bear_case": [
 "Weakest lens: Damani scores just 3.0/10 (CFO/PAT conversion + margin + valuation)",
@@ -2253,14 +2951,14 @@
 "title": "8-framework ACE scorecard",
 "status": "AUTO",
 "data": {
-"composite": 7.92,
+"composite": 7.88,
 "grade": "B+",
 "coverage": 1.0,
 "coverage_penalty": 0.0,
 "frameworks": {
 "buffett": 9.07,
 "jhunjhunwala": 9.54,
-"pabrai": 6.18,
+"pabrai": 5.9,
 "kacholia": 8.84,
 "kedia": 8.32,
 "blackrock": 8.89,
@@ -2305,13 +3003,13 @@
 "title": "Technical structure",
 "status": "AUTO",
 "data": {
-"cmp": 654.45,
+"cmp": 617.25,
 "above_200dma": true,
-"dma200_dist_pct": 6.6,
-"dd_from_52wk": -20.7,
-"ret_6m_pct": 16.5,
-"rvol20": 0.4,
-"turnover_cr": 406.75,
+"dma200_dist_pct": 0.2,
+"dd_from_52wk": -25.2,
+"ret_6m_pct": 3.4,
+"rvol20": 0.47,
+"turnover_cr": 230.61,
 "volume_integrity_flags": []
 }
 },
@@ -2324,35 +3022,35 @@
 {
 "symbol": "GESHIP",
 "grade": "A",
-"composite": 8.69,
+"composite": 8.68,
 "pe": 5.3,
 "roe_pct": 26.0
 },
 {
 "symbol": "ACE",
 "grade": "A",
-"composite": 8.53,
+"composite": 8.54,
 "pe": 30.9,
 "roe_pct": 25.2
 },
 {
 "symbol": "ENGINERSIN",
 "grade": "B+",
-"composite": 7.83,
+"composite": 7.81,
 "pe": 19.3,
 "roe_pct": 29.7
 },
 {
 "symbol": "GPPL",
 "grade": "B+",
-"composite": 7.83,
+"composite": 7.74,
 "pe": 14.5,
 "roe_pct": 22.7
 },
 {
 "symbol": "QPOWER",
 "grade": "B+",
-"composite": 7.69,
+"composite": 7.66,
 "pe": 85.9,
 "roe_pct": 29.4
 }
@@ -2431,11 +3129,11 @@
 "symbol": "GLAXO",
 "name": "Glaxosmithkline Pharmaceuticals Ltd.",
 "index": "midcap150",
-"composite": 7.85,
+"composite": 7.84,
 "grade": "B+",
-"cmp": 2884.8,
-"chg_pct": 1.13,
-"rvol20": 0.5,
+"cmp": 2857.8,
+"chg_pct": -0.5,
+"rvol20": 1.42,
 "integrity_flags": [],
 "bear_case": [
 "Weakest lens: Kacholia scores just 4.1/10 (3y growth + operating leverage + size runway)",
@@ -2476,14 +3174,14 @@
 "title": "8-framework ACE scorecard",
 "status": "AUTO",
 "data": {
-"composite": 7.85,
+"composite": 7.84,
 "grade": "B+",
 "coverage": 1.0,
 "coverage_penalty": 0.0,
 "frameworks": {
 "buffett": 9.98,
 "jhunjhunwala": 7.59,
-"pabrai": 7.68,
+"pabrai": 7.63,
 "kacholia": 4.09,
 "kedia": 6.67,
 "blackrock": 10.0,
@@ -2528,13 +3226,13 @@
 "title": "Technical structure",
 "status": "AUTO",
 "data": {
-"cmp": 2884.8,
+"cmp": 2857.8,
 "above_200dma": true,
-"dma200_dist_pct": 13.7,
-"dd_from_52wk": -7.1,
-"ret_6m_pct": 37.2,
-"rvol20": 0.5,
-"turnover_cr": 25.45,
+"dma200_dist_pct": 12.5,
+"dd_from_52wk": -8.0,
+"ret_6m_pct": 34.6,
+"rvol20": 1.42,
+"turnover_cr": 25.57,
 "volume_integrity_flags": []
 }
 },
@@ -2547,14 +3245,14 @@
 {
 "symbol": "LUPIN",
 "grade": "A-",
-"composite": 8.0,
+"composite": 8.01,
 "pe": 18.3,
 "roe_pct": 23.9
 },
 {
 "symbol": "VIJAYA",
-"grade": "A-",
-"composite": 8.0,
+"grade": "B+",
+"composite": 7.98,
 "pe": 81.8,
 "roe_pct": 21.2
 },
@@ -2575,7 +3273,7 @@
 {
 "symbol": "MARKSANS",
 "grade": "B+",
-"composite": 7.8,
+"composite": 7.78,
 "pe": 23.7,
 "roe_pct": 18.6
 }
@@ -2654,11 +3352,11 @@
 "symbol": "ENGINERSIN",
 "name": "Engineers India Ltd.",
 "index": "smallcap250",
-"composite": 7.83,
+"composite": 7.81,
 "grade": "B+",
-"cmp": 307.1,
-"chg_pct": -1.33,
-"rvol20": 0.52,
+"cmp": 299.75,
+"chg_pct": -2.54,
+"rvol20": 0.72,
 "integrity_flags": [],
 "bear_case": [
 "No structural negatives surfaced from reported data - which itself deserves suspicion: the un-scorable risks (V1/V2/V4/V5/V6/V7 checklist) are exactly where clean screens die"
@@ -2698,18 +3396,18 @@
 "title": "8-framework ACE scorecard",
 "status": "AUTO",
 "data": {
-"composite": 7.83,
+"composite": 7.81,
 "grade": "B+",
 "coverage": 1.0,
 "coverage_penalty": 0.0,
 "frameworks": {
 "buffett": 9.47,
 "jhunjhunwala": 9.66,
-"pabrai": 9.11,
+"pabrai": 8.97,
 "kacholia": 6.0,
 "kedia": 5.32,
 "blackrock": 8.1,
-"vanguard": 6.42,
+"vanguard": 6.41,
 "damani": 6.14
 },
 "notes": {
@@ -2750,13 +3448,13 @@
 "title": "Technical structure",
 "status": "AUTO",
 "data": {
-"cmp": 307.1,
+"cmp": 299.75,
 "above_200dma": true,
-"dma200_dist_pct": 23.8,
-"dd_from_52wk": -3.5,
-"ret_6m_pct": 39.0,
-"rvol20": 0.52,
-"turnover_cr": 97.42,
+"dma200_dist_pct": 20.4,
+"dd_from_52wk": -5.8,
+"ret_6m_pct": 28.7,
+"rvol20": 0.72,
+"turnover_cr": 95.9,
 "volume_integrity_flags": []
 }
 },
@@ -2769,35 +3467,35 @@
 {
 "symbol": "GESHIP",
 "grade": "A",
-"composite": 8.69,
+"composite": 8.68,
 "pe": 5.3,
 "roe_pct": 26.0
 },
 {
 "symbol": "ACE",
 "grade": "A",
-"composite": 8.53,
+"composite": 8.54,
 "pe": 30.9,
 "roe_pct": 25.2
 },
 {
 "symbol": "TDPOWERSYS",
 "grade": "B+",
-"composite": 7.92,
+"composite": 7.88,
 "pe": 60.8,
 "roe_pct": 29.4
 },
 {
 "symbol": "GPPL",
 "grade": "B+",
-"composite": 7.83,
+"composite": 7.74,
 "pe": 14.5,
 "roe_pct": 22.7
 },
 {
 "symbol": "QPOWER",
 "grade": "B+",
-"composite": 7.69,
+"composite": 7.66,
 "pe": 85.9,
 "roe_pct": 29.4
 }
@@ -2877,9 +3575,9 @@
 "index": "smallcap250",
 "composite": 7.81,
 "grade": "B+",
-"cmp": 44.67,
-"chg_pct": 0.09,
-"rvol20": 0.51,
+"cmp": 44.42,
+"chg_pct": 0.48,
+"rvol20": 0.88,
 "integrity_flags": [],
 "bear_case": [
 "Operating cash flow is DECLINING year-over-year while the score rests on reported profits"
@@ -2926,7 +3624,7 @@
 "frameworks": {
 "buffett": 7.21,
 "jhunjhunwala": 7.97,
-"pabrai": 7.41,
+"pabrai": 7.38,
 "kacholia": 8.22,
 "kedia": 8.34,
 "blackrock": 7.2,
@@ -2971,13 +3669,13 @@
 "title": "Technical structure",
 "status": "AUTO",
 "data": {
-"cmp": 44.67,
+"cmp": 44.42,
 "above_200dma": true,
-"dma200_dist_pct": 5.1,
-"dd_from_52wk": -16.6,
-"ret_6m_pct": 14.4,
-"rvol20": 0.51,
-"turnover_cr": 110.89,
+"dma200_dist_pct": 4.5,
+"dd_from_52wk": -17.0,
+"ret_6m_pct": 11.7,
+"rvol20": 0.88,
+"turnover_cr": 112.87,
 "volume_integrity_flags": []
 }
 },
@@ -2990,14 +3688,14 @@
 {
 "symbol": "LUPIN",
 "grade": "A-",
-"composite": 8.0,
+"composite": 8.01,
 "pe": 18.3,
 "roe_pct": 23.9
 },
 {
 "symbol": "VIJAYA",
-"grade": "A-",
-"composite": 8.0,
+"grade": "B+",
+"composite": 7.98,
 "pe": 81.8,
 "roe_pct": 21.2
 },
@@ -3011,14 +3709,14 @@
 {
 "symbol": "GLAXO",
 "grade": "B+",
-"composite": 7.85,
+"composite": 7.84,
 "pe": 42.8,
 "roe_pct": 63.9
 },
 {
 "symbol": "MARKSANS",
 "grade": "B+",
-"composite": 7.8,
+"composite": 7.78,
 "pe": 23.7,
 "roe_pct": 18.6
 }
@@ -3098,9 +3796,9 @@
 "index": "midcap150",
 "composite": 7.8,
 "grade": "B+",
-"cmp": 397.55,
-"chg_pct": -0.39,
-"rvol20": 0.46,
+"cmp": 382.1,
+"chg_pct": -2.77,
+"rvol20": 1.24,
 "integrity_flags": [],
 "bear_case": [
 "No structural negatives surfaced from reported data - which itself deserves suspicion: the un-scorable risks (V1/V2/V4/V5/V6/V7 checklist) are exactly where clean screens die"
@@ -3192,13 +3890,13 @@
 "title": "Technical structure",
 "status": "AUTO",
 "data": {
-"cmp": 397.55,
+"cmp": 382.1,
 "above_200dma": false,
-"dma200_dist_pct": -20.4,
-"dd_from_52wk": -47.4,
-"ret_6m_pct": -20.1,
-"rvol20": 0.46,
-"turnover_cr": 154.3,
+"dma200_dist_pct": -23.2,
+"dd_from_52wk": -49.5,
+"ret_6m_pct": -25.7,
+"rvol20": 1.24,
+"turnover_cr": 151.07,
 "volume_integrity_flags": []
 }
 },
@@ -3211,23 +3909,30 @@
 {
 "symbol": "IGIL",
 "grade": "A-",
-"composite": 8.38,
+"composite": 8.37,
 "pe": 31.8,
 "roe_pct": null
 },
 {
 "symbol": "SANDUMA",
 "grade": "B+",
-"composite": 7.96,
+"composite": 7.97,
 "pe": 9.3,
 "roe_pct": 25.3
 },
 {
 "symbol": "ACUTAAS",
 "grade": "B+",
-"composite": 7.76,
+"composite": 7.75,
 "pe": 79.6,
 "roe_pct": 26.1
+},
+{
+"symbol": "WELCORP",
+"grade": "B+",
+"composite": 7.72,
+"pe": 24.6,
+"roe_pct": 24.5
 },
 {
 "symbol": "NATIONALUM",
@@ -3235,13 +3940,6 @@
 "composite": 7.71,
 "pe": 7.6,
 "roe_pct": 32.0
-},
-{
-"symbol": "WELCORP",
-"grade": "B+",
-"composite": 7.71,
-"pe": 24.6,
-"roe_pct": 24.5
 }
 ]
 }
@@ -3314,14 +4012,235 @@
 }
 },
 {
+"symbol": "CAMS",
+"name": "Computer Age Management Services Ltd.",
+"index": "smallcap250",
+"composite": 7.76,
+"grade": "B+",
+"cmp": 750.3,
+"chg_pct": -1.59,
+"rvol20": 0.84,
+"integrity_flags": [],
+"bear_case": [
+"No structural negatives surfaced from reported data - which itself deserves suspicion: the un-scorable risks (V1/V2/V4/V5/V6/V7 checklist) are exactly where clean screens die"
+],
+"sector": "Technology",
+"ace_worksheet": {
+"generated_for": "CAMS",
+"name": "Computer Age Management Services Ltd.",
+"mode": "AUTO-DRAFTED PREP - not a decision. Fill MANUAL fields, then set your own ace_score/grade/verdict in leaderboard.json.",
+"sections": [
+{
+"n": 1,
+"title": "Company overview",
+"status": "AUTO",
+"data": {
+"sector": "Technology",
+"index": "smallcap250",
+"mcap_cr": 18107,
+"latest_quarter": "2026-09-30"
+}
+},
+{
+"n": 2,
+"title": "Financial snapshot",
+"status": "AUTO",
+"data": {
+"pe": 35.5,
+"roe_pct": 38.2,
+"op_margin_pct": 39.4,
+"de": 0.05,
+"rev_cagr3y_pct": 16.0,
+"pat_cagr3y_pct": 18.6
+}
+},
+{
+"n": 3,
+"title": "8-framework ACE scorecard",
+"status": "AUTO",
+"data": {
+"composite": 7.76,
+"grade": "B+",
+"coverage": 1.0,
+"coverage_penalty": 0.0,
+"frameworks": {
+"buffett": 9.94,
+"jhunjhunwala": 6.46,
+"pabrai": 7.16,
+"kacholia": 6.47,
+"kedia": 5.52,
+"blackrock": 8.97,
+"vanguard": 8.82,
+"damani": 8.24
+},
+"notes": {
+"buffett": "ROE/margin/leverage/FCF quality",
+"jhunjhunwala": "earnings momentum vs valuation",
+"pabrai": "margin-of-safety / downside protection",
+"kacholia": "3y growth + operating leverage + size runway",
+"kedia": "size + growth runway (promoter % display-only, verify NSE SHP)",
+"blackrock": "liquidity / scale / quality stability",
+"vanguard": "profit consistency / low volatility",
+"damani": "CFO/PAT conversion + margin + valuation"
+}
+}
+},
+{
+"n": 4,
+"title": "Veto checklist",
+"status": "PARTIAL-AUTO",
+"data": {
+"V3_automated": {
+"de_ratio": 0.05,
+"cfo_trend": "stable/rising"
+},
+"triggered": [],
+"manual_verify": {
+"V1": "SEBI / ED / exchange action - verify on SEBI + NSE surveillance lists",
+"V2": "Promoter pledge > 50% - verify NSE shareholding pattern",
+"V4": "Qualified audit opinion - verify latest annual report",
+"V5": "Promoter stake drop > 10% in 12 months - verify shareholding history",
+"V6": "Related-party transactions - verify RPT disclosures in annual report; value siphoning via related entities destroys more Indian small/midcaps than pledges do",
+"V7": "Auditor change / resignation in last 24 months - verify NSE announcements; a resigning auditor is a fire alarm"
+},
+"instruction": "V1/V2/V4-V7 need your read of NSE/BSE/SEBI filings - use the search queries in section 8."
+}
+},
+{
+"n": 5,
+"title": "Technical structure",
+"status": "AUTO",
+"data": {
+"cmp": 750.3,
+"above_200dma": true,
+"dma200_dist_pct": 3.0,
+"dd_from_52wk": -9.1,
+"ret_6m_pct": -2.2,
+"rvol20": 0.84,
+"turnover_cr": 126.93,
+"volume_integrity_flags": []
+}
+},
+{
+"n": 6,
+"title": "Sector peer comparison",
+"status": "AUTO",
+"data": {
+"peers": [
+{
+"symbol": "NEWGEN",
+"grade": "B+",
+"composite": 7.98,
+"pe": 23.8,
+"roe_pct": null
+},
+{
+"symbol": "ASTRAMICRO",
+"grade": "B+",
+"composite": 7.73,
+"pe": 76.0,
+"roe_pct": 17.2
+},
+{
+"symbol": "BORORENEW",
+"grade": "B+",
+"composite": 7.63,
+"pe": 13.2,
+"roe_pct": 29.9
+},
+{
+"symbol": "EMMVEE",
+"grade": "B+",
+"composite": 7.55,
+"pe": 12.8,
+"roe_pct": 53.1
+},
+{
+"symbol": "KFINTECH",
+"grade": "B",
+"composite": 7.49,
+"pe": 49.1,
+"roe_pct": 22.6
+}
+]
+}
+},
+{
+"n": 7,
+"title": "Auto-generated bear case",
+"status": "AUTO",
+"data": {
+"bullets": [
+"No structural negatives surfaced from reported data - which itself deserves suspicion: the un-scorable risks (V1/V2/V4/V5/V6/V7 checklist) are exactly where clean screens die"
+]
+}
+},
+{
+"n": 8,
+"title": "Mandatory web searches (6)",
+"status": "MANUAL",
+"data": {
+"queries": [
+"\"Computer Age Management Services Ltd.\" promoter pledge shareholding pattern 2026",
+"\"Computer Age Management Services Ltd.\" SEBI NSE BSE surveillance action order",
+"\"Computer Age Management Services Ltd.\" related party transactions annual report",
+"\"Computer Age Management Services Ltd.\" auditor resignation qualified opinion",
+"\"Computer Age Management Services Ltd.\" management commentary concall latest quarter",
+"\"CAMS\" NSE stock news multibagger analysis 2026"
+],
+"instruction": "Run these 6 searches; log findings before scoring moat/management/governance below."
+}
+},
+{
+"n": 9,
+"title": "Qualitative judgment",
+"status": "MANUAL",
+"data": {
+"moat_narrative": null,
+"management_candor": null,
+"scuttlebutt_notes": null,
+"governance_read": null,
+"ai_draft": null,
+"instruction": "This is the layer ACE exists for - the fields above stay None until YOU fill them. If an ai_draft is present below, it's an unreviewed starting point from web search, not a conclusion - confirm, edit, or reject it."
+}
+},
+{
+"n": 10,
+"title": "Trade plan / scenario",
+"status": "MANUAL",
+"data": {
+"technical_reference": null,
+"entry_zone": null,
+"stop": null,
+"target": null,
+"rr": null,
+"theme_tag": null,
+"instruction": "Fill this in during your deep-dive."
+}
+},
+{
+"n": 11,
+"title": "Verdict",
+"status": "MANUAL",
+"data": {
+"ace_score": null,
+"grade": null,
+"verdict": null,
+"instruction": "Once decided, add/update this stock in data/leaderboard.json (or ask Claude to)."
+}
+}
+]
+}
+},
+{
 "symbol": "INDIAMART",
 "name": "Indiamart Intermesh Ltd.",
 "index": "smallcap250",
-"composite": 7.77,
+"composite": 7.76,
 "grade": "B+",
-"cmp": 1513.6,
-"chg_pct": -0.15,
-"rvol20": 0.6,
+"cmp": 1487.0,
+"chg_pct": -1.22,
+"rvol20": 1.09,
 "integrity_flags": [],
 "bear_case": [
 "Only 73% framework coverage - jhunjhunwala, kedia could not be scored; the composite flatters what the data cannot see"
@@ -3361,17 +4280,17 @@
 "title": "8-framework ACE scorecard",
 "status": "AUTO",
 "data": {
-"composite": 7.77,
+"composite": 7.76,
 "grade": "B+",
 "coverage": 0.73,
 "coverage_penalty": 0.54,
 "frameworks": {
 "buffett": 9.68,
 "jhunjhunwala": null,
-"pabrai": 7.38,
+"pabrai": 7.3,
 "kacholia": 6.97,
 "kedia": null,
-"blackrock": 6.63,
+"blackrock": 6.64,
 "vanguard": 9.28,
 "damani": 9.28
 },
@@ -3413,13 +4332,13 @@
 "title": "Technical structure",
 "status": "AUTO",
 "data": {
-"cmp": 1513.6,
+"cmp": 1487.0,
 "above_200dma": false,
-"dma200_dist_pct": -17.1,
-"dd_from_52wk": -32.0,
-"ret_6m_pct": -20.9,
-"rvol20": 0.6,
-"turnover_cr": 9.97,
+"dma200_dist_pct": -18.3,
+"dd_from_52wk": -33.2,
+"ret_6m_pct": -25.3,
+"rvol20": 1.09,
+"turnover_cr": 10.04,
 "volume_integrity_flags": []
 }
 },
@@ -3432,35 +4351,35 @@
 {
 "symbol": "SJS",
 "grade": "A-",
-"composite": 8.27,
+"composite": 8.3,
 "pe": 30.5,
 "roe_pct": 25.7
 },
 {
 "symbol": "HEROMOTOCO",
-"grade": "A-",
-"composite": 8.0,
+"grade": "B+",
+"composite": 7.97,
 "pe": 18.4,
 "roe_pct": 26.9
 },
 {
-"symbol": "JAMNAAUTO",
-"grade": "B+",
-"composite": 7.77,
-"pe": 19.8,
-"roe_pct": 22.5
-},
-{
 "symbol": "GOLDIAM",
 "grade": "B+",
-"composite": 7.67,
+"composite": 7.91,
 "pe": 15.5,
 "roe_pct": 20.2
 },
 {
+"symbol": "JAMNAAUTO",
+"grade": "B+",
+"composite": 7.75,
+"pe": 19.8,
+"roe_pct": 22.5
+},
+{
 "symbol": "CHALET",
 "grade": "B+",
-"composite": 7.66,
+"composite": 7.68,
 "pe": 32.7,
 "roe_pct": 15.9
 }
@@ -3538,11 +4457,11 @@
 "symbol": "KARURVYSYA",
 "name": "Karur Vysya Bank Ltd.",
 "index": "smallcap250",
-"composite": 7.77,
+"composite": 7.76,
 "grade": "B+",
-"cmp": 325.75,
-"chg_pct": -3.09,
-"rvol20": 3.66,
+"cmp": 321.4,
+"chg_pct": 1.55,
+"rvol20": 1.1,
 "integrity_flags": [],
 "bear_case": [
 "Operating cash flow is DECLINING year-over-year while the score rests on reported profits"
@@ -3582,18 +4501,18 @@
 "title": "8-framework ACE scorecard",
 "status": "AUTO",
 "data": {
-"composite": 7.77,
+"composite": 7.76,
 "grade": "B+",
 "coverage": 1.0,
 "coverage_penalty": 0.0,
 "frameworks": {
 "buffett": 7.27,
 "jhunjhunwala": 8.1,
-"pabrai": 8.39,
+"pabrai": 8.32,
 "kacholia": 7.06,
 "kedia": 7.03,
 "blackrock": 9.82,
-"vanguard": 8.3,
+"vanguard": 8.29,
 "damani": 6.4
 },
 "notes": {
@@ -3634,13 +4553,13 @@
 "title": "Technical structure",
 "status": "AUTO",
 "data": {
-"cmp": 325.75,
+"cmp": 321.4,
 "above_200dma": true,
-"dma200_dist_pct": 2.3,
-"dd_from_52wk": -17.2,
-"ret_6m_pct": 19.0,
-"rvol20": 3.66,
-"turnover_cr": 187.43,
+"dma200_dist_pct": 1.0,
+"dd_from_52wk": -18.3,
+"ret_6m_pct": 12.0,
+"rvol20": 1.1,
+"turnover_cr": 200.05,
 "volume_integrity_flags": []
 }
 },
@@ -3653,28 +4572,28 @@
 {
 "symbol": "MCX",
 "grade": "A+",
-"composite": 9.04,
+"composite": 9.01,
 "pe": 70.8,
 "roe_pct": 44.4
 },
 {
 "symbol": "INDIANB",
 "grade": "A-",
-"composite": 8.2,
+"composite": 8.19,
 "pe": 9.4,
 "roe_pct": 16.1
 },
 {
 "symbol": "ANANDRATHI",
 "grade": "B+",
-"composite": 7.95,
+"composite": 7.94,
 "pe": 90.1,
 "roe_pct": 43.0
 },
 {
 "symbol": "DCBBANK",
 "grade": "B+",
-"composite": 7.91,
+"composite": 7.89,
 "pe": 8.4,
 "roe_pct": 13.0
 },
@@ -3759,11 +4678,11 @@
 "symbol": "ACUTAAS",
 "name": "Acutaas Chemicals Ltd.",
 "index": "smallcap250",
-"composite": 7.76,
+"composite": 7.75,
 "grade": "B+",
-"cmp": 4250.0,
-"chg_pct": -0.63,
-"rvol20": 0.72,
+"cmp": 4189.7,
+"chg_pct": -2.16,
+"rvol20": 0.76,
 "integrity_flags": [],
 "bear_case": [
 "PE 79.6 is 2.6x the current universe median (31) - priced for perfection in this regime"
@@ -3803,14 +4722,14 @@
 "title": "8-framework ACE scorecard",
 "status": "AUTO",
 "data": {
-"composite": 7.76,
+"composite": 7.75,
 "grade": "B+",
 "coverage": 1.0,
 "coverage_penalty": 0.0,
 "frameworks": {
 "buffett": 7.97,
 "jhunjhunwala": 8.79,
-"pabrai": 7.32,
+"pabrai": 7.23,
 "kacholia": 8.59,
 "kedia": 5.68,
 "blackrock": 10.0,
@@ -3855,13 +4774,13 @@
 "title": "Technical structure",
 "status": "AUTO",
 "data": {
-"cmp": 4250.0,
+"cmp": 4189.7,
 "above_200dma": true,
-"dma200_dist_pct": 36.1,
-"dd_from_52wk": -2.3,
-"ret_6m_pct": 36.0,
-"rvol20": 0.72,
-"turnover_cr": 173.29,
+"dma200_dist_pct": 33.3,
+"dd_from_52wk": -3.7,
+"ret_6m_pct": 35.4,
+"rvol20": 0.76,
+"turnover_cr": 166.2,
 "volume_integrity_flags": []
 }
 },
@@ -3874,14 +4793,14 @@
 {
 "symbol": "IGIL",
 "grade": "A-",
-"composite": 8.38,
+"composite": 8.37,
 "pe": 31.8,
 "roe_pct": null
 },
 {
 "symbol": "SANDUMA",
 "grade": "B+",
-"composite": 7.96,
+"composite": 7.97,
 "pe": 9.3,
 "roe_pct": 25.3
 },
@@ -3893,18 +4812,18 @@
 "roe_pct": 40.9
 },
 {
+"symbol": "WELCORP",
+"grade": "B+",
+"composite": 7.72,
+"pe": 24.6,
+"roe_pct": 24.5
+},
+{
 "symbol": "NATIONALUM",
 "grade": "B+",
 "composite": 7.71,
 "pe": 7.6,
 "roe_pct": 32.0
-},
-{
-"symbol": "WELCORP",
-"grade": "B+",
-"composite": 7.71,
-"pe": 24.6,
-"roe_pct": 24.5
 }
 ]
 }
@@ -3977,456 +4896,14 @@
 }
 },
 {
-"symbol": "CAMS",
-"name": "Computer Age Management Services Ltd.",
-"index": "smallcap250",
-"composite": 7.74,
-"grade": "B+",
-"cmp": 728.2,
-"chg_pct": -0.86,
-"rvol20": 0.67,
-"integrity_flags": [],
-"bear_case": [
-"No structural negatives surfaced from reported data - which itself deserves suspicion: the un-scorable risks (V1/V2/V4/V5/V6/V7 checklist) are exactly where clean screens die"
-],
-"sector": "Technology",
-"ace_worksheet": {
-"generated_for": "CAMS",
-"name": "Computer Age Management Services Ltd.",
-"mode": "AUTO-DRAFTED PREP - not a decision. Fill MANUAL fields, then set your own ace_score/grade/verdict in leaderboard.json.",
-"sections": [
-{
-"n": 1,
-"title": "Company overview",
-"status": "AUTO",
-"data": {
-"sector": "Technology",
-"index": "smallcap250",
-"mcap_cr": 18107,
-"latest_quarter": "2026-09-30"
-}
-},
-{
-"n": 2,
-"title": "Financial snapshot",
-"status": "AUTO",
-"data": {
-"pe": 35.5,
-"roe_pct": 38.2,
-"op_margin_pct": 39.4,
-"de": 0.05,
-"rev_cagr3y_pct": 16.0,
-"pat_cagr3y_pct": 18.6
-}
-},
-{
-"n": 3,
-"title": "8-framework ACE scorecard",
-"status": "AUTO",
-"data": {
-"composite": 7.74,
-"grade": "B+",
-"coverage": 1.0,
-"coverage_penalty": 0.0,
-"frameworks": {
-"buffett": 9.94,
-"jhunjhunwala": 6.46,
-"pabrai": 6.93,
-"kacholia": 6.47,
-"kedia": 5.52,
-"blackrock": 8.97,
-"vanguard": 8.85,
-"damani": 8.24
-},
-"notes": {
-"buffett": "ROE/margin/leverage/FCF quality",
-"jhunjhunwala": "earnings momentum vs valuation",
-"pabrai": "margin-of-safety / downside protection",
-"kacholia": "3y growth + operating leverage + size runway",
-"kedia": "size + growth runway (promoter % display-only, verify NSE SHP)",
-"blackrock": "liquidity / scale / quality stability",
-"vanguard": "profit consistency / low volatility",
-"damani": "CFO/PAT conversion + margin + valuation"
-}
-}
-},
-{
-"n": 4,
-"title": "Veto checklist",
-"status": "PARTIAL-AUTO",
-"data": {
-"V3_automated": {
-"de_ratio": 0.05,
-"cfo_trend": "stable/rising"
-},
-"triggered": [],
-"manual_verify": {
-"V1": "SEBI / ED / exchange action - verify on SEBI + NSE surveillance lists",
-"V2": "Promoter pledge > 50% - verify NSE shareholding pattern",
-"V4": "Qualified audit opinion - verify latest annual report",
-"V5": "Promoter stake drop > 10% in 12 months - verify shareholding history",
-"V6": "Related-party transactions - verify RPT disclosures in annual report; value siphoning via related entities destroys more Indian small/midcaps than pledges do",
-"V7": "Auditor change / resignation in last 24 months - verify NSE announcements; a resigning auditor is a fire alarm"
-},
-"instruction": "V1/V2/V4-V7 need your read of NSE/BSE/SEBI filings - use the search queries in section 8."
-}
-},
-{
-"n": 5,
-"title": "Technical structure",
-"status": "AUTO",
-"data": {
-"cmp": 728.2,
-"above_200dma": true,
-"dma200_dist_pct": 0.1,
-"dd_from_52wk": -11.8,
-"ret_6m_pct": 2.1,
-"rvol20": 0.67,
-"turnover_cr": 116.44,
-"volume_integrity_flags": []
-}
-},
-{
-"n": 6,
-"title": "Sector peer comparison",
-"status": "AUTO",
-"data": {
-"peers": [
-{
-"symbol": "NEWGEN",
-"grade": "B+",
-"composite": 7.98,
-"pe": 23.8,
-"roe_pct": null
-},
-{
-"symbol": "ASTRAMICRO",
-"grade": "B+",
-"composite": 7.77,
-"pe": 76.0,
-"roe_pct": 17.2
-},
-{
-"symbol": "BORORENEW",
-"grade": "B+",
-"composite": 7.65,
-"pe": 13.2,
-"roe_pct": 29.9
-},
-{
-"symbol": "EMMVEE",
-"grade": "B+",
-"composite": 7.6,
-"pe": 12.8,
-"roe_pct": 53.1
-},
-{
-"symbol": "KFINTECH",
-"grade": "B+",
-"composite": 7.5,
-"pe": 49.1,
-"roe_pct": 22.6
-}
-]
-}
-},
-{
-"n": 7,
-"title": "Auto-generated bear case",
-"status": "AUTO",
-"data": {
-"bullets": [
-"No structural negatives surfaced from reported data - which itself deserves suspicion: the un-scorable risks (V1/V2/V4/V5/V6/V7 checklist) are exactly where clean screens die"
-]
-}
-},
-{
-"n": 8,
-"title": "Mandatory web searches (6)",
-"status": "MANUAL",
-"data": {
-"queries": [
-"\"Computer Age Management Services Ltd.\" promoter pledge shareholding pattern 2026",
-"\"Computer Age Management Services Ltd.\" SEBI NSE BSE surveillance action order",
-"\"Computer Age Management Services Ltd.\" related party transactions annual report",
-"\"Computer Age Management Services Ltd.\" auditor resignation qualified opinion",
-"\"Computer Age Management Services Ltd.\" management commentary concall latest quarter",
-"\"CAMS\" NSE stock news multibagger analysis 2026"
-],
-"instruction": "Run these 6 searches; log findings before scoring moat/management/governance below."
-}
-},
-{
-"n": 9,
-"title": "Qualitative judgment",
-"status": "MANUAL",
-"data": {
-"moat_narrative": null,
-"management_candor": null,
-"scuttlebutt_notes": null,
-"governance_read": null,
-"ai_draft": null,
-"instruction": "This is the layer ACE exists for - the fields above stay None until YOU fill them. If an ai_draft is present below, it's an unreviewed starting point from web search, not a conclusion - confirm, edit, or reject it."
-}
-},
-{
-"n": 10,
-"title": "Trade plan / scenario",
-"status": "MANUAL",
-"data": {
-"technical_reference": null,
-"entry_zone": null,
-"stop": null,
-"target": null,
-"rr": null,
-"theme_tag": null,
-"instruction": "Fill this in during your deep-dive."
-}
-},
-{
-"n": 11,
-"title": "Verdict",
-"status": "MANUAL",
-"data": {
-"ace_score": null,
-"grade": null,
-"verdict": null,
-"instruction": "Once decided, add/update this stock in data/leaderboard.json (or ask Claude to)."
-}
-}
-]
-}
-},
-{
-"symbol": "NATIONALUM",
-"name": "National Aluminium Co. Ltd.",
-"index": "midcap150",
-"composite": 7.71,
-"grade": "B+",
-"cmp": 296.3,
-"chg_pct": -1.59,
-"rvol20": 0.47,
-"integrity_flags": [],
-"bear_case": [
-"No structural negatives surfaced from reported data - which itself deserves suspicion: the un-scorable risks (V1/V2/V4/V5/V6/V7 checklist) are exactly where clean screens die"
-],
-"sector": "Basic Materials",
-"ace_worksheet": {
-"generated_for": "NATIONALUM",
-"name": "National Aluminium Co. Ltd.",
-"mode": "AUTO-DRAFTED PREP - not a decision. Fill MANUAL fields, then set your own ace_score/grade/verdict in leaderboard.json.",
-"sections": [
-{
-"n": 1,
-"title": "Company overview",
-"status": "AUTO",
-"data": {
-"sector": "Basic Materials",
-"index": "midcap150",
-"mcap_cr": 54419,
-"latest_quarter": "2026-09-30"
-}
-},
-{
-"n": 2,
-"title": "Financial snapshot",
-"status": "AUTO",
-"data": {
-"pe": 7.6,
-"roe_pct": 32.0,
-"op_margin_pct": 43.5,
-"de": 0.01,
-"rev_cagr3y_pct": 7.8,
-"pat_cagr3y_pct": 59.3
-}
-},
-{
-"n": 3,
-"title": "8-framework ACE scorecard",
-"status": "AUTO",
-"data": {
-"composite": 7.71,
-"grade": "B+",
-"coverage": 1.0,
-"coverage_penalty": 0.0,
-"frameworks": {
-"buffett": 9.99,
-"jhunjhunwala": 6.73,
-"pabrai": 7.26,
-"kacholia": 5.53,
-"kedia": 5.28,
-"blackrock": 9.61,
-"vanguard": 7.33,
-"damani": 9.54
-},
-"notes": {
-"buffett": "ROE/margin/leverage/FCF quality",
-"jhunjhunwala": "earnings momentum vs valuation",
-"pabrai": "margin-of-safety / downside protection",
-"kacholia": "3y growth + operating leverage + size runway",
-"kedia": "size + growth runway (promoter % display-only, verify NSE SHP)",
-"blackrock": "liquidity / scale / quality stability",
-"vanguard": "profit consistency / low volatility",
-"damani": "CFO/PAT conversion + margin + valuation"
-}
-}
-},
-{
-"n": 4,
-"title": "Veto checklist",
-"status": "PARTIAL-AUTO",
-"data": {
-"V3_automated": {
-"de_ratio": 0.01,
-"cfo_trend": "stable/rising"
-},
-"triggered": [],
-"manual_verify": {
-"V1": "SEBI / ED / exchange action - verify on SEBI + NSE surveillance lists",
-"V2": "Promoter pledge > 50% - verify NSE shareholding pattern",
-"V4": "Qualified audit opinion - verify latest annual report",
-"V5": "Promoter stake drop > 10% in 12 months - verify shareholding history",
-"V6": "Related-party transactions - verify RPT disclosures in annual report; value siphoning via related entities destroys more Indian small/midcaps than pledges do",
-"V7": "Auditor change / resignation in last 24 months - verify NSE announcements; a resigning auditor is a fire alarm"
-},
-"instruction": "V1/V2/V4-V7 need your read of NSE/BSE/SEBI filings - use the search queries in section 8."
-}
-},
-{
-"n": 5,
-"title": "Technical structure",
-"status": "AUTO",
-"data": {
-"cmp": 296.3,
-"above_200dma": false,
-"dma200_dist_pct": -17.6,
-"dd_from_52wk": -31.5,
-"ret_6m_pct": -18.7,
-"rvol20": 0.47,
-"turnover_cr": 202.96,
-"volume_integrity_flags": []
-}
-},
-{
-"n": 6,
-"title": "Sector peer comparison",
-"status": "AUTO",
-"data": {
-"peers": [
-{
-"symbol": "IGIL",
-"grade": "A-",
-"composite": 8.38,
-"pe": 31.8,
-"roe_pct": null
-},
-{
-"symbol": "SANDUMA",
-"grade": "B+",
-"composite": 7.96,
-"pe": 9.3,
-"roe_pct": 25.3
-},
-{
-"symbol": "HINDCOPPER",
-"grade": "B+",
-"composite": 7.8,
-"pe": 26.2,
-"roe_pct": 40.9
-},
-{
-"symbol": "ACUTAAS",
-"grade": "B+",
-"composite": 7.76,
-"pe": 79.6,
-"roe_pct": 26.1
-},
-{
-"symbol": "WELCORP",
-"grade": "B+",
-"composite": 7.71,
-"pe": 24.6,
-"roe_pct": 24.5
-}
-]
-}
-},
-{
-"n": 7,
-"title": "Auto-generated bear case",
-"status": "AUTO",
-"data": {
-"bullets": [
-"No structural negatives surfaced from reported data - which itself deserves suspicion: the un-scorable risks (V1/V2/V4/V5/V6/V7 checklist) are exactly where clean screens die"
-]
-}
-},
-{
-"n": 8,
-"title": "Mandatory web searches (6)",
-"status": "MANUAL",
-"data": {
-"queries": [
-"\"National Aluminium Co. Ltd.\" promoter pledge shareholding pattern 2026",
-"\"National Aluminium Co. Ltd.\" SEBI NSE BSE surveillance action order",
-"\"National Aluminium Co. Ltd.\" related party transactions annual report",
-"\"National Aluminium Co. Ltd.\" auditor resignation qualified opinion",
-"\"National Aluminium Co. Ltd.\" management commentary concall latest quarter",
-"\"NATIONALUM\" NSE stock news multibagger analysis 2026"
-],
-"instruction": "Run these 6 searches; log findings before scoring moat/management/governance below."
-}
-},
-{
-"n": 9,
-"title": "Qualitative judgment",
-"status": "MANUAL",
-"data": {
-"moat_narrative": null,
-"management_candor": null,
-"scuttlebutt_notes": null,
-"governance_read": null,
-"ai_draft": null,
-"instruction": "This is the layer ACE exists for - the fields above stay None until YOU fill them. If an ai_draft is present below, it's an unreviewed starting point from web search, not a conclusion - confirm, edit, or reject it."
-}
-},
-{
-"n": 10,
-"title": "Trade plan / scenario",
-"status": "MANUAL",
-"data": {
-"technical_reference": null,
-"entry_zone": null,
-"stop": null,
-"target": null,
-"rr": null,
-"theme_tag": null,
-"instruction": "Fill this in during your deep-dive."
-}
-},
-{
-"n": 11,
-"title": "Verdict",
-"status": "MANUAL",
-"data": {
-"ace_score": null,
-"grade": null,
-"verdict": null,
-"instruction": "Once decided, add/update this stock in data/leaderboard.json (or ask Claude to)."
-}
-}
-]
-}
-},
-{
 "symbol": "WELCORP",
 "name": "Welspun Corp Ltd.",
 "index": "smallcap250",
-"composite": 7.71,
+"composite": 7.72,
 "grade": "B+",
-"cmp": 2202.6,
-"chg_pct": -4.27,
-"rvol20": 0.87,
+"cmp": 2213.2,
+"chg_pct": 2.5,
+"rvol20": 1.08,
 "integrity_flags": [],
 "bear_case": [
 "No structural negatives surfaced from reported data - which itself deserves suspicion: the un-scorable risks (V1/V2/V4/V5/V6/V7 checklist) are exactly where clean screens die"
@@ -4466,14 +4943,14 @@
 "title": "8-framework ACE scorecard",
 "status": "AUTO",
 "data": {
-"composite": 7.71,
+"composite": 7.72,
 "grade": "B+",
 "coverage": 1.0,
 "coverage_penalty": 0.0,
 "frameworks": {
 "buffett": 8.05,
 "jhunjhunwala": 9.35,
-"pabrai": 6.31,
+"pabrai": 6.35,
 "kacholia": 6.54,
 "kedia": 6.67,
 "blackrock": 9.63,
@@ -4518,13 +4995,13 @@
 "title": "Technical structure",
 "status": "AUTO",
 "data": {
-"cmp": 2202.6,
+"cmp": 2213.2,
 "above_200dma": true,
-"dma200_dist_pct": 26.9,
-"dd_from_52wk": -22.5,
-"ret_6m_pct": 59.1,
-"rvol20": 0.87,
-"turnover_cr": 165.1,
+"dma200_dist_pct": 26.5,
+"dd_from_52wk": -22.1,
+"ret_6m_pct": 60.9,
+"rvol20": 1.08,
+"turnover_cr": 161.31,
 "volume_integrity_flags": []
 }
 },
@@ -4537,14 +5014,14 @@
 {
 "symbol": "IGIL",
 "grade": "A-",
-"composite": 8.38,
+"composite": 8.37,
 "pe": 31.8,
 "roe_pct": null
 },
 {
 "symbol": "SANDUMA",
 "grade": "B+",
-"composite": 7.96,
+"composite": 7.97,
 "pe": 9.3,
 "roe_pct": 25.3
 },
@@ -4558,7 +5035,7 @@
 {
 "symbol": "ACUTAAS",
 "grade": "B+",
-"composite": 7.76,
+"composite": 7.75,
 "pe": 79.6,
 "roe_pct": 26.1
 },
@@ -4640,23 +5117,22 @@
 }
 },
 {
-"symbol": "LALPATHLAB",
-"name": "Dr. Lal Path Labs Ltd.",
-"index": "smallcap250",
-"composite": 7.68,
+"symbol": "NATIONALUM",
+"name": "National Aluminium Co. Ltd.",
+"index": "midcap150",
+"composite": 7.71,
 "grade": "B+",
-"cmp": 1999.5,
-"chg_pct": -0.69,
-"rvol20": 0.66,
+"cmp": 298.5,
+"chg_pct": 0.25,
+"rvol20": 0.56,
 "integrity_flags": [],
 "bear_case": [
-"PE 57.4 is 1.9x the current universe median (31) - priced for perfection in this regime",
-"Only 73% framework coverage - jhunjhunwala, kedia could not be scored; the composite flatters what the data cannot see"
+"No structural negatives surfaced from reported data - which itself deserves suspicion: the un-scorable risks (V1/V2/V4/V5/V6/V7 checklist) are exactly where clean screens die"
 ],
-"sector": "Healthcare",
+"sector": "Basic Materials",
 "ace_worksheet": {
-"generated_for": "LALPATHLAB",
-"name": "Dr. Lal Path Labs Ltd.",
+"generated_for": "NATIONALUM",
+"name": "National Aluminium Co. Ltd.",
 "mode": "AUTO-DRAFTED PREP - not a decision. Fill MANUAL fields, then set your own ace_score/grade/verdict in leaderboard.json.",
 "sections": [
 {
@@ -4664,9 +5140,9 @@
 "title": "Company overview",
 "status": "AUTO",
 "data": {
-"sector": "Healthcare",
-"index": "smallcap250",
-"mcap_cr": 33442,
+"sector": "Basic Materials",
+"index": "midcap150",
+"mcap_cr": 54419,
 "latest_quarter": "2026-09-30"
 }
 },
@@ -4675,12 +5151,12 @@
 "title": "Financial snapshot",
 "status": "AUTO",
 "data": {
-"pe": 57.4,
-"roe_pct": 22.6,
-"op_margin_pct": 23.8,
-"de": 0.08,
-"rev_cagr3y_pct": 11.1,
-"pat_cagr3y_pct": 28.3
+"pe": 7.6,
+"roe_pct": 32.0,
+"op_margin_pct": 43.5,
+"de": 0.01,
+"rev_cagr3y_pct": 7.8,
+"pat_cagr3y_pct": 59.3
 }
 },
 {
@@ -4688,19 +5164,19 @@
 "title": "8-framework ACE scorecard",
 "status": "AUTO",
 "data": {
-"composite": 7.68,
+"composite": 7.71,
 "grade": "B+",
-"coverage": 0.73,
-"coverage_penalty": 0.54,
+"coverage": 1.0,
+"coverage_penalty": 0.0,
 "frameworks": {
-"buffett": 9.45,
-"jhunjhunwala": null,
-"pabrai": 7.22,
-"kacholia": 5.98,
-"kedia": null,
-"blackrock": 10.0,
-"vanguard": 9.0,
-"damani": 6.93
+"buffett": 9.99,
+"jhunjhunwala": 6.73,
+"pabrai": 7.31,
+"kacholia": 5.53,
+"kedia": 5.28,
+"blackrock": 9.61,
+"vanguard": 7.35,
+"damani": 9.54
 },
 "notes": {
 "buffett": "ROE/margin/leverage/FCF quality",
@@ -4720,7 +5196,7 @@
 "status": "PARTIAL-AUTO",
 "data": {
 "V3_automated": {
-"de_ratio": 0.08,
+"de_ratio": 0.01,
 "cfo_trend": "stable/rising"
 },
 "triggered": [],
@@ -4740,13 +5216,13 @@
 "title": "Technical structure",
 "status": "AUTO",
 "data": {
-"cmp": 1999.5,
-"above_200dma": true,
-"dma200_dist_pct": 16.8,
-"dd_from_52wk": -2.3,
-"ret_6m_pct": 26.4,
-"rvol20": 0.66,
-"turnover_cr": 67.11,
+"cmp": 298.5,
+"above_200dma": false,
+"dma200_dist_pct": -16.9,
+"dd_from_52wk": -30.9,
+"ret_6m_pct": -20.7,
+"rvol20": 0.56,
+"turnover_cr": 195.18,
 "volume_integrity_flags": []
 }
 },
@@ -4757,39 +5233,39 @@
 "data": {
 "peers": [
 {
-"symbol": "LUPIN",
+"symbol": "IGIL",
 "grade": "A-",
-"composite": 8.0,
-"pe": 18.3,
-"roe_pct": 23.9
+"composite": 8.37,
+"pe": 31.8,
+"roe_pct": null
 },
 {
-"symbol": "VIJAYA",
-"grade": "A-",
-"composite": 8.0,
-"pe": 81.8,
-"roe_pct": 21.2
-},
-{
-"symbol": "PGHL",
+"symbol": "SANDUMA",
 "grade": "B+",
-"composite": 7.91,
-"pe": 27.6,
-"roe_pct": 59.5
+"composite": 7.97,
+"pe": 9.3,
+"roe_pct": 25.3
 },
 {
-"symbol": "GLAXO",
+"symbol": "HINDCOPPER",
 "grade": "B+",
-"composite": 7.85,
-"pe": 42.8,
-"roe_pct": 63.9
+"composite": 7.8,
+"pe": 26.2,
+"roe_pct": 40.9
 },
 {
-"symbol": "SAGILITY",
+"symbol": "ACUTAAS",
 "grade": "B+",
-"composite": 7.81,
-"pe": 20.3,
-"roe_pct": 10.7
+"composite": 7.75,
+"pe": 79.6,
+"roe_pct": 26.1
+},
+{
+"symbol": "WELCORP",
+"grade": "B+",
+"composite": 7.72,
+"pe": 24.6,
+"roe_pct": 24.5
 }
 ]
 }
@@ -4800,8 +5276,7 @@
 "status": "AUTO",
 "data": {
 "bullets": [
-"PE 57.4 is 1.9x the current universe median (31) - priced for perfection in this regime",
-"Only 73% framework coverage - jhunjhunwala, kedia could not be scored; the composite flatters what the data cannot see"
+"No structural negatives surfaced from reported data - which itself deserves suspicion: the un-scorable risks (V1/V2/V4/V5/V6/V7 checklist) are exactly where clean screens die"
 ]
 }
 },
@@ -4811,12 +5286,12 @@
 "status": "MANUAL",
 "data": {
 "queries": [
-"\"Dr. Lal Path Labs Ltd.\" promoter pledge shareholding pattern 2026",
-"\"Dr. Lal Path Labs Ltd.\" SEBI NSE BSE surveillance action order",
-"\"Dr. Lal Path Labs Ltd.\" related party transactions annual report",
-"\"Dr. Lal Path Labs Ltd.\" auditor resignation qualified opinion",
-"\"Dr. Lal Path Labs Ltd.\" management commentary concall latest quarter",
-"\"LALPATHLAB\" NSE stock news multibagger analysis 2026"
+"\"National Aluminium Co. Ltd.\" promoter pledge shareholding pattern 2026",
+"\"National Aluminium Co. Ltd.\" SEBI NSE BSE surveillance action order",
+"\"National Aluminium Co. Ltd.\" related party transactions annual report",
+"\"National Aluminium Co. Ltd.\" auditor resignation qualified opinion",
+"\"National Aluminium Co. Ltd.\" management commentary concall latest quarter",
+"\"NATIONALUM\" NSE stock news multibagger analysis 2026"
 ],
 "instruction": "Run these 6 searches; log findings before scoring moat/management/governance below."
 }
@@ -4863,22 +5338,23 @@
 }
 },
 {
-"symbol": "EMMVEE",
-"name": "Emmvee Photovoltaic Power Ltd.",
-"index": "smallcap250",
-"composite": 7.6,
+"symbol": "AJANTPHARM",
+"name": "Ajanta Pharmaceuticals Ltd.",
+"index": "midcap150",
+"composite": 7.58,
 "grade": "B+",
-"cmp": 260.8,
-"chg_pct": 1.2,
-"rvol20": 0.79,
+"cmp": 3342.2,
+"chg_pct": 0.13,
+"rvol20": 1.13,
 "integrity_flags": [],
 "bear_case": [
-"Operating cash flow is DECLINING year-over-year while the score rests on reported profits"
+"Operating cash flow is DECLINING year-over-year while the score rests on reported profits",
+"Only 73% framework coverage - jhunjhunwala, kedia could not be scored; the composite flatters what the data cannot see"
 ],
-"sector": "Technology",
+"sector": "Healthcare",
 "ace_worksheet": {
-"generated_for": "EMMVEE",
-"name": "Emmvee Photovoltaic Power Ltd.",
+"generated_for": "AJANTPHARM",
+"name": "Ajanta Pharmaceuticals Ltd.",
 "mode": "AUTO-DRAFTED PREP - not a decision. Fill MANUAL fields, then set your own ace_score/grade/verdict in leaderboard.json.",
 "sections": [
 {
@@ -4886,9 +5362,9 @@
 "title": "Company overview",
 "status": "AUTO",
 "data": {
-"sector": "Technology",
-"index": "smallcap250",
-"mcap_cr": 18139,
+"sector": "Healthcare",
+"index": "midcap150",
+"mcap_cr": 41468,
 "latest_quarter": "2026-09-30"
 }
 },
@@ -4897,12 +5373,12 @@
 "title": "Financial snapshot",
 "status": "AUTO",
 "data": {
-"pe": 12.8,
-"roe_pct": 53.1,
-"op_margin_pct": 29.4,
-"de": 0.1,
-"rev_cagr3y_pct": 102.7,
-"pat_cagr3y_pct": 394.6
+"pe": 32.9,
+"roe_pct": 27.5,
+"op_margin_pct": 25.3,
+"de": 0.06,
+"rev_cagr3y_pct": 13.4,
+"pat_cagr3y_pct": 21.6
 }
 },
 {
@@ -4910,23 +5386,23 @@
 "title": "8-framework ACE scorecard",
 "status": "AUTO",
 "data": {
-"composite": 7.6,
+"composite": 7.58,
 "grade": "B+",
-"coverage": 1.0,
-"coverage_penalty": 0.0,
+"coverage": 0.73,
+"coverage_penalty": 0.54,
 "frameworks": {
-"buffett": 7.88,
-"jhunjhunwala": 6.1,
-"pabrai": 6.97,
-"kacholia": 9.4,
-"kedia": 8.58,
-"blackrock": 8.64,
-"vanguard": 6.79,
-"damani": 6.27
+"buffett": 9.93,
+"jhunjhunwala": null,
+"pabrai": 7.23,
+"kacholia": 5.37,
+"kedia": null,
+"blackrock": 10.0,
+"vanguard": 9.2,
+"damani": 5.49
 },
 "notes": {
 "buffett": "ROE/margin/leverage/FCF quality",
-"jhunjhunwala": "earnings momentum vs valuation (high PAT growth but declining CFO - capped)",
+"jhunjhunwala": "earnings momentum vs valuation",
 "pabrai": "margin-of-safety / downside protection",
 "kacholia": "3y growth + operating leverage + size runway",
 "kedia": "size + growth runway (promoter % display-only, verify NSE SHP)",
@@ -4942,7 +5418,7 @@
 "status": "PARTIAL-AUTO",
 "data": {
 "V3_automated": {
-"de_ratio": 0.1,
+"de_ratio": 0.06,
 "cfo_trend": "declining"
 },
 "triggered": [],
@@ -4962,13 +5438,13 @@
 "title": "Technical structure",
 "status": "AUTO",
 "data": {
-"cmp": 260.8,
-"above_200dma": false,
-"dma200_dist_pct": -8.3,
-"dd_from_52wk": -28.4,
-"ret_6m_pct": -18.7,
-"rvol20": 0.79,
-"turnover_cr": 47.84,
+"cmp": 3342.2,
+"above_200dma": true,
+"dma200_dist_pct": 3.6,
+"dd_from_52wk": -10.1,
+"ret_6m_pct": 10.4,
+"rvol20": 1.13,
+"turnover_cr": 28.53,
 "volume_integrity_flags": []
 }
 },
@@ -4979,39 +5455,39 @@
 "data": {
 "peers": [
 {
-"symbol": "NEWGEN",
+"symbol": "LUPIN",
+"grade": "A-",
+"composite": 8.01,
+"pe": 18.3,
+"roe_pct": 23.9
+},
+{
+"symbol": "VIJAYA",
 "grade": "B+",
 "composite": 7.98,
-"pe": 23.8,
-"roe_pct": null
+"pe": 81.8,
+"roe_pct": 21.2
 },
 {
-"symbol": "ASTRAMICRO",
+"symbol": "PGHL",
 "grade": "B+",
-"composite": 7.77,
-"pe": 76.0,
-"roe_pct": 17.2
+"composite": 7.91,
+"pe": 27.6,
+"roe_pct": 59.5
 },
 {
-"symbol": "CAMS",
+"symbol": "GLAXO",
 "grade": "B+",
-"composite": 7.74,
-"pe": 35.5,
-"roe_pct": 38.2
+"composite": 7.84,
+"pe": 42.8,
+"roe_pct": 63.9
 },
 {
-"symbol": "BORORENEW",
+"symbol": "SAGILITY",
 "grade": "B+",
-"composite": 7.65,
-"pe": 13.2,
-"roe_pct": 29.9
-},
-{
-"symbol": "KFINTECH",
-"grade": "B+",
-"composite": 7.5,
-"pe": 49.1,
-"roe_pct": 22.6
+"composite": 7.81,
+"pe": 20.3,
+"roe_pct": 10.7
 }
 ]
 }
@@ -5022,7 +5498,8 @@
 "status": "AUTO",
 "data": {
 "bullets": [
-"Operating cash flow is DECLINING year-over-year while the score rests on reported profits"
+"Operating cash flow is DECLINING year-over-year while the score rests on reported profits",
+"Only 73% framework coverage - jhunjhunwala, kedia could not be scored; the composite flatters what the data cannot see"
 ]
 }
 },
@@ -5032,12 +5509,12 @@
 "status": "MANUAL",
 "data": {
 "queries": [
-"\"Emmvee Photovoltaic Power Ltd.\" promoter pledge shareholding pattern 2026",
-"\"Emmvee Photovoltaic Power Ltd.\" SEBI NSE BSE surveillance action order",
-"\"Emmvee Photovoltaic Power Ltd.\" related party transactions annual report",
-"\"Emmvee Photovoltaic Power Ltd.\" auditor resignation qualified opinion",
-"\"Emmvee Photovoltaic Power Ltd.\" management commentary concall latest quarter",
-"\"EMMVEE\" NSE stock news multibagger analysis 2026"
+"\"Ajanta Pharmaceuticals Ltd.\" promoter pledge shareholding pattern 2026",
+"\"Ajanta Pharmaceuticals Ltd.\" SEBI NSE BSE surveillance action order",
+"\"Ajanta Pharmaceuticals Ltd.\" related party transactions annual report",
+"\"Ajanta Pharmaceuticals Ltd.\" auditor resignation qualified opinion",
+"\"Ajanta Pharmaceuticals Ltd.\" management commentary concall latest quarter",
+"\"AJANTPHARM\" NSE stock news multibagger analysis 2026"
 ],
 "instruction": "Run these 6 searches; log findings before scoring moat/management/governance below."
 }

@@ -1,6 +1,6 @@
 {
-"generated_at": "2026-12-13T00:44:52.250373+05:30",
-"trade_date": "2026-12-13",
+"generated_at": "2026-12-15T16:29:32.298396+05:30",
+"trade_date": "2026-12-15",
 "criteria": {
 "universe": "Nifty Midcap 150 + Smallcap 250 (primary) \u00b7 + Microcap 250 (radar only)",
 "hard_filters": [
@@ -37,13 +37,13 @@
 "leaderboard": "manual ACE deep-dives only, entry bar 7.48, max 17"
 },
 "universe_size": 652,
-"scored": 644,
+"scored": 645,
 "excluded_no_fundamentals": 2,
-"excluded_illiquid": 5,
+"excluded_illiquid": 4,
 "excluded_low_coverage": 1,
 "min_coverage": 0.6,
 "universe_source": "cache (2026-12-08)",
-"fundamentals_source": "yfinance statements (fresh)",
+"fundamentals_source": "yfinance statements (cached, oldest 2026-12-12)",
 "framework_weights": {
 "buffett": 0.2,
 "jhunjhunwala": 0.15,
@@ -57,116 +57,112 @@
 "regime": {
 "universe_pe_median": 30.9,
 "nifty_above_200dma": true,
-"nifty_3m_pct": 10.6,
-"india_vix": 14.9,
+"nifty_3m_pct": 10.7,
+"india_vix": 14.2,
 "note": "valuation scored vs universe median PE; Nifty trend + India VIX shown as orthogonal context (fix #10)"
 },
 "attribution": {
 "status": "ok",
-"sessions_logged": 119,
+"sessions_logged": 120,
 "horizons": {
 "1m": {
 "status": "ok",
-"n": 647,
-"asof": "2026-11-11",
-"universe_median_ret_pct": -1.5,
+"n": 646,
+"asof": "2026-11-13",
+"universe_median_ret_pct": -2.5,
 "terminated_n": 0,
 "unmatched_n": 0,
 "by_grade": {
 "A-": {
-"n": 6,
-"median_ret_pct": -0.8
+"n": 7,
+"median_ret_pct": -4.1
 },
 "B": {
 "n": 59,
-"median_ret_pct": -1.1
+"median_ret_pct": -2.0
 },
 "B+": {
 "n": 47,
-"median_ret_pct": -1.9
+"median_ret_pct": -3.1
 },
 "B-": {
-"n": 94,
-"median_ret_pct": -1.1
+"n": 100,
+"median_ret_pct": -1.7
 },
 "C": {
-"n": 212,
-"median_ret_pct": -0.8
+"n": 208,
+"median_ret_pct": -1.3
 },
 "D": {
 "n": 152,
-"median_ret_pct": -2.0
+"median_ret_pct": -3.3
 },
 "F": {
-"n": 75,
-"median_ret_pct": -3.9
+"n": 71,
+"median_ret_pct": -3.0
 }
 },
 "framework_ic": {
-"buffett": 0.06,
-"jhunjhunwala": 0.071,
-"pabrai": 0.024,
-"kacholia": -0.02,
-"kedia": -0.061,
-"blackrock": 0.117,
-"vanguard": 0.086,
-"damani": -0.064
+"buffett": 0.049,
+"jhunjhunwala": 0.031,
+"pabrai": -0.013,
+"kacholia": -0.034,
+"kedia": -0.105,
+"blackrock": 0.143,
+"vanguard": 0.147,
+"damani": -0.046
 }
 },
 "3m": {
 "status": "ok",
 "n": 647,
-"asof": "2026-09-12",
-"universe_median_ret_pct": -3.5,
+"asof": "2026-09-15",
+"universe_median_ret_pct": -3.6,
 "terminated_n": 0,
 "unmatched_n": 0,
 "by_grade": {
-"A": {
-"n": 5,
-"median_ret_pct": 7.0
-},
 "A-": {
-"n": 14,
-"median_ret_pct": -7.5
+"n": 11,
+"median_ret_pct": -8.2
 },
 "B": {
-"n": 75,
-"median_ret_pct": -5.7
+"n": 70,
+"median_ret_pct": -5.0
 },
 "B+": {
 "n": 44,
-"median_ret_pct": -5.9
+"median_ret_pct": -7.1
 },
 "B-": {
-"n": 113,
-"median_ret_pct": -1.1
+"n": 115,
+"median_ret_pct": -1.3
 },
 "C": {
-"n": 213,
-"median_ret_pct": -3.4
+"n": 220,
+"median_ret_pct": -3.3
 },
 "D": {
-"n": 131,
-"median_ret_pct": -3.5
+"n": 128,
+"median_ret_pct": -5.8
 },
 "F": {
-"n": 51,
-"median_ret_pct": -7.1
+"n": 54,
+"median_ret_pct": -7.9
 }
 },
 "framework_ic": {
-"buffett": 0.067,
-"jhunjhunwala": -0.016,
-"pabrai": 0.027,
-"kacholia": 0.012,
+"buffett": 0.06,
+"jhunjhunwala": -0.007,
+"pabrai": 0.018,
+"kacholia": 0.003,
 "kedia": -0.075,
-"blackrock": 0.171,
-"vanguard": 0.131,
-"damani": 0.002
+"blackrock": 0.19,
+"vanguard": 0.148,
+"damani": -0.01
 }
 },
 "6m": {
-"status": "insufficient history (119/127 sessions)"
+"status": "insufficient history (120/127 sessions)"
 }
 },
 "method": "both return endpoints from this run's split-adjusted series; delisted/exited names measured to last trade (terminated); unmatched names counted, never silently dropped"
@@ -179,15 +175,15 @@
 "symbol": "MCX",
 "name": "Multi Commodity Exchange of India Ltd.",
 "provisional": true,
-"ace_score": 9.04,
+"ace_score": 9.01,
 "grade": "A+",
 "verdict": "Mechanically qualified (Lane 2 - watching) - no ACE deep-dive done yet. Worksheet available in the Deep-Dive Queue tab.",
 "theme": null,
 "added": null,
 "pending_add": false,
-"cmp": 4106.5,
-"chg_pct": 0.16,
-"mech_composite": 9.04,
+"cmp": 3963.0,
+"chg_pct": -3.97,
+"mech_composite": 9.01,
 "mech_grade": "A+",
 "divergence": null,
 "divergence_baseline": null,
@@ -210,7 +206,7 @@
 "score": 10.0
 }
 ],
-"mechanical_corroboration": "Mechanical screen currently agrees (composite 9.04, A+) - your deep-dive call and the automated read are aligned.",
+"mechanical_corroboration": "Mechanical screen currently agrees (composite 9.01, A+) - your deep-dive call and the automated read are aligned.",
 "bear_case": [
 "PE 70.8 is 2.3x the current universe median (31) - priced for perfection in this regime"
 ],
@@ -226,13 +222,13 @@
 "theme": "energy transition / data-centre capex",
 "added": "2026-05-01",
 "provisional": false,
-"cmp": 4251.0,
-"chg_pct": 0.55,
-"mech_composite": 5.92,
+"cmp": 4313.0,
+"chg_pct": 1.7,
+"mech_composite": 5.93,
 "mech_grade": "C",
-"divergence": 2.88,
+"divergence": 2.87,
 "divergence_baseline": 2.19,
-"divergence_drift": 0.69,
+"divergence_drift": 0.68,
 "re_review": false,
 "vetoes_now": [],
 "in_universe": false,
@@ -251,7 +247,7 @@
 "score": 8.35
 }
 ],
-"mechanical_corroboration": "Mechanical screen currently does NOT corroborate as strongly (composite 5.92, C) - your ACE score rests more on the qualitative layer than on the current numbers.",
+"mechanical_corroboration": "Mechanical screen currently does NOT corroborate as strongly (composite 5.93, C) - your ACE score rests more on the qualitative layer than on the current numbers.",
 "bear_case": [
 "Weakest lens: Kedia scores just 1.5/10 (size + growth runway (promoter % display-only, verify NSE SHP))",
 "PE 52.3 is 1.7x the current universe median (31) - priced for perfection in this regime"
@@ -265,15 +261,15 @@
 "symbol": "GESHIP",
 "name": "Great Eastern Shipping Co. Ltd.",
 "provisional": true,
-"ace_score": 8.69,
+"ace_score": 8.68,
 "grade": "A",
 "verdict": "Mechanically qualified (Lane 2 - watching) - no ACE deep-dive done yet. Worksheet available in the Deep-Dive Queue tab.",
 "theme": null,
 "added": null,
 "pending_add": false,
-"cmp": 1582.9,
-"chg_pct": -2.53,
-"mech_composite": 8.69,
+"cmp": 1553.0,
+"chg_pct": -5.3,
+"mech_composite": 8.68,
 "mech_grade": "A",
 "divergence": null,
 "divergence_baseline": null,
@@ -293,10 +289,10 @@
 },
 {
 "name": "pabrai",
-"score": 9.37
+"score": 9.27
 }
 ],
-"mechanical_corroboration": "Mechanical screen currently agrees (composite 8.69, A) - your deep-dive call and the automated read are aligned.",
+"mechanical_corroboration": "Mechanical screen currently agrees (composite 8.68, A) - your deep-dive call and the automated read are aligned.",
 "bear_case": [
 "Weakest lens: Kacholia scores just 4.3/10 (3y growth + operating leverage + size runway)"
 ],
@@ -307,15 +303,15 @@
 "symbol": "ACE",
 "name": "Action Construction Equipment Ltd.",
 "provisional": true,
-"ace_score": 8.53,
+"ace_score": 8.54,
 "grade": "A",
 "verdict": "Mechanically qualified (Lane 2 - watching) - no ACE deep-dive done yet. Worksheet available in the Deep-Dive Queue tab.",
 "theme": null,
 "added": null,
 "pending_add": false,
 "cmp": 1329.2,
-"chg_pct": -0.65,
-"mech_composite": 8.53,
+"chg_pct": -0.54,
+"mech_composite": 8.54,
 "mech_grade": "A",
 "divergence": null,
 "divergence_baseline": null,
@@ -338,7 +334,7 @@
 "score": 8.78
 }
 ],
-"mechanical_corroboration": "Mechanical screen currently agrees (composite 8.53, A) - your deep-dive call and the automated read are aligned.",
+"mechanical_corroboration": "Mechanical screen currently agrees (composite 8.54, A) - your deep-dive call and the automated read are aligned.",
 "bear_case": [
 "No structural negatives surfaced from reported data - which itself deserves suspicion: the un-scorable risks (V1/V2/V4/V5/V6/V7 checklist) are exactly where clean screens die"
 ],
@@ -349,15 +345,15 @@
 "symbol": "IGIL",
 "name": "International Gemological Institute Ltd.",
 "provisional": true,
-"ace_score": 8.38,
+"ace_score": 8.37,
 "grade": "A-",
 "verdict": "Mechanically qualified (Lane 2 - watching) - no ACE deep-dive done yet. Worksheet available in the Deep-Dive Queue tab.",
 "theme": null,
 "added": null,
 "pending_add": false,
-"cmp": 474.6,
-"chg_pct": 2.57,
-"mech_composite": 8.38,
+"cmp": 467.65,
+"chg_pct": 1.12,
+"mech_composite": 8.37,
 "mech_grade": "A-",
 "divergence": null,
 "divergence_baseline": null,
@@ -380,7 +376,7 @@
 "score": 8.38
 }
 ],
-"mechanical_corroboration": "Mechanical screen currently agrees (composite 8.38, A-) - your deep-dive call and the automated read are aligned.",
+"mechanical_corroboration": "Mechanical screen currently agrees (composite 8.37, A-) - your deep-dive call and the automated read are aligned.",
 "bear_case": [
 "PAT compounding slower than revenue - margins are being given up to buy growth"
 ],
@@ -391,15 +387,15 @@
 "symbol": "INDIANB",
 "name": "Indian Bank",
 "provisional": true,
-"ace_score": 8.2,
+"ace_score": 8.19,
 "grade": "A-",
 "verdict": "Mechanically qualified (Lane 2 - watching) - no ACE deep-dive done yet. Worksheet available in the Deep-Dive Queue tab.",
 "theme": null,
 "added": null,
 "pending_add": false,
-"cmp": 928.35,
-"chg_pct": 0.15,
-"mech_composite": 8.2,
+"cmp": 918.55,
+"chg_pct": 0.6,
+"mech_composite": 8.19,
 "mech_grade": "A-",
 "divergence": null,
 "divergence_baseline": null,
@@ -422,7 +418,7 @@
 "score": 8.95
 }
 ],
-"mechanical_corroboration": "Mechanical screen currently agrees (composite 8.2, A-) - your deep-dive call and the automated read are aligned.",
+"mechanical_corroboration": "Mechanical screen currently agrees (composite 8.19, A-) - your deep-dive call and the automated read are aligned.",
 "bear_case": [
 "Weakest lens: Kacholia scores just 4.7/10 (3y growth + operating leverage + size runway)"
 ],
@@ -439,13 +435,13 @@
 "added": "2026-07-01",
 "pending_add": true,
 "provisional": false,
-"cmp": 3320.5,
-"chg_pct": -1.42,
-"mech_composite": 6.53,
+"cmp": 3355.4,
+"chg_pct": 0.44,
+"mech_composite": 6.54,
 "mech_grade": "B-",
-"divergence": 1.49,
+"divergence": 1.48,
 "divergence_baseline": 0.54,
-"divergence_drift": 0.95,
+"divergence_drift": 0.94,
 "re_review": false,
 "vetoes_now": [],
 "in_universe": true,
@@ -464,7 +460,7 @@
 "score": 7.83
 }
 ],
-"mechanical_corroboration": "Mechanical screen currently does NOT corroborate as strongly (composite 6.53, B-) - your ACE score rests more on the qualitative layer than on the current numbers.",
+"mechanical_corroboration": "Mechanical screen currently does NOT corroborate as strongly (composite 6.54, B-) - your ACE score rests more on the qualitative layer than on the current numbers.",
 "bear_case": [
 "Weakest lens: Kacholia scores just 3.2/10 (3y growth + operating leverage + size runway)",
 "PAT compounding slower than revenue - margins are being given up to buy growth",
@@ -479,16 +475,16 @@
 "symbol": "VIJAYA",
 "name": "Vijaya Diagnostic Centre Ltd.",
 "provisional": true,
-"ace_score": 8.0,
-"grade": "A-",
-"verdict": "Mechanically qualified (Lane 1 - volume confirmed) - no ACE deep-dive done yet. Worksheet available in the Deep-Dive Queue tab.",
+"ace_score": 7.98,
+"grade": "B+",
+"verdict": "Mechanically qualified (Lane 2 - watching) - no ACE deep-dive done yet. Worksheet available in the Deep-Dive Queue tab.",
 "theme": null,
 "added": null,
 "pending_add": false,
-"cmp": 1611.6,
-"chg_pct": 1.9,
-"mech_composite": 8.0,
-"mech_grade": "A-",
+"cmp": 1585.4,
+"chg_pct": -2.87,
+"mech_composite": 7.98,
+"mech_grade": "B+",
 "divergence": null,
 "divergence_baseline": null,
 "divergence_drift": null,
@@ -510,7 +506,7 @@
 "score": 8.7
 }
 ],
-"mechanical_corroboration": "Mechanical screen currently agrees (composite 8.0, A-) - your deep-dive call and the automated read are aligned.",
+"mechanical_corroboration": "Mechanical screen currently agrees (composite 7.98, B+) - your deep-dive call and the automated read are aligned.",
 "bear_case": [
 "PE 81.8 is 2.6x the current universe median (31) - priced for perfection in this regime"
 ],
@@ -521,16 +517,16 @@
 "symbol": "HEROMOTOCO",
 "name": "Hero MotoCorp Ltd.",
 "provisional": true,
-"ace_score": 8.0,
-"grade": "A-",
+"ace_score": 7.97,
+"grade": "B+",
 "verdict": "Mechanically qualified (Lane 2 - watching) - no ACE deep-dive done yet. Worksheet available in the Deep-Dive Queue tab.",
 "theme": null,
 "added": null,
 "pending_add": false,
-"cmp": 5502.5,
-"chg_pct": 1.73,
-"mech_composite": 8.0,
-"mech_grade": "A-",
+"cmp": 5352.0,
+"chg_pct": 1.8,
+"mech_composite": 7.97,
+"mech_grade": "B+",
 "divergence": null,
 "divergence_baseline": null,
 "divergence_drift": null,
@@ -549,10 +545,10 @@
 },
 {
 "name": "vanguard",
-"score": 8.98
+"score": 8.95
 }
 ],
-"mechanical_corroboration": "Mechanical screen currently agrees (composite 8.0, A-) - your deep-dive call and the automated read are aligned.",
+"mechanical_corroboration": "Mechanical screen currently agrees (composite 7.97, B+) - your deep-dive call and the automated read are aligned.",
 "bear_case": [
 "Weakest lens: Kacholia scores just 4.7/10 (3y growth + operating leverage + size runway)"
 ],
@@ -563,15 +559,15 @@
 "symbol": "ANANDRATHI",
 "name": "Anand Rathi Wealth Ltd.",
 "provisional": true,
-"ace_score": 7.95,
+"ace_score": 7.94,
 "grade": "B+",
 "verdict": "Mechanically qualified (Lane 2 - watching) - no ACE deep-dive done yet. Worksheet available in the Deep-Dive Queue tab.",
 "theme": null,
 "added": null,
 "pending_add": false,
-"cmp": 2440.0,
-"chg_pct": 0.12,
-"mech_composite": 7.95,
+"cmp": 2414.4,
+"chg_pct": -1.05,
+"mech_composite": 7.94,
 "mech_grade": "B+",
 "divergence": null,
 "divergence_baseline": null,
@@ -594,7 +590,7 @@
 "score": 9.72
 }
 ],
-"mechanical_corroboration": "Mechanical screen currently agrees (composite 7.95, B+) - your deep-dive call and the automated read are aligned.",
+"mechanical_corroboration": "Mechanical screen currently agrees (composite 7.94, B+) - your deep-dive call and the automated read are aligned.",
 "bear_case": [
 "Weakest lens: Damani scores just 4.6/10 (CFO/PAT conversion + margin + valuation)",
 "PE 90.1 is 2.9x the current universe median (31) - priced for perfection in this regime",
@@ -607,15 +603,15 @@
 "symbol": "TDPOWERSYS",
 "name": "TD Power Systems Ltd.",
 "provisional": true,
-"ace_score": 7.92,
+"ace_score": 7.88,
 "grade": "B+",
 "verdict": "Mechanically qualified (Lane 2 - watching) - no ACE deep-dive done yet. Worksheet available in the Deep-Dive Queue tab.",
 "theme": null,
 "added": null,
 "pending_add": false,
-"cmp": 654.45,
-"chg_pct": -0.98,
-"mech_composite": 7.92,
+"cmp": 617.25,
+"chg_pct": -2.1,
+"mech_composite": 7.88,
 "mech_grade": "B+",
 "divergence": null,
 "divergence_baseline": null,
@@ -638,7 +634,7 @@
 "score": 8.89
 }
 ],
-"mechanical_corroboration": "Mechanical screen currently agrees (composite 7.92, B+) - your deep-dive call and the automated read are aligned.",
+"mechanical_corroboration": "Mechanical screen currently agrees (composite 7.88, B+) - your deep-dive call and the automated read are aligned.",
 "bear_case": [
 "Weakest lens: Damani scores just 3.0/10 (CFO/PAT conversion + margin + valuation)",
 "PE 60.8 is 2.0x the current universe median (31) - priced for perfection in this regime"
@@ -650,15 +646,15 @@
 "symbol": "GLAXO",
 "name": "Glaxosmithkline Pharmaceuticals Ltd.",
 "provisional": true,
-"ace_score": 7.85,
+"ace_score": 7.84,
 "grade": "B+",
 "verdict": "Mechanically qualified (Lane 2 - watching) - no ACE deep-dive done yet. Worksheet available in the Deep-Dive Queue tab.",
 "theme": null,
 "added": null,
 "pending_add": false,
-"cmp": 2884.8,
-"chg_pct": 1.13,
-"mech_composite": 7.85,
+"cmp": 2857.8,
+"chg_pct": -0.5,
+"mech_composite": 7.84,
 "mech_grade": "B+",
 "divergence": null,
 "divergence_baseline": null,
@@ -681,7 +677,7 @@
 "score": 9.09
 }
 ],
-"mechanical_corroboration": "Mechanical screen currently agrees (composite 7.85, B+) - your deep-dive call and the automated read are aligned.",
+"mechanical_corroboration": "Mechanical screen currently agrees (composite 7.84, B+) - your deep-dive call and the automated read are aligned.",
 "bear_case": [
 "Weakest lens: Kacholia scores just 4.1/10 (3y growth + operating leverage + size runway)",
 "Operating cash flow is DECLINING year-over-year while the score rests on reported profits"
@@ -693,15 +689,15 @@
 "symbol": "ENGINERSIN",
 "name": "Engineers India Ltd.",
 "provisional": true,
-"ace_score": 7.83,
+"ace_score": 7.81,
 "grade": "B+",
 "verdict": "Mechanically qualified (Lane 2 - watching) - no ACE deep-dive done yet. Worksheet available in the Deep-Dive Queue tab.",
 "theme": null,
 "added": null,
 "pending_add": false,
-"cmp": 307.1,
-"chg_pct": -1.33,
-"mech_composite": 7.83,
+"cmp": 299.75,
+"chg_pct": -2.54,
+"mech_composite": 7.81,
 "mech_grade": "B+",
 "divergence": null,
 "divergence_baseline": null,
@@ -721,10 +717,10 @@
 },
 {
 "name": "pabrai",
-"score": 9.11
+"score": 8.97
 }
 ],
-"mechanical_corroboration": "Mechanical screen currently agrees (composite 7.83, B+) - your deep-dive call and the automated read are aligned.",
+"mechanical_corroboration": "Mechanical screen currently agrees (composite 7.81, B+) - your deep-dive call and the automated read are aligned.",
 "bear_case": [
 "No structural negatives surfaced from reported data - which itself deserves suspicion: the un-scorable risks (V1/V2/V4/V5/V6/V7 checklist) are exactly where clean screens die"
 ],
@@ -741,8 +737,8 @@
 "theme": null,
 "added": null,
 "pending_add": false,
-"cmp": 44.67,
-"chg_pct": 0.09,
+"cmp": 44.42,
+"chg_pct": 0.48,
 "mech_composite": 7.81,
 "mech_grade": "B+",
 "divergence": null,
@@ -783,13 +779,13 @@
 "added": "2026-07-01",
 "pending_add": true,
 "provisional": false,
-"cmp": 2080.0,
-"chg_pct": -0.85,
-"mech_composite": 8.0,
+"cmp": 2100.1,
+"chg_pct": -0.7,
+"mech_composite": 8.01,
 "mech_grade": "A-",
-"divergence": -0.41,
+"divergence": -0.42,
 "divergence_baseline": -1.14,
-"divergence_drift": 0.73,
+"divergence_drift": 0.72,
 "re_review": false,
 "vetoes_now": [],
 "in_universe": true,
@@ -808,7 +804,7 @@
 "score": 9.29
 }
 ],
-"mechanical_corroboration": "Mechanical screen currently agrees (composite 8.0, A-) - your deep-dive call and the automated read are aligned.",
+"mechanical_corroboration": "Mechanical screen currently agrees (composite 8.01, A-) - your deep-dive call and the automated read are aligned.",
 "bear_case": [
 "Only 73% framework coverage - jhunjhunwala, kedia could not be scored; the composite flatters what the data cannot see"
 ],
