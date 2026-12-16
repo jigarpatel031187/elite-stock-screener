@@ -1,0 +1,4979 @@
+{
+"generated_at": "2026-12-16T12:17:57.774385+05:30",
+"trade_date": "2026-12-16",
+"criteria": {
+"universe": "Nifty Midcap 150 + Smallcap 250 (primary) \u00b7 + Microcap 250 (radar only)",
+"hard_filters": [
+"NSE EQ series \u00b7 20d avg turnover >= Rs 3.0cr",
+"5+ quarters of reported financials (missing data = excluded, never guessed)",
+"framework coverage >= 60% or excluded"
+],
+"framework_weights": {
+"buffett": 0.2,
+"jhunjhunwala": 0.15,
+"pabrai": 0.13,
+"kacholia": 0.12,
+"kedia": 0.12,
+"blackrock": 0.1,
+"vanguard": 0.1,
+"damani": 0.08
+},
+"grade_bands": "A+ >=9.0 \u00b7 A 8.5 \u00b7 A- 8.0 \u00b7 B+ 7.5 \u00b7 B 7.0 \u00b7 B- 6.5 \u00b7 below -> C/D/F",
+"vetoes_automated": [
+"V3: D/E > 3.0 with declining CFO (caps grade at C)"
+],
+"vetoes_manual": [
+"V1",
+"V2",
+"V4",
+"V5",
+"V6",
+"V7"
+],
+"valuation_regime": "PE scored relative to live universe median, not absolute",
+"queue_rules": "composite >= 7.0, no vetoes, not on leaderboard; Lane 1 = RVol >= 1.5x on an up day",
+"radar_gates": "universe: Smallcap 250 + Microcap 250 \u00b7 mcap <= 25000cr \u00b7 rev CAGR >= 15.0% \u00b7 PAT CAGR >= 18.0% \u00b7 D/E <= 0.6 \u00b7 ROE >= 15.0% \u00b7 above 200DMA \u00b7 NOT over-extended (<= 35% above 200DMA, <= 80% 6m return) \u00b7 framework coverage >= 85% \u00b7 volume integrity (200+ sessions, no volume concentration, no zero-volume days) \u00b7 no vetoes \u00b7 signal age tracked, stale after 30 sessions",
+"data_honesty": "prices split/bonus-adjusted \u00b7 coverage penalty -2.0 x missing share \u00b7 promoter % display-only (yfinance field is not SEBI promoter category - verify NSE SHP) \u00b7 degraded runs refuse to publish \u00b7 attribution follows exits and counts unmatched names",
+"leaderboard": "manual ACE deep-dives only, entry bar 7.48, max 17"
+},
+"universe_size": 652,
+"scored": 645,
+"excluded_no_fundamentals": 2,
+"excluded_illiquid": 4,
+"excluded_low_coverage": 1,
+"min_coverage": 0.6,
+"universe_source": "cache (2026-12-08)",
+"fundamentals_source": "yfinance statements (cached, oldest 2026-12-12)",
+"framework_weights": {
+"buffett": 0.2,
+"jhunjhunwala": 0.15,
+"pabrai": 0.13,
+"kacholia": 0.12,
+"kedia": 0.12,
+"blackrock": 0.1,
+"vanguard": 0.1,
+"damani": 0.08
+},
+"regime": {
+"universe_pe_median": 30.9,
+"nifty_above_200dma": true,
+"nifty_3m_pct": 9.9,
+"india_vix": 14.7,
+"note": "valuation scored vs universe median PE; Nifty trend + India VIX shown as orthogonal context (fix #10)"
+},
+"attribution": {
+"status": "ok",
+"sessions_logged": 121,
+"horizons": {
+"1m": {
+"status": "ok",
+"n": 647,
+"asof": "2026-11-14",
+"universe_median_ret_pct": -2.1,
+"terminated_n": 0,
+"unmatched_n": 0,
+"by_grade": {
+"A-": {
+"n": 8,
+"median_ret_pct": 0.1
+},
+"B": {
+"n": 62,
+"median_ret_pct": -2.4
+},
+"B+": {
+"n": 48,
+"median_ret_pct": -2.1
+},
+"B-": {
+"n": 95,
+"median_ret_pct": -1.4
+},
+"C": {
+"n": 217,
+"median_ret_pct": -1.5
+},
+"D": {
+"n": 144,
+"median_ret_pct": -2.5
+},
+"F": {
+"n": 71,
+"median_ret_pct": -4.0
+}
+},
+"framework_ic": {
+"buffett": 0.043,
+"jhunjhunwala": 0.105,
+"pabrai": -0.014,
+"kacholia": 0.026,
+"kedia": -0.01,
+"blackrock": 0.12,
+"vanguard": 0.094,
+"damani": -0.072
+}
+},
+"3m": {
+"status": "ok",
+"n": 648,
+"asof": "2026-09-16",
+"universe_median_ret_pct": -4.3,
+"terminated_n": 0,
+"unmatched_n": 0,
+"by_grade": {
+"A-": {
+"n": 11,
+"median_ret_pct": -8.6
+},
+"B": {
+"n": 70,
+"median_ret_pct": -6.3
+},
+"B+": {
+"n": 44,
+"median_ret_pct": -6.7
+},
+"B-": {
+"n": 115,
+"median_ret_pct": -0.8
+},
+"C": {
+"n": 220,
+"median_ret_pct": -3.3
+},
+"D": {
+"n": 130,
+"median_ret_pct": -5.9
+},
+"F": {
+"n": 53,
+"median_ret_pct": -8.3
+}
+},
+"framework_ic": {
+"buffett": 0.078,
+"jhunjhunwala": -0.011,
+"pabrai": 0.018,
+"kacholia": 0.022,
+"kedia": -0.067,
+"blackrock": 0.18,
+"vanguard": 0.132,
+"damani": -0.011
+}
+},
+"6m": {
+"status": "insufficient history (121/127 sessions)"
+}
+},
+"method": "both return endpoints from this run's split-adjusted series; delisted/exited names measured to last trade (terminated); unmatched names counted, never silently dropped"
+},
+"grade_note": "Any triggered hard veto caps grade at C. V1/V2/V4-V7 require manual verification (checklist on each card).",
+"disclaimer": "Educational purposes only. Not investment advice. Not SEBI-registered research. Framework scores are quantified proxies of published investor philosophies computed from reported data; qualitative judgment is not automated. Suggested weights are a risk-budget illustration, not a recommendation. Verify independently before acting.",
+"portfolio": {
+"sector_concentration": {
+"counts": {
+"Financial Services": 6,
+"Industrials": 6,
+"Healthcare": 6,
+"Basic Materials": 5,
+"Consumer Cyclical": 3,
+"Technology": 2,
+"Energy": 1,
+"Consumer Defensive": 1
+},
+"warnings": []
+},
+"correlation_flags": [],
+"sizing_note": "inverse-volatility weights, capped at 8% - risk illustration only"
+},
+"tab": "primary",
+"count": 60,
+"stocks": [
+{
+"symbol": "MCX",
+"name": "Multi Commodity Exchange of India Ltd.",
+"index": "midcap150",
+"cmp": 3924.1,
+"chg_pct": -0.98,
+"composite": 9.0,
+"grade": "A+",
+"coverage": 1.0,
+"coverage_penalty": 0.0,
+"frameworks": {
+"buffett": 10.0,
+"jhunjhunwala": 9.36,
+"pabrai": 7.16,
+"kacholia": 10.0,
+"kedia": 10.0,
+"blackrock": 9.66,
+"vanguard": 7.66,
+"damani": 6.67
+},
+"framework_notes": {
+"buffett": "ROE/margin/leverage/FCF quality",
+"jhunjhunwala": "earnings momentum vs valuation",
+"pabrai": "margin-of-safety / downside protection",
+"kacholia": "3y growth + operating leverage + size runway",
+"kedia": "size + growth runway (promoter % display-only, verify NSE SHP)",
+"blackrock": "liquidity / scale / quality stability",
+"vanguard": "profit consistency / low volatility",
+"damani": "CFO/PAT conversion + margin + valuation"
+},
+"vetoes_triggered": [],
+"veto_details": {
+"de_ratio": 0.0,
+"cfo_trend": "stable/rising"
+},
+"manual_veto_checklist": {
+"V1": "SEBI / ED / exchange action - verify on SEBI + NSE surveillance lists",
+"V2": "Promoter pledge > 50% - verify NSE shareholding pattern",
+"V4": "Qualified audit opinion - verify latest annual report",
+"V5": "Promoter stake drop > 10% in 12 months - verify shareholding history",
+"V6": "Related-party transactions - verify RPT disclosures in annual report; value siphoning via related entities destroys more Indian small/midcaps than pledges do",
+"V7": "Auditor change / resignation in last 24 months - verify NSE announcements; a resigning auditor is a fire alarm"
+},
+"integrity": {
+"flags": [],
+"sessions": 247,
+"top3_vol_share": 0.24,
+"radar_ok": true
+},
+"fundamentals": {
+"mcap_cr": null,
+"pe": 70.8,
+"roe_pct": 44.4,
+"op_margin_pct": 73.1,
+"de": 0.0,
+"rev_cagr3y_pct": 67.9,
+"pat_cagr3y_pct": 107.5,
+"promoter_pct": 15.0,
+"sector": "Financial Services",
+"latest_quarter": "2026-09-30"
+},
+"technical": {
+"above_200dma": true,
+"above_50dma": true,
+"dma200_dist_pct": 28.3,
+"dd_from_52wk": -5.4,
+"ret_6m_pct": 36.3,
+"turnover_cr": 908.7,
+"ann_vol_pct": 40.4,
+"rvol20": 0.42,
+"swing_low_20": 3455.0,
+"swing_high_20": 4178.9,
+"atr14": 132.51
+},
+"bear_case": [
+"PE 70.8 is 2.3x the current universe median (31) - priced for perfection in this regime"
+],
+"suggested_weight_pct": 1.4
+},
+{
+"symbol": "GESHIP",
+"name": "Great Eastern Shipping Co. Ltd.",
+"index": "smallcap250",
+"cmp": 1541.9,
+"chg_pct": -5.98,
+"composite": 8.67,
+"grade": "A",
+"coverage": 1.0,
+"coverage_penalty": 0.0,
+"frameworks": {
+"buffett": 9.92,
+"jhunjhunwala": 9.93,
+"pabrai": 9.22,
+"kacholia": 4.27,
+"kedia": 8.33,
+"blackrock": 9.23,
+"vanguard": 8.37,
+"damani": 9.04
+},
+"framework_notes": {
+"buffett": "ROE/margin/leverage/FCF quality",
+"jhunjhunwala": "earnings momentum vs valuation (PAT spike vs revenue - damped)",
+"pabrai": "margin-of-safety / downside protection",
+"kacholia": "3y growth + operating leverage + size runway",
+"kedia": "size + growth runway (promoter % display-only, verify NSE SHP)",
+"blackrock": "liquidity / scale / quality stability",
+"vanguard": "profit consistency / low volatility",
+"damani": "CFO/PAT conversion + margin + valuation"
+},
+"vetoes_triggered": [],
+"veto_details": {
+"de_ratio": 0.06,
+"cfo_trend": "stable/rising"
+},
+"manual_veto_checklist": {
+"V1": "SEBI / ED / exchange action - verify on SEBI + NSE surveillance lists",
+"V2": "Promoter pledge > 50% - verify NSE shareholding pattern",
+"V4": "Qualified audit opinion - verify latest annual report",
+"V5": "Promoter stake drop > 10% in 12 months - verify shareholding history",
+"V6": "Related-party transactions - verify RPT disclosures in annual report; value siphoning via related entities destroys more Indian small/midcaps than pledges do",
+"V7": "Auditor change / resignation in last 24 months - verify NSE announcements; a resigning auditor is a fire alarm"
+},
+"integrity": {
+"flags": [],
+"sessions": 246,
+"top3_vol_share": 0.28,
+"radar_ok": true
+},
+"fundamentals": {
+"mcap_cr": 21055,
+"pe": 5.3,
+"roe_pct": 26.0,
+"op_margin_pct": 44.9,
+"de": 0.06,
+"rev_cagr3y_pct": -1.6,
+"pat_cagr3y_pct": 4.5,
+"promoter_pct": 33.6,
+"sector": "Industrials",
+"latest_quarter": "2026-09-30"
+},
+"technical": {
+"above_200dma": true,
+"above_50dma": false,
+"dma200_dist_pct": 7.5,
+"dd_from_52wk": -10.7,
+"ret_6m_pct": 13.7,
+"turnover_cr": 89.71,
+"ann_vol_pct": 37.8,
+"rvol20": 0.44,
+"swing_low_20": 1516.3,
+"swing_high_20": 1750.0,
+"atr14": 70.9
+},
+"bear_case": [
+"Weakest lens: Kacholia scores just 4.3/10 (3y growth + operating leverage + size runway)"
+],
+"suggested_weight_pct": 1.5
+},
+{
+"symbol": "ACE",
+"name": "Action Construction Equipment Ltd.",
+"index": "smallcap250",
+"cmp": 1314.0,
+"chg_pct": -1.14,
+"composite": 8.52,
+"grade": "A",
+"coverage": 1.0,
+"coverage_penalty": 0.0,
+"frameworks": {
+"buffett": 8.71,
+"jhunjhunwala": 9.5,
+"pabrai": 8.54,
+"kacholia": 7.59,
+"kedia": 8.79,
+"blackrock": 8.78,
+"vanguard": 8.52,
+"damani": 6.9
+},
+"framework_notes": {
+"buffett": "ROE/margin/leverage/FCF quality",
+"jhunjhunwala": "earnings momentum vs valuation",
+"pabrai": "margin-of-safety / downside protection",
+"kacholia": "3y growth + operating leverage + size runway",
+"kedia": "size + growth runway (promoter % display-only, verify NSE SHP)",
+"blackrock": "liquidity / scale / quality stability",
+"vanguard": "profit consistency / low volatility",
+"damani": "CFO/PAT conversion + margin + valuation"
+},
+"vetoes_triggered": [],
+"veto_details": {
+"de_ratio": 0.0,
+"cfo_trend": "stable/rising"
+},
+"manual_veto_checklist": {
+"V1": "SEBI / ED / exchange action - verify on SEBI + NSE surveillance lists",
+"V2": "Promoter pledge > 50% - verify NSE shareholding pattern",
+"V4": "Qualified audit opinion - verify latest annual report",
+"V5": "Promoter stake drop > 10% in 12 months - verify shareholding history",
+"V6": "Related-party transactions - verify RPT disclosures in annual report; value siphoning via related entities destroys more Indian small/midcaps than pledges do",
+"V7": "Auditor change / resignation in last 24 months - verify NSE announcements; a resigning auditor is a fire alarm"
+},
+"integrity": {
+"flags": [],
+"sessions": 247,
+"top3_vol_share": 0.57,
+"radar_ok": true
+},
+"fundamentals": {
+"mcap_cr": 15808,
+"pe": 30.9,
+"roe_pct": 25.2,
+"op_margin_pct": 14.7,
+"de": 0.0,
+"rev_cagr3y_pct": 15.0,
+"pat_cagr3y_pct": 34.2,
+"promoter_pct": 66.8,
+"sector": "Industrials",
+"latest_quarter": "2026-09-30"
+},
+"technical": {
+"above_200dma": true,
+"above_50dma": true,
+"dma200_dist_pct": 27.1,
+"dd_from_52wk": -3.2,
+"ret_6m_pct": 41.5,
+"turnover_cr": 54.77,
+"ann_vol_pct": 35.7,
+"rvol20": 0.17,
+"swing_low_20": 1156.2,
+"swing_high_20": 1368.0,
+"atr14": 33.58
+},
+"bear_case": [
+"No structural negatives surfaced from reported data - which itself deserves suspicion: the un-scorable risks (V1/V2/V4/V5/V6/V7 checklist) are exactly where clean screens die"
+],
+"suggested_weight_pct": 1.6
+},
+{
+"symbol": "IGIL",
+"name": "International Gemological Institute Ltd.",
+"index": "smallcap250",
+"cmp": 447.9,
+"chg_pct": -4.22,
+"composite": 8.32,
+"grade": "A-",
+"coverage": 1.0,
+"coverage_penalty": 0.0,
+"frameworks": {
+"buffett": 9.83,
+"jhunjhunwala": 9.18,
+"pabrai": 7.18,
+"kacholia": 6.39,
+"kedia": 8.38,
+"blackrock": 8.36,
+"vanguard": 7.69,
+"damani": 8.36
+},
+"framework_notes": {
+"buffett": "ROE/margin/leverage/FCF quality",
+"jhunjhunwala": "earnings momentum vs valuation",
+"pabrai": "margin-of-safety / downside protection",
+"kacholia": "3y growth + operating leverage + size runway",
+"kedia": "size + growth runway (promoter % display-only, verify NSE SHP)",
+"blackrock": "liquidity / scale / quality stability",
+"vanguard": "profit consistency / low volatility",
+"damani": "CFO/PAT conversion + margin + valuation"
+},
+"vetoes_triggered": [],
+"veto_details": {
+"de_ratio": 0.1,
+"cfo_trend": "stable/rising"
+},
+"manual_veto_checklist": {
+"V1": "SEBI / ED / exchange action - verify on SEBI + NSE surveillance lists",
+"V2": "Promoter pledge > 50% - verify NSE shareholding pattern",
+"V4": "Qualified audit opinion - verify latest annual report",
+"V5": "Promoter stake drop > 10% in 12 months - verify shareholding history",
+"V6": "Related-party transactions - verify RPT disclosures in annual report; value siphoning via related entities destroys more Indian small/midcaps than pledges do",
+"V7": "Auditor change / resignation in last 24 months - verify NSE announcements; a resigning auditor is a fire alarm"
+},
+"integrity": {
+"flags": [],
+"sessions": 247,
+"top3_vol_share": 0.39,
+"radar_ok": true
+},
+"fundamentals": {
+"mcap_cr": 20484,
+"pe": 31.8,
+"roe_pct": null,
+"op_margin_pct": 57.9,
+"de": 0.1,
+"rev_cagr3y_pct": 29.6,
+"pat_cagr3y_pct": 20.9,
+"promoter_pct": 77.6,
+"sector": "Basic Materials",
+"latest_quarter": "2026-09-30"
+},
+"technical": {
+"above_200dma": true,
+"above_50dma": true,
+"dma200_dist_pct": 25.4,
+"dd_from_52wk": -10.4,
+"ret_6m_pct": 23.1,
+"turnover_cr": 80.32,
+"ann_vol_pct": 39.3,
+"rvol20": 0.75,
+"swing_low_20": 413.25,
+"swing_high_20": 507.35,
+"atr14": 24.97
+},
+"bear_case": [
+"PAT compounding slower than revenue - margins are being given up to buy growth"
+],
+"suggested_weight_pct": 1.4
+},
+{
+"symbol": "INDIANB",
+"name": "Indian Bank",
+"index": "midcap150",
+"cmp": 890.05,
+"chg_pct": -3.1,
+"composite": 8.17,
+"grade": "A-",
+"coverage": 1.0,
+"coverage_penalty": 0.0,
+"frameworks": {
+"buffett": 8.32,
+"jhunjhunwala": 9.81,
+"pabrai": 8.55,
+"kacholia": 4.69,
+"kedia": 6.67,
+"blackrock": 8.95,
+"vanguard": 8.76,
+"damani": 9.81
+},
+"framework_notes": {
+"buffett": "ROE/margin/leverage/FCF quality",
+"jhunjhunwala": "earnings momentum vs valuation",
+"pabrai": "margin-of-safety / downside protection",
+"kacholia": "3y growth + operating leverage + size runway",
+"kedia": "size + growth runway (promoter % display-only, verify NSE SHP)",
+"blackrock": "liquidity / scale / quality stability",
+"vanguard": "profit consistency / low volatility",
+"damani": "CFO/PAT conversion + margin + valuation"
+},
+"vetoes_triggered": [],
+"veto_details": {
+"de_ratio": 0.46,
+"cfo_trend": "stable/rising"
+},
+"manual_veto_checklist": {
+"V1": "SEBI / ED / exchange action - verify on SEBI + NSE surveillance lists",
+"V2": "Promoter pledge > 50% - verify NSE shareholding pattern",
+"V4": "Qualified audit opinion - verify latest annual report",
+"V5": "Promoter stake drop > 10% in 12 months - verify shareholding history",
+"V6": "Related-party transactions - verify RPT disclosures in annual report; value siphoning via related entities destroys more Indian small/midcaps than pledges do",
+"V7": "Auditor change / resignation in last 24 months - verify NSE announcements; a resigning auditor is a fire alarm"
+},
+"integrity": {
+"flags": [],
+"sessions": 247,
+"top3_vol_share": 0.26,
+"radar_ok": true
+},
+"fundamentals": {
+"mcap_cr": 125045,
+"pe": 9.4,
+"roe_pct": 16.1,
+"op_margin_pct": 48.1,
+"de": 0.46,
+"rev_cagr3y_pct": 10.4,
+"pat_cagr3y_pct": 28.1,
+"promoter_pct": 76.5,
+"sector": "Financial Services",
+"latest_quarter": "2026-09-30"
+},
+"technical": {
+"above_200dma": true,
+"above_50dma": true,
+"dma200_dist_pct": 2.9,
+"dd_from_52wk": -8.3,
+"ret_6m_pct": 4.3,
+"turnover_cr": 146.06,
+"ann_vol_pct": 32.4,
+"rvol20": 0.72,
+"swing_low_20": 887.6,
+"swing_high_20": 964.45,
+"atr14": 25.22
+},
+"bear_case": [
+"Weakest lens: Kacholia scores just 4.7/10 (3y growth + operating leverage + size runway)"
+],
+"suggested_weight_pct": 1.7
+},
+{
+"symbol": "LUPIN",
+"name": "Lupin Ltd.",
+"index": "midcap150",
+"cmp": 2122.7,
+"chg_pct": 0.36,
+"composite": 8.02,
+"grade": "A-",
+"coverage": 0.73,
+"coverage_penalty": 0.54,
+"frameworks": {
+"buffett": 9.29,
+"jhunjhunwala": null,
+"pabrai": 7.23,
+"kacholia": 6.41,
+"kedia": null,
+"blackrock": 10.0,
+"vanguard": 9.62,
+"damani": 9.03
+},
+"framework_notes": {
+"buffett": "ROE/margin/leverage/FCF quality",
+"jhunjhunwala": "earnings momentum vs valuation",
+"pabrai": "margin-of-safety / downside protection",
+"kacholia": "3y growth + operating leverage + size runway",
+"kedia": "size + growth runway (promoter % display-only, verify NSE SHP)",
+"blackrock": "liquidity / scale / quality stability",
+"vanguard": "profit consistency / low volatility",
+"damani": "CFO/PAT conversion + margin + valuation"
+},
+"vetoes_triggered": [],
+"veto_details": {
+"de_ratio": 0.29,
+"cfo_trend": "stable/rising"
+},
+"manual_veto_checklist": {
+"V1": "SEBI / ED / exchange action - verify on SEBI + NSE surveillance lists",
+"V2": "Promoter pledge > 50% - verify NSE shareholding pattern",
+"V4": "Qualified audit opinion - verify latest annual report",
+"V5": "Promoter stake drop > 10% in 12 months - verify shareholding history",
+"V6": "Related-party transactions - verify RPT disclosures in annual report; value siphoning via related entities destroys more Indian small/midcaps than pledges do",
+"V7": "Auditor change / resignation in last 24 months - verify NSE announcements; a resigning auditor is a fire alarm"
+},
+"integrity": {
+"flags": [],
+"sessions": 246,
+"top3_vol_share": 0.33,
+"radar_ok": true
+},
+"fundamentals": {
+"mcap_cr": 95127,
+"pe": 18.3,
+"roe_pct": 23.9,
+"op_margin_pct": 23.4,
+"de": 0.29,
+"rev_cagr3y_pct": 19.1,
+"pat_cagr3y_pct": 131.5,
+"promoter_pct": 49.6,
+"sector": "Healthcare",
+"latest_quarter": "2026-09-30"
+},
+"technical": {
+"above_200dma": false,
+"above_50dma": true,
+"dma200_dist_pct": -4.1,
+"dd_from_52wk": -15.6,
+"ret_6m_pct": -5.9,
+"turnover_cr": 171.22,
+"ann_vol_pct": 20.3,
+"rvol20": 0.87,
+"swing_low_20": 1946.2,
+"swing_high_20": 2164.9,
+"atr14": 44.77
+},
+"bear_case": [
+"Only 73% framework coverage - jhunjhunwala, kedia could not be scored; the composite flatters what the data cannot see"
+],
+"suggested_weight_pct": 2.7
+},
+{
+"symbol": "VIJAYA",
+"name": "Vijaya Diagnostic Centre Ltd.",
+"index": "smallcap250",
+"cmp": 1563.4,
+"chg_pct": -4.22,
+"composite": 7.97,
+"grade": "B+",
+"coverage": 1.0,
+"coverage_penalty": 0.0,
+"frameworks": {
+"buffett": 8.97,
+"jhunjhunwala": 8.32,
+"pabrai": 5.3,
+"kacholia": 7.64,
+"kedia": 8.72,
+"blackrock": 8.7,
+"vanguard": 8.68,
+"damani": 6.67
+},
+"framework_notes": {
+"buffett": "ROE/margin/leverage/FCF quality",
+"jhunjhunwala": "earnings momentum vs valuation",
+"pabrai": "margin-of-safety / downside protection",
+"kacholia": "3y growth + operating leverage + size runway",
+"kedia": "size + growth runway (promoter % display-only, verify NSE SHP)",
+"blackrock": "liquidity / scale / quality stability",
+"vanguard": "profit consistency / low volatility",
+"damani": "CFO/PAT conversion + margin + valuation"
+},
+"vetoes_triggered": [],
+"veto_details": {
+"de_ratio": 0.44,
+"cfo_trend": "stable/rising"
+},
+"manual_veto_checklist": {
+"V1": "SEBI / ED / exchange action - verify on SEBI + NSE surveillance lists",
+"V2": "Promoter pledge > 50% - verify NSE shareholding pattern",
+"V4": "Qualified audit opinion - verify latest annual report",
+"V5": "Promoter stake drop > 10% in 12 months - verify shareholding history",
+"V6": "Related-party transactions - verify RPT disclosures in annual report; value siphoning via related entities destroys more Indian small/midcaps than pledges do",
+"V7": "Auditor change / resignation in last 24 months - verify NSE announcements; a resigning auditor is a fire alarm"
+},
+"integrity": {
+"flags": [],
+"sessions": 245,
+"top3_vol_share": 0.47,
+"radar_ok": true
+},
+"fundamentals": {
+"mcap_cr": 16636,
+"pe": 81.8,
+"roe_pct": 21.2,
+"op_margin_pct": 32.1,
+"de": 0.44,
+"rev_cagr3y_pct": 21.0,
+"pat_cagr3y_pct": 26.9,
+"promoter_pct": 53.5,
+"sector": "Healthcare",
+"latest_quarter": "2026-09-30"
+},
+"technical": {
+"above_200dma": true,
+"above_50dma": true,
+"dma200_dist_pct": 19.0,
+"dd_from_52wk": -4.6,
+"ret_6m_pct": 22.0,
+"turnover_cr": 32.92,
+"ann_vol_pct": 33.5,
+"rvol20": 0.13,
+"swing_low_20": 1457.0,
+"swing_high_20": 1663.2,
+"atr14": 49.63
+},
+"bear_case": [
+"PE 81.8 is 2.6x the current universe median (31) - priced for perfection in this regime"
+],
+"suggested_weight_pct": 1.7
+},
+{
+"symbol": "HEROMOTOCO",
+"name": "Hero MotoCorp Ltd.",
+"index": "midcap150",
+"cmp": 5248.0,
+"chg_pct": -1.94,
+"composite": 7.95,
+"grade": "B+",
+"coverage": 1.0,
+"coverage_penalty": 0.0,
+"frameworks": {
+"buffett": 8.38,
+"jhunjhunwala": 9.52,
+"pabrai": 8.18,
+"kacholia": 4.74,
+"kedia": 5.84,
+"blackrock": 10.0,
+"vanguard": 8.95,
+"damani": 7.76
+},
+"framework_notes": {
+"buffett": "ROE/margin/leverage/FCF quality",
+"jhunjhunwala": "earnings momentum vs valuation",
+"pabrai": "margin-of-safety / downside protection",
+"kacholia": "3y growth + operating leverage + size runway",
+"kedia": "size + growth runway (promoter % display-only, verify NSE SHP)",
+"blackrock": "liquidity / scale / quality stability",
+"vanguard": "profit consistency / low volatility",
+"damani": "CFO/PAT conversion + margin + valuation"
+},
+"vetoes_triggered": [],
+"veto_details": {
+"de_ratio": 0.04,
+"cfo_trend": "stable/rising"
+},
+"manual_veto_checklist": {
+"V1": "SEBI / ED / exchange action - verify on SEBI + NSE surveillance lists",
+"V2": "Promoter pledge > 50% - verify NSE shareholding pattern",
+"V4": "Qualified audit opinion - verify latest annual report",
+"V5": "Promoter stake drop > 10% in 12 months - verify shareholding history",
+"V6": "Related-party transactions - verify RPT disclosures in annual report; value siphoning via related entities destroys more Indian small/midcaps than pledges do",
+"V7": "Auditor change / resignation in last 24 months - verify NSE announcements; a resigning auditor is a fire alarm"
+},
+"integrity": {
+"flags": [],
+"sessions": 247,
+"top3_vol_share": 0.28,
+"radar_ok": true
+},
+"fundamentals": {
+"mcap_cr": 110139,
+"pe": 18.4,
+"roe_pct": 26.9,
+"op_margin_pct": 12.4,
+"de": 0.04,
+"rev_cagr3y_pct": 11.7,
+"pat_cagr3y_pct": 26.9,
+"promoter_pct": 37.6,
+"sector": "Consumer Cyclical",
+"latest_quarter": "2026-09-30"
+},
+"technical": {
+"above_200dma": true,
+"above_50dma": false,
+"dma200_dist_pct": 0.7,
+"dd_from_52wk": -11.0,
+"ret_6m_pct": 5.8,
+"turnover_cr": 485.46,
+"ann_vol_pct": 28.5,
+"rvol20": 0.32,
+"swing_low_20": 5125.5,
+"swing_high_20": 5848.0,
+"atr14": 180.89
+},
+"bear_case": [
+"Weakest lens: Kacholia scores just 4.7/10 (3y growth + operating leverage + size runway)"
+],
+"suggested_weight_pct": 2.0
+},
+{
+"symbol": "ANANDRATHI",
+"name": "Anand Rathi Wealth Ltd.",
+"index": "smallcap250",
+"cmp": 2419.5,
+"chg_pct": -0.84,
+"composite": 7.94,
+"grade": "B+",
+"coverage": 0.73,
+"coverage_penalty": 0.54,
+"frameworks": {
+"buffett": 9.9,
+"jhunjhunwala": null,
+"pabrai": 7.29,
+"kacholia": 7.68,
+"kedia": null,
+"blackrock": 10.0,
+"vanguard": 9.72,
+"damani": 4.62
+},
+"framework_notes": {
+"buffett": "ROE/margin/leverage/FCF quality",
+"jhunjhunwala": "earnings momentum vs valuation",
+"pabrai": "margin-of-safety / downside protection",
+"kacholia": "3y growth + operating leverage + size runway",
+"kedia": "size + growth runway (promoter % display-only, verify NSE SHP)",
+"blackrock": "liquidity / scale / quality stability",
+"vanguard": "profit consistency / low volatility",
+"damani": "CFO/PAT conversion + margin + valuation"
+},
+"vetoes_triggered": [],
+"veto_details": {
+"de_ratio": 0.08,
+"cfo_trend": "stable/rising"
+},
+"manual_veto_checklist": {
+"V1": "SEBI / ED / exchange action - verify on SEBI + NSE surveillance lists",
+"V2": "Promoter pledge > 50% - verify NSE shareholding pattern",
+"V4": "Qualified audit opinion - verify latest annual report",
+"V5": "Promoter stake drop > 10% in 12 months - verify shareholding history",
+"V6": "Related-party transactions - verify RPT disclosures in annual report; value siphoning via related entities destroys more Indian small/midcaps than pledges do",
+"V7": "Auditor change / resignation in last 24 months - verify NSE announcements; a resigning auditor is a fire alarm"
+},
+"integrity": {
+"flags": [],
+"sessions": 246,
+"top3_vol_share": 0.32,
+"radar_ok": true
+},
+"fundamentals": {
+"mcap_cr": 40514,
+"pe": 90.1,
+"roe_pct": 43.0,
+"op_margin_pct": 42.2,
+"de": 0.08,
+"rev_cagr3y_pct": 27.9,
+"pat_cagr3y_pct": 33.0,
+"promoter_pct": 27.6,
+"sector": "Financial Services",
+"latest_quarter": "2026-09-30"
+},
+"technical": {
+"above_200dma": true,
+"above_50dma": true,
+"dma200_dist_pct": 21.3,
+"dd_from_52wk": -1.2,
+"ret_6m_pct": 36.1,
+"turnover_cr": 55.71,
+"ann_vol_pct": 18.9,
+"rvol20": 1.57,
+"swing_low_20": 2344.3,
+"swing_high_20": 2478.4,
+"atr14": 33.08
+},
+"bear_case": [
+"Weakest lens: Damani scores just 4.6/10 (CFO/PAT conversion + margin + valuation)",
+"PE 90.1 is 2.9x the current universe median (31) - priced for perfection in this regime",
+"Only 73% framework coverage - jhunjhunwala, kedia could not be scored; the composite flatters what the data cannot see"
+],
+"suggested_weight_pct": 2.9
+},
+{
+"symbol": "BLS",
+"name": "BLS International Services Ltd.",
+"index": "smallcap250",
+"cmp": 252.46,
+"chg_pct": 6.94,
+"composite": 7.94,
+"grade": "B+",
+"coverage": 1.0,
+"coverage_penalty": 0.0,
+"frameworks": {
+"buffett": 9.52,
+"jhunjhunwala": 4.79,
+"pabrai": 7.94,
+"kacholia": 9.34,
+"kedia": 6.51,
+"blackrock": 8.26,
+"vanguard": 7.98,
+"damani": 9.55
+},
+"framework_notes": {
+"buffett": "ROE/margin/leverage/FCF quality",
+"jhunjhunwala": "earnings momentum vs valuation",
+"pabrai": "margin-of-safety / downside protection",
+"kacholia": "3y growth + operating leverage + size runway",
+"kedia": "size + growth runway (promoter % display-only, verify NSE SHP)",
+"blackrock": "liquidity / scale / quality stability",
+"vanguard": "profit consistency / low volatility",
+"damani": "CFO/PAT conversion + margin + valuation"
+},
+"vetoes_triggered": [],
+"veto_details": {
+"de_ratio": 0.17,
+"cfo_trend": "stable/rising"
+},
+"manual_veto_checklist": {
+"V1": "SEBI / ED / exchange action - verify on SEBI + NSE surveillance lists",
+"V2": "Promoter pledge > 50% - verify NSE shareholding pattern",
+"V4": "Qualified audit opinion - verify latest annual report",
+"V5": "Promoter stake drop > 10% in 12 months - verify shareholding history",
+"V6": "Related-party transactions - verify RPT disclosures in annual report; value siphoning via related entities destroys more Indian small/midcaps than pledges do",
+"V7": "Auditor change / resignation in last 24 months - verify NSE announcements; a resigning auditor is a fire alarm"
+},
+"integrity": {
+"flags": [
+"79% of 20d volume came from 3 sessions - volume concentration consistent with manufactured activity"
+],
+"sessions": 247,
+"top3_vol_share": 0.79,
+"radar_ok": false
+},
+"fundamentals": {
+"mcap_cr": 9768,
+"pe": 13.7,
+"roe_pct": 27.2,
+"op_margin_pct": 22.9,
+"de": 0.17,
+"rev_cagr3y_pct": 25.5,
+"pat_cagr3y_pct": 50.7,
+"promoter_pct": 70.6,
+"sector": "Industrials",
+"latest_quarter": "2026-09-30"
+},
+"technical": {
+"above_200dma": true,
+"above_50dma": true,
+"dma200_dist_pct": 2.0,
+"dd_from_52wk": -22.2,
+"ret_6m_pct": -4.2,
+"turnover_cr": 51.32,
+"ann_vol_pct": 43.3,
+"rvol20": 29.35,
+"swing_low_20": 214.05,
+"swing_high_20": 258.9,
+"atr14": 8.45
+},
+"bear_case": [
+"Weakest lens: Jhunjhunwala scores just 4.8/10 (earnings momentum vs valuation)",
+"Volume integrity: 79% of 20d volume came from 3 sessions - volume concentration consistent with manufactured activity"
+],
+"suggested_weight_pct": 1.3
+},
+{
+"symbol": "GLAXO",
+"name": "Glaxosmithkline Pharmaceuticals Ltd.",
+"index": "midcap150",
+"cmp": 2816.0,
+"chg_pct": -1.95,
+"composite": 7.83,
+"grade": "B+",
+"coverage": 1.0,
+"coverage_penalty": 0.0,
+"frameworks": {
+"buffett": 9.98,
+"jhunjhunwala": 7.59,
+"pabrai": 7.54,
+"kacholia": 4.09,
+"kedia": 6.67,
+"blackrock": 9.95,
+"vanguard": 9.09,
+"damani": 6.44
+},
+"framework_notes": {
+"buffett": "ROE/margin/leverage/FCF quality",
+"jhunjhunwala": "earnings momentum vs valuation (high PAT growth but declining CFO - capped)",
+"pabrai": "margin-of-safety / downside protection",
+"kacholia": "3y growth + operating leverage + size runway",
+"kedia": "size + growth runway (promoter % display-only, verify NSE SHP)",
+"blackrock": "liquidity / scale / quality stability",
+"vanguard": "profit consistency / low volatility",
+"damani": "CFO/PAT conversion + margin + valuation"
+},
+"vetoes_triggered": [],
+"veto_details": {
+"de_ratio": 0.01,
+"cfo_trend": "declining"
+},
+"manual_veto_checklist": {
+"V1": "SEBI / ED / exchange action - verify on SEBI + NSE surveillance lists",
+"V2": "Promoter pledge > 50% - verify NSE shareholding pattern",
+"V4": "Qualified audit opinion - verify latest annual report",
+"V5": "Promoter stake drop > 10% in 12 months - verify shareholding history",
+"V6": "Related-party transactions - verify RPT disclosures in annual report; value siphoning via related entities destroys more Indian small/midcaps than pledges do",
+"V7": "Auditor change / resignation in last 24 months - verify NSE announcements; a resigning auditor is a fire alarm"
+},
+"integrity": {
+"flags": [],
+"sessions": 246,
+"top3_vol_share": 0.31,
+"radar_ok": true
+},
+"fundamentals": {
+"mcap_cr": 49018,
+"pe": 42.8,
+"roe_pct": 63.9,
+"op_margin_pct": 32.7,
+"de": 0.01,
+"rev_cagr3y_pct": 5.7,
+"pat_cagr3y_pct": 19.3,
+"promoter_pct": 75.7,
+"sector": "Healthcare",
+"latest_quarter": "2026-09-30"
+},
+"technical": {
+"above_200dma": true,
+"above_50dma": true,
+"dma200_dist_pct": 10.9,
+"dd_from_52wk": -9.3,
+"ret_6m_pct": 32.7,
+"turnover_cr": 24.52,
+"ann_vol_pct": 27.8,
+"rvol20": 0.61,
+"swing_low_20": 2595.9,
+"swing_high_20": 3020.0,
+"atr14": 84.44
+},
+"bear_case": [
+"Weakest lens: Kacholia scores just 4.1/10 (3y growth + operating leverage + size runway)",
+"Operating cash flow is DECLINING year-over-year while the score rests on reported profits"
+],
+"suggested_weight_pct": 2.0
+},
+{
+"symbol": "ENGINERSIN",
+"name": "Engineers India Ltd.",
+"index": "smallcap250",
+"cmp": 302.6,
+"chg_pct": -1.61,
+"composite": 7.82,
+"grade": "B+",
+"coverage": 1.0,
+"coverage_penalty": 0.0,
+"frameworks": {
+"buffett": 9.47,
+"jhunjhunwala": 9.66,
+"pabrai": 9.02,
+"kacholia": 6.0,
+"kedia": 5.32,
+"blackrock": 8.1,
+"vanguard": 6.41,
+"damani": 6.14
+},
+"framework_notes": {
+"buffett": "ROE/margin/leverage/FCF quality",
+"jhunjhunwala": "earnings momentum vs valuation (PAT spike vs revenue - damped)",
+"pabrai": "margin-of-safety / downside protection",
+"kacholia": "3y growth + operating leverage + size runway",
+"kedia": "size + growth runway (promoter % display-only, verify NSE SHP)",
+"blackrock": "liquidity / scale / quality stability",
+"vanguard": "profit consistency / low volatility",
+"damani": "CFO/PAT conversion + margin + valuation"
+},
+"vetoes_triggered": [],
+"veto_details": {
+"de_ratio": 0.01,
+"cfo_trend": "stable/rising"
+},
+"manual_veto_checklist": {
+"V1": "SEBI / ED / exchange action - verify on SEBI + NSE surveillance lists",
+"V2": "Promoter pledge > 50% - verify NSE shareholding pattern",
+"V4": "Qualified audit opinion - verify latest annual report",
+"V5": "Promoter stake drop > 10% in 12 months - verify shareholding history",
+"V6": "Related-party transactions - verify RPT disclosures in annual report; value siphoning via related entities destroys more Indian small/midcaps than pledges do",
+"V7": "Auditor change / resignation in last 24 months - verify NSE announcements; a resigning auditor is a fire alarm"
+},
+"integrity": {
+"flags": [],
+"sessions": 246,
+"top3_vol_share": 0.31,
+"radar_ok": true
+},
+"fundamentals": {
+"mcap_cr": 17300,
+"pe": 19.3,
+"roe_pct": 29.7,
+"op_margin_pct": 20.8,
+"de": 0.01,
+"rev_cagr3y_pct": 5.7,
+"pat_cagr3y_pct": 25.9,
+"promoter_pct": 51.4,
+"sector": "Industrials",
+"latest_quarter": "2026-09-30"
+},
+"technical": {
+"above_200dma": true,
+"above_50dma": true,
+"dma200_dist_pct": 21.5,
+"dd_from_52wk": -4.9,
+"ret_6m_pct": 29.9,
+"turnover_cr": 94.16,
+"ann_vol_pct": 48.1,
+"rvol20": 0.35,
+"swing_low_20": 287.0,
+"swing_high_20": 322.25,
+"atr14": 11.48
+},
+"bear_case": [
+"No structural negatives surfaced from reported data - which itself deserves suspicion: the un-scorable risks (V1/V2/V4/V5/V6/V7 checklist) are exactly where clean screens die"
+],
+"suggested_weight_pct": 1.2
+},
+{
+"symbol": "HINDCOPPER",
+"name": "Hindustan Copper Ltd.",
+"index": "midcap150",
+"cmp": 380.8,
+"chg_pct": -0.34,
+"composite": 7.8,
+"grade": "B+",
+"coverage": 1.0,
+"coverage_penalty": 0.0,
+"frameworks": {
+"buffett": 9.96,
+"jhunjhunwala": 7.82,
+"pabrai": 6.43,
+"kacholia": 7.73,
+"kedia": 6.8,
+"blackrock": 8.33,
+"vanguard": 5.2,
+"damani": 8.8
+},
+"framework_notes": {
+"buffett": "ROE/margin/leverage/FCF quality",
+"jhunjhunwala": "earnings momentum vs valuation",
+"pabrai": "margin-of-safety / downside protection",
+"kacholia": "3y growth + operating leverage + size runway",
+"kedia": "size + growth runway (promoter % display-only, verify NSE SHP)",
+"blackrock": "liquidity / scale / quality stability",
+"vanguard": "profit consistency / low volatility",
+"damani": "CFO/PAT conversion + margin + valuation"
+},
+"vetoes_triggered": [],
+"veto_details": {
+"de_ratio": 0.03,
+"cfo_trend": "stable/rising"
+},
+"manual_veto_checklist": {
+"V1": "SEBI / ED / exchange action - verify on SEBI + NSE surveillance lists",
+"V2": "Promoter pledge > 50% - verify NSE shareholding pattern",
+"V4": "Qualified audit opinion - verify latest annual report",
+"V5": "Promoter stake drop > 10% in 12 months - verify shareholding history",
+"V6": "Related-party transactions - verify RPT disclosures in annual report; value siphoning via related entities destroys more Indian small/midcaps than pledges do",
+"V7": "Auditor change / resignation in last 24 months - verify NSE announcements; a resigning auditor is a fire alarm"
+},
+"integrity": {
+"flags": [],
+"sessions": 247,
+"top3_vol_share": 0.23,
+"radar_ok": true
+},
+"fundamentals": {
+"mcap_cr": 38526,
+"pe": 26.2,
+"roe_pct": 40.9,
+"op_margin_pct": 51.7,
+"de": 0.03,
+"rev_cagr3y_pct": 22.5,
+"pat_cagr3y_pct": 45.9,
+"promoter_pct": 60.1,
+"sector": "Basic Materials",
+"latest_quarter": "2026-06-30"
+},
+"technical": {
+"above_200dma": false,
+"above_50dma": false,
+"dma200_dist_pct": -23.4,
+"dd_from_52wk": -49.6,
+"ret_6m_pct": -25.3,
+"turnover_cr": 149.02,
+"ann_vol_pct": 52.7,
+"rvol20": 0.78,
+"swing_low_20": 380.05,
+"swing_high_20": 427.0,
+"atr14": 8.17
+},
+"bear_case": [
+"No structural negatives surfaced from reported data - which itself deserves suspicion: the un-scorable risks (V1/V2/V4/V5/V6/V7 checklist) are exactly where clean screens die"
+],
+"suggested_weight_pct": 1.1
+},
+{
+"symbol": "SAGILITY",
+"name": "Sagility Ltd.",
+"index": "smallcap250",
+"cmp": 43.82,
+"chg_pct": -1.35,
+"composite": 7.79,
+"grade": "B+",
+"coverage": 1.0,
+"coverage_penalty": 0.0,
+"frameworks": {
+"buffett": 7.21,
+"jhunjhunwala": 7.97,
+"pabrai": 7.28,
+"kacholia": 8.22,
+"kedia": 8.34,
+"blackrock": 7.2,
+"vanguard": 8.63,
+"damani": 8.01
+},
+"framework_notes": {
+"buffett": "ROE/margin/leverage/FCF quality",
+"jhunjhunwala": "earnings momentum vs valuation (high PAT growth but declining CFO - capped)",
+"pabrai": "margin-of-safety / downside protection",
+"kacholia": "3y growth + operating leverage + size runway",
+"kedia": "size + growth runway (promoter % display-only, verify NSE SHP)",
+"blackrock": "liquidity / scale / quality stability",
+"vanguard": "profit consistency / low volatility",
+"damani": "CFO/PAT conversion + margin + valuation"
+},
+"vetoes_triggered": [],
+"veto_details": {
+"de_ratio": 0.11,
+"cfo_trend": "declining"
+},
+"manual_veto_checklist": {
+"V1": "SEBI / ED / exchange action - verify on SEBI + NSE surveillance lists",
+"V2": "Promoter pledge > 50% - verify NSE shareholding pattern",
+"V4": "Qualified audit opinion - verify latest annual report",
+"V5": "Promoter stake drop > 10% in 12 months - verify shareholding history",
+"V6": "Related-party transactions - verify RPT disclosures in annual report; value siphoning via related entities destroys more Indian small/midcaps than pledges do",
+"V7": "Auditor change / resignation in last 24 months - verify NSE announcements; a resigning auditor is a fire alarm"
+},
+"integrity": {
+"flags": [],
+"sessions": 247,
+"top3_vol_share": 0.33,
+"radar_ok": true
+},
+"fundamentals": {
+"mcap_cr": 20911,
+"pe": 20.3,
+"roe_pct": 10.7,
+"op_margin_pct": 18.1,
+"de": 0.11,
+"rev_cagr3y_pct": 19.5,
+"pat_cagr3y_pct": 86.1,
+"promoter_pct": 39.0,
+"sector": "Healthcare",
+"latest_quarter": "2026-09-30"
+},
+"technical": {
+"above_200dma": true,
+"above_50dma": false,
+"dma200_dist_pct": 3.1,
+"dd_from_52wk": -18.1,
+"ret_6m_pct": 10.3,
+"turnover_cr": 111.24,
+"ann_vol_pct": 34.2,
+"rvol20": 0.46,
+"swing_low_20": 43.39,
+"swing_high_20": 47.36,
+"atr14": 1.31
+},
+"bear_case": [
+"Operating cash flow is DECLINING year-over-year while the score rests on reported profits"
+],
+"suggested_weight_pct": 1.6
+},
+{
+"symbol": "KARURVYSYA",
+"name": "Karur Vysya Bank Ltd.",
+"index": "smallcap250",
+"cmp": 324.6,
+"chg_pct": 1.0,
+"composite": 7.77,
+"grade": "B+",
+"coverage": 1.0,
+"coverage_penalty": 0.0,
+"frameworks": {
+"buffett": 7.27,
+"jhunjhunwala": 8.1,
+"pabrai": 8.37,
+"kacholia": 7.06,
+"kedia": 7.03,
+"blackrock": 9.82,
+"vanguard": 8.29,
+"damani": 6.4
+},
+"framework_notes": {
+"buffett": "ROE/margin/leverage/FCF quality",
+"jhunjhunwala": "earnings momentum vs valuation (high PAT growth but declining CFO - capped)",
+"pabrai": "margin-of-safety / downside protection",
+"kacholia": "3y growth + operating leverage + size runway",
+"kedia": "size + growth runway (promoter % display-only, verify NSE SHP)",
+"blackrock": "liquidity / scale / quality stability",
+"vanguard": "profit consistency / low volatility",
+"damani": "CFO/PAT conversion + margin + valuation"
+},
+"vetoes_triggered": [],
+"veto_details": {
+"de_ratio": 0.19,
+"cfo_trend": "declining"
+},
+"manual_veto_checklist": {
+"V1": "SEBI / ED / exchange action - verify on SEBI + NSE surveillance lists",
+"V2": "Promoter pledge > 50% - verify NSE shareholding pattern",
+"V4": "Qualified audit opinion - verify latest annual report",
+"V5": "Promoter stake drop > 10% in 12 months - verify shareholding history",
+"V6": "Related-party transactions - verify RPT disclosures in annual report; value siphoning via related entities destroys more Indian small/midcaps than pledges do",
+"V7": "Auditor change / resignation in last 24 months - verify NSE announcements; a resigning auditor is a fire alarm"
+},
+"integrity": {
+"flags": [],
+"sessions": 247,
+"top3_vol_share": 0.31,
+"radar_ok": true
+},
+"fundamentals": {
+"mcap_cr": 31489,
+"pe": 10.6,
+"roe_pct": 21.0,
+"op_margin_pct": 56.8,
+"de": 0.19,
+"rev_cagr3y_pct": 18.7,
+"pat_cagr3y_pct": 31.4,
+"promoter_pct": 1.1,
+"sector": "Financial Services",
+"latest_quarter": "2026-09-30"
+},
+"technical": {
+"above_200dma": true,
+"above_50dma": false,
+"dma200_dist_pct": 2.0,
+"dd_from_52wk": -17.5,
+"ret_6m_pct": 11.1,
+"turnover_cr": 198.13,
+"ann_vol_pct": 39.0,
+"rvol20": 0.43,
+"swing_low_20": 311.7,
+"swing_high_20": 395.9,
+"atr14": 15.06
+},
+"bear_case": [
+"Operating cash flow is DECLINING year-over-year while the score rests on reported profits"
+],
+"suggested_weight_pct": 1.4
+},
+{
+"symbol": "ACUTAAS",
+"name": "Acutaas Chemicals Ltd.",
+"index": "smallcap250",
+"cmp": 4222.0,
+"chg_pct": 0.77,
+"composite": 7.76,
+"grade": "B+",
+"coverage": 1.0,
+"coverage_penalty": 0.0,
+"frameworks": {
+"buffett": 7.97,
+"jhunjhunwala": 8.79,
+"pabrai": 7.28,
+"kacholia": 8.59,
+"kedia": 5.68,
+"blackrock": 10.0,
+"vanguard": 7.81,
+"damani": 5.08
+},
+"framework_notes": {
+"buffett": "ROE/margin/leverage/FCF quality",
+"jhunjhunwala": "earnings momentum vs valuation",
+"pabrai": "margin-of-safety / downside protection",
+"kacholia": "3y growth + operating leverage + size runway",
+"kedia": "size + growth runway (promoter % display-only, verify NSE SHP)",
+"blackrock": "liquidity / scale / quality stability",
+"vanguard": "profit consistency / low volatility",
+"damani": "CFO/PAT conversion + margin + valuation"
+},
+"vetoes_triggered": [],
+"veto_details": {
+"de_ratio": 0.02,
+"cfo_trend": "stable/rising"
+},
+"manual_veto_checklist": {
+"V1": "SEBI / ED / exchange action - verify on SEBI + NSE surveillance lists",
+"V2": "Promoter pledge > 50% - verify NSE shareholding pattern",
+"V4": "Qualified audit opinion - verify latest annual report",
+"V5": "Promoter stake drop > 10% in 12 months - verify shareholding history",
+"V6": "Related-party transactions - verify RPT disclosures in annual report; value siphoning via related entities destroys more Indian small/midcaps than pledges do",
+"V7": "Auditor change / resignation in last 24 months - verify NSE announcements; a resigning auditor is a fire alarm"
+},
+"integrity": {
+"flags": [],
+"sessions": 247,
+"top3_vol_share": 0.27,
+"radar_ok": true
+},
+"fundamentals": {
+"mcap_cr": 34795,
+"pe": 79.6,
+"roe_pct": 26.1,
+"op_margin_pct": 36.5,
+"de": 0.02,
+"rev_cagr3y_pct": 29.4,
+"pat_cagr3y_pct": 62.3,
+"promoter_pct": 38.5,
+"sector": "Basic Materials",
+"latest_quarter": "2026-09-30"
+},
+"technical": {
+"above_200dma": true,
+"above_50dma": true,
+"dma200_dist_pct": 33.8,
+"dd_from_52wk": -2.9,
+"ret_6m_pct": 41.0,
+"turnover_cr": 164.38,
+"ann_vol_pct": 45.6,
+"rvol20": 0.34,
+"swing_low_20": 3720.2,
+"swing_high_20": 4382.3,
+"atr14": 115.19
+},
+"bear_case": [
+"PE 79.6 is 2.6x the current universe median (31) - priced for perfection in this regime"
+],
+"suggested_weight_pct": 1.2
+},
+{
+"symbol": "CAMS",
+"name": "Computer Age Management Services Ltd.",
+"index": "smallcap250",
+"cmp": 739.0,
+"chg_pct": -1.51,
+"composite": 7.75,
+"grade": "B+",
+"coverage": 1.0,
+"coverage_penalty": 0.0,
+"frameworks": {
+"buffett": 9.94,
+"jhunjhunwala": 6.46,
+"pabrai": 7.04,
+"kacholia": 6.47,
+"kedia": 5.52,
+"blackrock": 8.97,
+"vanguard": 8.82,
+"damani": 8.24
+},
+"framework_notes": {
+"buffett": "ROE/margin/leverage/FCF quality",
+"jhunjhunwala": "earnings momentum vs valuation",
+"pabrai": "margin-of-safety / downside protection",
+"kacholia": "3y growth + operating leverage + size runway",
+"kedia": "size + growth runway (promoter % display-only, verify NSE SHP)",
+"blackrock": "liquidity / scale / quality stability",
+"vanguard": "profit consistency / low volatility",
+"damani": "CFO/PAT conversion + margin + valuation"
+},
+"vetoes_triggered": [],
+"veto_details": {
+"de_ratio": 0.05,
+"cfo_trend": "stable/rising"
+},
+"manual_veto_checklist": {
+"V1": "SEBI / ED / exchange action - verify on SEBI + NSE surveillance lists",
+"V2": "Promoter pledge > 50% - verify NSE shareholding pattern",
+"V4": "Qualified audit opinion - verify latest annual report",
+"V5": "Promoter stake drop > 10% in 12 months - verify shareholding history",
+"V6": "Related-party transactions - verify RPT disclosures in annual report; value siphoning via related entities destroys more Indian small/midcaps than pledges do",
+"V7": "Auditor change / resignation in last 24 months - verify NSE announcements; a resigning auditor is a fire alarm"
+},
+"integrity": {
+"flags": [],
+"sessions": 247,
+"top3_vol_share": 0.33,
+"radar_ok": true
+},
+"fundamentals": {
+"mcap_cr": 18107,
+"pe": 35.5,
+"roe_pct": 38.2,
+"op_margin_pct": 39.4,
+"de": 0.05,
+"rev_cagr3y_pct": 16.0,
+"pat_cagr3y_pct": 18.6,
+"promoter_pct": 3.1,
+"sector": "Technology",
+"latest_quarter": "2026-09-30"
+},
+"technical": {
+"above_200dma": true,
+"above_50dma": true,
+"dma200_dist_pct": 1.5,
+"dd_from_52wk": -10.5,
+"ret_6m_pct": -5.5,
+"turnover_cr": 114.12,
+"ann_vol_pct": 31.5,
+"rvol20": 0.52,
+"swing_low_20": 706.5,
+"swing_high_20": 783.0,
+"atr14": 21.12
+},
+"bear_case": [
+"No structural negatives surfaced from reported data - which itself deserves suspicion: the un-scorable risks (V1/V2/V4/V5/V6/V7 checklist) are exactly where clean screens die"
+],
+"suggested_weight_pct": 1.8
+},
+{
+"symbol": "INDIAMART",
+"name": "Indiamart Intermesh Ltd.",
+"index": "smallcap250",
+"cmp": 1464.6,
+"chg_pct": -2.7,
+"composite": 7.74,
+"grade": "B+",
+"coverage": 0.73,
+"coverage_penalty": 0.54,
+"frameworks": {
+"buffett": 9.68,
+"jhunjhunwala": null,
+"pabrai": 7.24,
+"kacholia": 6.97,
+"kedia": null,
+"blackrock": 6.63,
+"vanguard": 9.27,
+"damani": 9.28
+},
+"framework_notes": {
+"buffett": "ROE/margin/leverage/FCF quality",
+"jhunjhunwala": "earnings momentum vs valuation",
+"pabrai": "margin-of-safety / downside protection",
+"kacholia": "3y growth + operating leverage + size runway",
+"kedia": "size + growth runway (promoter % display-only, verify NSE SHP)",
+"blackrock": "liquidity / scale / quality stability",
+"vanguard": "profit consistency / low volatility",
+"damani": "CFO/PAT conversion + margin + valuation"
+},
+"vetoes_triggered": [],
+"veto_details": {
+"de_ratio": 0.01,
+"cfo_trend": "stable/rising"
+},
+"manual_veto_checklist": {
+"V1": "SEBI / ED / exchange action - verify on SEBI + NSE surveillance lists",
+"V2": "Promoter pledge > 50% - verify NSE shareholding pattern",
+"V4": "Qualified audit opinion - verify latest annual report",
+"V5": "Promoter stake drop > 10% in 12 months - verify shareholding history",
+"V6": "Related-party transactions - verify RPT disclosures in annual report; value siphoning via related entities destroys more Indian small/midcaps than pledges do",
+"V7": "Auditor change / resignation in last 24 months - verify NSE announcements; a resigning auditor is a fire alarm"
+},
+"integrity": {
+"flags": [],
+"sessions": 246,
+"top3_vol_share": 0.36,
+"radar_ok": true
+},
+"fundamentals": {
+"mcap_cr": 9088,
+"pe": 18.2,
+"roe_pct": 22.5,
+"op_margin_pct": 33.1,
+"de": 0.01,
+"rev_cagr3y_pct": 16.8,
+"pat_cagr3y_pct": 18.7,
+"promoter_pct": 58.1,
+"sector": "Consumer Cyclical",
+"latest_quarter": "2026-09-30"
+},
+"technical": {
+"above_200dma": false,
+"above_50dma": false,
+"dma200_dist_pct": -19.5,
+"dd_from_52wk": -34.2,
+"ret_6m_pct": -26.4,
+"turnover_cr": 9.94,
+"ann_vol_pct": 25.2,
+"rvol20": 0.89,
+"swing_low_20": 1452.4,
+"swing_high_20": 1589.9,
+"atr14": 33.48
+},
+"bear_case": [
+"Only 73% framework coverage - jhunjhunwala, kedia could not be scored; the composite flatters what the data cannot see"
+],
+"suggested_weight_pct": 2.2
+},
+{
+"symbol": "WELCORP",
+"name": "Welspun Corp Ltd.",
+"index": "smallcap250",
+"cmp": 2205.6,
+"chg_pct": 2.15,
+"composite": 7.72,
+"grade": "B+",
+"coverage": 1.0,
+"coverage_penalty": 0.0,
+"frameworks": {
+"buffett": 8.05,
+"jhunjhunwala": 9.35,
+"pabrai": 6.32,
+"kacholia": 6.54,
+"kedia": 6.67,
+"blackrock": 9.63,
+"vanguard": 7.02,
+"damani": 7.89
+},
+"framework_notes": {
+"buffett": "ROE/margin/leverage/FCF quality",
+"jhunjhunwala": "earnings momentum vs valuation",
+"pabrai": "margin-of-safety / downside protection",
+"kacholia": "3y growth + operating leverage + size runway",
+"kedia": "size + growth runway (promoter % display-only, verify NSE SHP)",
+"blackrock": "liquidity / scale / quality stability",
+"vanguard": "profit consistency / low volatility",
+"damani": "CFO/PAT conversion + margin + valuation"
+},
+"vetoes_triggered": [],
+"veto_details": {
+"de_ratio": 0.26,
+"cfo_trend": "stable/rising"
+},
+"manual_veto_checklist": {
+"V1": "SEBI / ED / exchange action - verify on SEBI + NSE surveillance lists",
+"V2": "Promoter pledge > 50% - verify NSE shareholding pattern",
+"V4": "Qualified audit opinion - verify latest annual report",
+"V5": "Promoter stake drop > 10% in 12 months - verify shareholding history",
+"V6": "Related-party transactions - verify RPT disclosures in annual report; value siphoning via related entities destroys more Indian small/midcaps than pledges do",
+"V7": "Auditor change / resignation in last 24 months - verify NSE announcements; a resigning auditor is a fire alarm"
+},
+"integrity": {
+"flags": [],
+"sessions": 246,
+"top3_vol_share": 0.31,
+"radar_ok": true
+},
+"fundamentals": {
+"mcap_cr": 58147,
+"pe": 24.6,
+"roe_pct": 24.5,
+"op_margin_pct": 12.5,
+"de": 0.26,
+"rev_cagr3y_pct": 19.5,
+"pat_cagr3y_pct": 98.4,
+"promoter_pct": 47.6,
+"sector": "Basic Materials",
+"latest_quarter": "2026-09-30"
+},
+"technical": {
+"above_200dma": true,
+"above_50dma": false,
+"dma200_dist_pct": 26.1,
+"dd_from_52wk": -22.4,
+"ret_6m_pct": 60.4,
+"turnover_cr": 154.44,
+"ann_vol_pct": 47.4,
+"rvol20": 0.19,
+"swing_low_20": 2095.6,
+"swing_high_20": 2433.0,
+"atr14": 86.49
+},
+"bear_case": [
+"No structural negatives surfaced from reported data - which itself deserves suspicion: the un-scorable risks (V1/V2/V4/V5/V6/V7 checklist) are exactly where clean screens die"
+],
+"suggested_weight_pct": 1.2
+},
+{
+"symbol": "NATIONALUM",
+"name": "National Aluminium Co. Ltd.",
+"index": "midcap150",
+"cmp": 295.7,
+"chg_pct": -0.69,
+"composite": 7.71,
+"grade": "B+",
+"coverage": 1.0,
+"coverage_penalty": 0.0,
+"frameworks": {
+"buffett": 9.99,
+"jhunjhunwala": 6.73,
+"pabrai": 7.25,
+"kacholia": 5.53,
+"kedia": 5.28,
+"blackrock": 9.61,
+"vanguard": 7.34,
+"damani": 9.54
+},
+"framework_notes": {
+"buffett": "ROE/margin/leverage/FCF quality",
+"jhunjhunwala": "earnings momentum vs valuation",
+"pabrai": "margin-of-safety / downside protection",
+"kacholia": "3y growth + operating leverage + size runway",
+"kedia": "size + growth runway (promoter % display-only, verify NSE SHP)",
+"blackrock": "liquidity / scale / quality stability",
+"vanguard": "profit consistency / low volatility",
+"damani": "CFO/PAT conversion + margin + valuation"
+},
+"vetoes_triggered": [],
+"veto_details": {
+"de_ratio": 0.01,
+"cfo_trend": "stable/rising"
+},
+"manual_veto_checklist": {
+"V1": "SEBI / ED / exchange action - verify on SEBI + NSE surveillance lists",
+"V2": "Promoter pledge > 50% - verify NSE shareholding pattern",
+"V4": "Qualified audit opinion - verify latest annual report",
+"V5": "Promoter stake drop > 10% in 12 months - verify shareholding history",
+"V6": "Related-party transactions - verify RPT disclosures in annual report; value siphoning via related entities destroys more Indian small/midcaps than pledges do",
+"V7": "Auditor change / resignation in last 24 months - verify NSE announcements; a resigning auditor is a fire alarm"
+},
+"integrity": {
+"flags": [],
+"sessions": 246,
+"top3_vol_share": 0.25,
+"radar_ok": true
+},
+"fundamentals": {
+"mcap_cr": 54419,
+"pe": 7.6,
+"roe_pct": 32.0,
+"op_margin_pct": 43.5,
+"de": 0.01,
+"rev_cagr3y_pct": 7.8,
+"pat_cagr3y_pct": 59.3,
+"promoter_pct": 51.3,
+"sector": "Basic Materials",
+"latest_quarter": "2026-09-30"
+},
+"technical": {
+"above_200dma": false,
+"above_50dma": false,
+"dma200_dist_pct": -17.6,
+"dd_from_52wk": -31.6,
+"ret_6m_pct": -21.4,
+"turnover_cr": 193.74,
+"ann_vol_pct": 42.4,
+"rvol20": 0.41,
+"swing_low_20": 285.2,
+"swing_high_20": 323.0,
+"atr14": 8.61
+},
+"bear_case": [
+"No structural negatives surfaced from reported data - which itself deserves suspicion: the un-scorable risks (V1/V2/V4/V5/V6/V7 checklist) are exactly where clean screens die"
+],
+"suggested_weight_pct": 1.3
+},
+{
+"symbol": "LALPATHLAB",
+"name": "Dr. Lal Path Labs Ltd.",
+"index": "smallcap250",
+"cmp": 2032.6,
+"chg_pct": 1.65,
+"composite": 7.7,
+"grade": "B+",
+"coverage": 0.73,
+"coverage_penalty": 0.54,
+"frameworks": {
+"buffett": 9.45,
+"jhunjhunwala": null,
+"pabrai": 7.32,
+"kacholia": 5.98,
+"kedia": null,
+"blackrock": 10.0,
+"vanguard": 8.99,
+"damani": 6.93
+},
+"framework_notes": {
+"buffett": "ROE/margin/leverage/FCF quality",
+"jhunjhunwala": "earnings momentum vs valuation",
+"pabrai": "margin-of-safety / downside protection",
+"kacholia": "3y growth + operating leverage + size runway",
+"kedia": "size + growth runway (promoter % display-only, verify NSE SHP)",
+"blackrock": "liquidity / scale / quality stability",
+"vanguard": "profit consistency / low volatility",
+"damani": "CFO/PAT conversion + margin + valuation"
+},
+"vetoes_triggered": [],
+"veto_details": {
+"de_ratio": 0.08,
+"cfo_trend": "stable/rising"
+},
+"manual_veto_checklist": {
+"V1": "SEBI / ED / exchange action - verify on SEBI + NSE surveillance lists",
+"V2": "Promoter pledge > 50% - verify NSE shareholding pattern",
+"V4": "Qualified audit opinion - verify latest annual report",
+"V5": "Promoter stake drop > 10% in 12 months - verify shareholding history",
+"V6": "Related-party transactions - verify RPT disclosures in annual report; value siphoning via related entities destroys more Indian small/midcaps than pledges do",
+"V7": "Auditor change / resignation in last 24 months - verify NSE announcements; a resigning auditor is a fire alarm"
+},
+"integrity": {
+"flags": [],
+"sessions": 246,
+"top3_vol_share": 0.3,
+"radar_ok": true
+},
+"fundamentals": {
+"mcap_cr": 33442,
+"pe": 57.4,
+"roe_pct": 22.6,
+"op_margin_pct": 23.8,
+"de": 0.08,
+"rev_cagr3y_pct": 11.1,
+"pat_cagr3y_pct": 28.3,
+"promoter_pct": 54.7,
+"sector": "Healthcare",
+"latest_quarter": "2026-09-30"
+},
+"technical": {
+"above_200dma": true,
+"above_50dma": true,
+"dma200_dist_pct": 18.3,
+"dd_from_52wk": -0.7,
+"ret_6m_pct": 26.7,
+"turnover_cr": 65.86,
+"ann_vol_pct": 29.1,
+"rvol20": 0.46,
+"swing_low_20": 1940.0,
+"swing_high_20": 2076.9,
+"atr14": 54.28
+},
+"bear_case": [
+"PE 57.4 is 1.9x the current universe median (31) - priced for perfection in this regime",
+"Only 73% framework coverage - jhunjhunwala, kedia could not be scored; the composite flatters what the data cannot see"
+],
+"suggested_weight_pct": 1.9
+},
+{
+"symbol": "CRISIL",
+"name": "CRISIL Ltd.",
+"index": "midcap150",
+"cmp": 3887.2,
+"chg_pct": 0.16,
+"composite": 7.69,
+"grade": "B+",
+"coverage": 0.73,
+"coverage_penalty": 0.54,
+"frameworks": {
+"buffett": 9.84,
+"jhunjhunwala": null,
+"pabrai": 7.35,
+"kacholia": 4.81,
+"kedia": null,
+"blackrock": 9.82,
+"vanguard": 9.16,
+"damani": 7.58
+},
+"framework_notes": {
+"buffett": "ROE/margin/leverage/FCF quality",
+"jhunjhunwala": "earnings momentum vs valuation",
+"pabrai": "margin-of-safety / downside protection",
+"kacholia": "3y growth + operating leverage + size runway",
+"kedia": "size + growth runway (promoter % display-only, verify NSE SHP)",
+"blackrock": "liquidity / scale / quality stability",
+"vanguard": "profit consistency / low volatility",
+"damani": "CFO/PAT conversion + margin + valuation"
+},
+"vetoes_triggered": [],
+"veto_details": {
+"de_ratio": 0.1,
+"cfo_trend": "declining"
+},
+"manual_veto_checklist": {
+"V1": "SEBI / ED / exchange action - verify on SEBI + NSE surveillance lists",
+"V2": "Promoter pledge > 50% - verify NSE shareholding pattern",
+"V4": "Qualified audit opinion - verify latest annual report",
+"V5": "Promoter stake drop > 10% in 12 months - verify shareholding history",
+"V6": "Related-party transactions - verify RPT disclosures in annual report; value siphoning via related entities destroys more Indian small/midcaps than pledges do",
+"V7": "Auditor change / resignation in last 24 months - verify NSE announcements; a resigning auditor is a fire alarm"
+},
+"integrity": {
+"flags": [],
+"sessions": 247,
+"top3_vol_share": 0.48,
+"radar_ok": true
+},
+"fundamentals": {
+"mcap_cr": 28411,
+"pe": 31.7,
+"roe_pct": null,
+"op_margin_pct": 25.9,
+"de": 0.1,
+"rev_cagr3y_pct": 9.6,
+"pat_cagr3y_pct": 10.7,
+"promoter_pct": 71.9,
+"sector": "Financial Services",
+"latest_quarter": "2026-09-30"
+},
+"technical": {
+"above_200dma": false,
+"above_50dma": false,
+"dma200_dist_pct": -8.3,
+"dd_from_52wk": -19.2,
+"ret_6m_pct": -3.2,
+"turnover_cr": 28.91,
+"ann_vol_pct": 26.7,
+"rvol20": 10.86,
+"swing_low_20": 3815.2,
+"swing_high_20": 4289.0,
+"atr14": 72.21
+},
+"bear_case": [
+"Weakest lens: Kacholia scores just 4.8/10 (3y growth + operating leverage + size runway)",
+"Operating cash flow is DECLINING year-over-year while the score rests on reported profits",
+"Only 73% framework coverage - jhunjhunwala, kedia could not be scored; the composite flatters what the data cannot see"
+],
+"suggested_weight_pct": 2.1
+},
+{
+"symbol": "TDPOWERSYS",
+"name": "TD Power Systems Ltd.",
+"index": "smallcap250",
+"cmp": 615.3,
+"chg_pct": -0.32,
+"composite": 7.58,
+"grade": "B+",
+"coverage": 1.0,
+"coverage_penalty": 0.0,
+"frameworks": {
+"buffett": 9.07,
+"jhunjhunwala": 7.54,
+"pabrai": 5.88,
+"kacholia": 8.84,
+"kedia": 8.32,
+"blackrock": 8.89,
+"vanguard": 6.85,
+"damani": 2.97
+},
+"framework_notes": {
+"buffett": "ROE/margin/leverage/FCF quality",
+"jhunjhunwala": "earnings momentum vs valuation",
+"pabrai": "margin-of-safety / downside protection",
+"kacholia": "3y growth + operating leverage + size runway",
+"kedia": "size + growth runway (promoter % display-only, verify NSE SHP)",
+"blackrock": "liquidity / scale / quality stability",
+"vanguard": "profit consistency / low volatility",
+"damani": "CFO/PAT conversion + margin + valuation"
+},
+"vetoes_triggered": [],
+"veto_details": {
+"de_ratio": 0.02,
+"cfo_trend": "stable/rising"
+},
+"manual_veto_checklist": {
+"V1": "SEBI / ED / exchange action - verify on SEBI + NSE surveillance lists",
+"V2": "Promoter pledge > 50% - verify NSE shareholding pattern",
+"V4": "Qualified audit opinion - verify latest annual report",
+"V5": "Promoter stake drop > 10% in 12 months - verify shareholding history",
+"V6": "Related-party transactions - verify RPT disclosures in annual report; value siphoning via related entities destroys more Indian small/midcaps than pledges do",
+"V7": "Auditor change / resignation in last 24 months - verify NSE announcements; a resigning auditor is a fire alarm"
+},
+"integrity": {
+"flags": [],
+"sessions": 247,
+"top3_vol_share": 0.24,
+"radar_ok": true
+},
+"fundamentals": {
+"mcap_cr": 21151,
+"pe": 60.8,
+"roe_pct": 29.4,
+"op_margin_pct": 17.7,
+"de": 0.02,
+"rev_cagr3y_pct": 29.2,
+"pat_cagr3y_pct": 35.1,
+"promoter_pct": 26.6,
+"sector": "Industrials",
+"latest_quarter": "2026-09-30"
+},
+"technical": {
+"above_200dma": false,
+"above_50dma": false,
+"dma200_dist_pct": -0.3,
+"dd_from_52wk": -25.4,
+"ret_6m_pct": 5.4,
+"turnover_cr": 223.51,
+"ann_vol_pct": 57.1,
+"rvol20": 0.26,
+"swing_low_20": 580.85,
+"swing_high_20": 708.35,
+"atr14": 30.09
+},
+"bear_case": [
+"Weakest lens: Damani scores just 3.0/10 (CFO/PAT conversion + margin + valuation)",
+"PE 60.8 is 2.0x the current universe median (31) - priced for perfection in this regime"
+],
+"suggested_weight_pct": 1.0
+},
+{
+"symbol": "AJANTPHARM",
+"name": "Ajanta Pharmaceuticals Ltd.",
+"index": "midcap150",
+"cmp": 3288.9,
+"chg_pct": -1.47,
+"composite": 7.56,
+"grade": "B+",
+"coverage": 0.73,
+"coverage_penalty": 0.54,
+"frameworks": {
+"buffett": 9.93,
+"jhunjhunwala": null,
+"pabrai": 7.12,
+"kacholia": 5.37,
+"kedia": null,
+"blackrock": 10.0,
+"vanguard": 9.2,
+"damani": 5.49
+},
+"framework_notes": {
+"buffett": "ROE/margin/leverage/FCF quality",
+"jhunjhunwala": "earnings momentum vs valuation",
+"pabrai": "margin-of-safety / downside protection",
+"kacholia": "3y growth + operating leverage + size runway",
+"kedia": "size + growth runway (promoter % display-only, verify NSE SHP)",
+"blackrock": "liquidity / scale / quality stability",
+"vanguard": "profit consistency / low volatility",
+"damani": "CFO/PAT conversion + margin + valuation"
+},
+"vetoes_triggered": [],
+"veto_details": {
+"de_ratio": 0.06,
+"cfo_trend": "declining"
+},
+"manual_veto_checklist": {
+"V1": "SEBI / ED / exchange action - verify on SEBI + NSE surveillance lists",
+"V2": "Promoter pledge > 50% - verify NSE shareholding pattern",
+"V4": "Qualified audit opinion - verify latest annual report",
+"V5": "Promoter stake drop > 10% in 12 months - verify shareholding history",
+"V6": "Related-party transactions - verify RPT disclosures in annual report; value siphoning via related entities destroys more Indian small/midcaps than pledges do",
+"V7": "Auditor change / resignation in last 24 months - verify NSE announcements; a resigning auditor is a fire alarm"
+},
+"integrity": {
+"flags": [],
+"sessions": 245,
+"top3_vol_share": 0.29,
+"radar_ok": true
+},
+"fundamentals": {
+"mcap_cr": 41468,
+"pe": 32.9,
+"roe_pct": 27.5,
+"op_margin_pct": 25.3,
+"de": 0.06,
+"rev_cagr3y_pct": 13.4,
+"pat_cagr3y_pct": 21.6,
+"promoter_pct": 63.6,
+"sector": "Healthcare",
+"latest_quarter": "2026-09-30"
+},
+"technical": {
+"above_200dma": true,
+"above_50dma": false,
+"dma200_dist_pct": 1.9,
+"dd_from_52wk": -11.5,
+"ret_6m_pct": 8.7,
+"turnover_cr": 27.87,
+"ann_vol_pct": 26.2,
+"rvol20": 0.7,
+"swing_low_20": 3214.4,
+"swing_high_20": 3428.8,
+"atr14": 71.95
+},
+"bear_case": [
+"Operating cash flow is DECLINING year-over-year while the score rests on reported profits",
+"Only 73% framework coverage - jhunjhunwala, kedia could not be scored; the composite flatters what the data cannot see"
+],
+"suggested_weight_pct": 2.1
+},
+{
+"symbol": "CASTROLIND",
+"name": "Castrol India Ltd.",
+"index": "smallcap250",
+"cmp": 190.5,
+"chg_pct": -0.18,
+"composite": 7.55,
+"grade": "B+",
+"coverage": 0.73,
+"coverage_penalty": 0.54,
+"frameworks": {
+"buffett": 9.21,
+"jhunjhunwala": null,
+"pabrai": 8.96,
+"kacholia": 2.99,
+"kedia": null,
+"blackrock": 8.69,
+"vanguard": 10.0,
+"damani": 8.42
+},
+"framework_notes": {
+"buffett": "ROE/margin/leverage/FCF quality",
+"jhunjhunwala": "earnings momentum vs valuation",
+"pabrai": "margin-of-safety / downside protection",
+"kacholia": "3y growth + operating leverage + size runway",
+"kedia": "size + growth runway (promoter % display-only, verify NSE SHP)",
+"blackrock": "liquidity / scale / quality stability",
+"vanguard": "profit consistency / low volatility",
+"damani": "CFO/PAT conversion + margin + valuation"
+},
+"vetoes_triggered": [],
+"veto_details": {
+"de_ratio": 0.03,
+"cfo_trend": "stable/rising"
+},
+"manual_veto_checklist": {
+"V1": "SEBI / ED / exchange action - verify on SEBI + NSE surveillance lists",
+"V2": "Promoter pledge > 50% - verify NSE shareholding pattern",
+"V4": "Qualified audit opinion - verify latest annual report",
+"V5": "Promoter stake drop > 10% in 12 months - verify shareholding history",
+"V6": "Related-party transactions - verify RPT disclosures in annual report; value siphoning via related entities destroys more Indian small/midcaps than pledges do",
+"V7": "Auditor change / resignation in last 24 months - verify NSE announcements; a resigning auditor is a fire alarm"
+},
+"integrity": {
+"flags": [],
+"sessions": 247,
+"top3_vol_share": 0.27,
+"radar_ok": true
+},
+"fundamentals": {
+"mcap_cr": 19130,
+"pe": 18.9,
+"roe_pct": null,
+"op_margin_pct": 20.6,
+"de": 0.03,
+"rev_cagr3y_pct": 6.2,
+"pat_cagr3y_pct": 5.2,
+"promoter_pct": 51.3,
+"sector": "Energy",
+"latest_quarter": "2026-09-30"
+},
+"technical": {
+"above_200dma": true,
+"above_50dma": false,
+"dma200_dist_pct": 3.9,
+"dd_from_52wk": -5.5,
+"ret_6m_pct": 6.2,
+"turnover_cr": 24.59,
+"ann_vol_pct": 13.6,
+"rvol20": 0.13,
+"swing_low_20": 188.1,
+"swing_high_20": 194.39,
+"atr14": 2.18
+},
+"bear_case": [
+"Weakest lens: Kacholia scores just 3.0/10 (3y growth + operating leverage + size runway)",
+"Only 73% framework coverage - jhunjhunwala, kedia could not be scored; the composite flatters what the data cannot see"
+],
+"suggested_weight_pct": 4.1
+},
+{
+"symbol": "EMMVEE",
+"name": "Emmvee Photovoltaic Power Ltd.",
+"index": "smallcap250",
+"cmp": 243.9,
+"chg_pct": -1.26,
+"composite": 7.55,
+"grade": "B+",
+"coverage": 1.0,
+"coverage_penalty": 0.0,
+"frameworks": {
+"buffett": 7.88,
+"jhunjhunwala": 6.1,
+"pabrai": 6.59,
+"kacholia": 9.4,
+"kedia": 8.58,
+"blackrock": 8.64,
+"vanguard": 6.76,
+"damani": 6.27
+},
+"framework_notes": {
+"buffett": "ROE/margin/leverage/FCF quality",
+"jhunjhunwala": "earnings momentum vs valuation (high PAT growth but declining CFO - capped)",
+"pabrai": "margin-of-safety / downside protection",
+"kacholia": "3y growth + operating leverage + size runway",
+"kedia": "size + growth runway (promoter % display-only, verify NSE SHP)",
+"blackrock": "liquidity / scale / quality stability",
+"vanguard": "profit consistency / low volatility",
+"damani": "CFO/PAT conversion + margin + valuation"
+},
+"vetoes_triggered": [],
+"veto_details": {
+"de_ratio": 0.1,
+"cfo_trend": "declining"
+},
+"manual_veto_checklist": {
+"V1": "SEBI / ED / exchange action - verify on SEBI + NSE surveillance lists",
+"V2": "Promoter pledge > 50% - verify NSE shareholding pattern",
+"V4": "Qualified audit opinion - verify latest annual report",
+"V5": "Promoter stake drop > 10% in 12 months - verify shareholding history",
+"V6": "Related-party transactions - verify RPT disclosures in annual report; value siphoning via related entities destroys more Indian small/midcaps than pledges do",
+"V7": "Auditor change / resignation in last 24 months - verify NSE announcements; a resigning auditor is a fire alarm"
+},
+"integrity": {
+"flags": [],
+"sessions": 246,
+"top3_vol_share": 0.32,
+"radar_ok": true
+},
+"fundamentals": {
+"mcap_cr": 18139,
+"pe": 12.8,
+"roe_pct": 53.1,
+"op_margin_pct": 29.4,
+"de": 0.1,
+"rev_cagr3y_pct": 102.7,
+"pat_cagr3y_pct": 394.6,
+"promoter_pct": 80.0,
+"sector": "Technology",
+"latest_quarter": "2026-09-30"
+},
+"technical": {
+"above_200dma": false,
+"above_50dma": false,
+"dma200_dist_pct": -14.3,
+"dd_from_52wk": -33.0,
+"ret_6m_pct": -27.3,
+"turnover_cr": 43.59,
+"ann_vol_pct": 49.0,
+"rvol20": 0.49,
+"swing_low_20": 242.0,
+"swing_high_20": 278.2,
+"atr14": 9.05
+},
+"bear_case": [
+"Operating cash flow is DECLINING year-over-year while the score rests on reported profits"
+],
+"suggested_weight_pct": 1.1
+},
+{
+"symbol": "EIHOTEL",
+"name": "EIH Ltd.",
+"index": "smallcap250",
+"cmp": 371.7,
+"chg_pct": 0.5,
+"composite": 7.54,
+"grade": "B+",
+"coverage": 1.0,
+"coverage_penalty": 0.0,
+"frameworks": {
+"buffett": 8.65,
+"jhunjhunwala": 6.6,
+"pabrai": 8.22,
+"kacholia": 6.52,
+"kedia": 4.96,
+"blackrock": 8.07,
+"vanguard": 8.82,
+"damani": 8.51
+},
+"framework_notes": {
+"buffett": "ROE/margin/leverage/FCF quality",
+"jhunjhunwala": "earnings momentum vs valuation",
+"pabrai": "margin-of-safety / downside protection",
+"kacholia": "3y growth + operating leverage + size runway",
+"kedia": "size + growth runway (promoter % display-only, verify NSE SHP)",
+"blackrock": "liquidity / scale / quality stability",
+"vanguard": "profit consistency / low volatility",
+"damani": "CFO/PAT conversion + margin + valuation"
+},
+"vetoes_triggered": [],
+"veto_details": {
+"de_ratio": 0.05,
+"cfo_trend": "stable/rising"
+},
+"manual_veto_checklist": {
+"V1": "SEBI / ED / exchange action - verify on SEBI + NSE surveillance lists",
+"V2": "Promoter pledge > 50% - verify NSE shareholding pattern",
+"V4": "Qualified audit opinion - verify latest annual report",
+"V5": "Promoter stake drop > 10% in 12 months - verify shareholding history",
+"V6": "Related-party transactions - verify RPT disclosures in annual report; value siphoning via related entities destroys more Indian small/midcaps than pledges do",
+"V7": "Auditor change / resignation in last 24 months - verify NSE announcements; a resigning auditor is a fire alarm"
+},
+"integrity": {
+"flags": [],
+"sessions": 246,
+"top3_vol_share": 0.5,
+"radar_ok": true
+},
+"fundamentals": {
+"mcap_cr": 22754,
+"pe": 31.0,
+"roe_pct": 14.7,
+"op_margin_pct": 31.1,
+"de": 0.05,
+"rev_cagr3y_pct": 13.3,
+"pat_cagr3y_pct": 25.9,
+"promoter_pct": 70.7,
+"sector": "Consumer Cyclical",
+"latest_quarter": "2026-09-30"
+},
+"technical": {
+"above_200dma": true,
+"above_50dma": true,
+"dma200_dist_pct": 18.7,
+"dd_from_52wk": 0.0,
+"ret_6m_pct": 20.6,
+"turnover_cr": 37.64,
+"ann_vol_pct": 31.5,
+"rvol20": 0.14,
+"swing_low_20": 303.3,
+"swing_high_20": 393.3,
+"atr14": 13.7
+},
+"bear_case": [
+"Weakest lens: Kedia scores just 5.0/10 (size + growth runway (promoter % display-only, verify NSE SHP))"
+],
+"suggested_weight_pct": 1.8
+},
+{
+"symbol": "SCI",
+"name": "Shipping Corporation of India Ltd.",
+"index": "smallcap250",
+"cmp": 231.2,
+"chg_pct": -1.93,
+"composite": 7.54,
+"grade": "B+",
+"coverage": 1.0,
+"coverage_penalty": 0.0,
+"frameworks": {
+"buffett": 7.17,
+"jhunjhunwala": 7.95,
+"pabrai": 6.7,
+"kacholia": 5.48,
+"kedia": 9.17,
+"blackrock": 8.12,
+"vanguard": 7.4,
+"damani": 9.14
+},
+"framework_notes": {
+"buffett": "ROE/margin/leverage/FCF quality",
+"jhunjhunwala": "earnings momentum vs valuation (PAT spike vs revenue - damped)",
+"pabrai": "margin-of-safety / downside protection",
+"kacholia": "3y growth + operating leverage + size runway",
+"kedia": "size + growth runway (promoter % display-only, verify NSE SHP)",
+"blackrock": "liquidity / scale / quality stability",
+"vanguard": "profit consistency / low volatility",
+"damani": "CFO/PAT conversion + margin + valuation"
+},
+"vetoes_triggered": [],
+"veto_details": {
+"de_ratio": 0.29,
+"cfo_trend": "stable/rising"
+},
+"manual_veto_checklist": {
+"V1": "SEBI / ED / exchange action - verify on SEBI + NSE surveillance lists",
+"V2": "Promoter pledge > 50% - verify NSE shareholding pattern",
+"V4": "Qualified audit opinion - verify latest annual report",
+"V5": "Promoter stake drop > 10% in 12 months - verify shareholding history",
+"V6": "Related-party transactions - verify RPT disclosures in annual report; value siphoning via related entities destroys more Indian small/midcaps than pledges do",
+"V7": "Auditor change / resignation in last 24 months - verify NSE announcements; a resigning auditor is a fire alarm"
+},
+"integrity": {
+"flags": [],
+"sessions": 247,
+"top3_vol_share": 0.3,
+"radar_ok": true
+},
+"fundamentals": {
+"mcap_cr": 11414,
+"pe": 5.7,
+"roe_pct": 21.3,
+"op_margin_pct": 29.7,
+"de": 0.29,
+"rev_cagr3y_pct": -0.1,
+"pat_cagr3y_pct": 15.8,
+"promoter_pct": 63.7,
+"sector": "Industrials",
+"latest_quarter": "2026-09-30"
+},
+"technical": {
+"above_200dma": false,
+"above_50dma": false,
+"dma200_dist_pct": -15.6,
+"dd_from_52wk": -31.7,
+"ret_6m_pct": -23.7,
+"turnover_cr": 37.4,
+"ann_vol_pct": 45.7,
+"rvol20": 0.38,
+"swing_low_20": 231.0,
+"swing_high_20": 263.0,
+"atr14": 6.03
+},
+"bear_case": [
+"No structural negatives surfaced from reported data - which itself deserves suspicion: the un-scorable risks (V1/V2/V4/V5/V6/V7 checklist) are exactly where clean screens die"
+],
+"suggested_weight_pct": 1.2
+},
+{
+"symbol": "CUPID",
+"name": "Cupid Ltd.",
+"index": "smallcap250",
+"cmp": 444.2,
+"chg_pct": 0.44,
+"composite": 7.53,
+"grade": "B+",
+"coverage": 1.0,
+"coverage_penalty": 0.0,
+"frameworks": {
+"buffett": 9.84,
+"jhunjhunwala": 7.87,
+"pabrai": 6.95,
+"kacholia": 7.5,
+"kedia": 6.67,
+"blackrock": 10.0,
+"vanguard": 5.0,
+"damani": 3.44
+},
+"framework_notes": {
+"buffett": "ROE/margin/leverage/FCF quality",
+"jhunjhunwala": "earnings momentum vs valuation",
+"pabrai": "margin-of-safety / downside protection",
+"kacholia": "3y growth + operating leverage + size runway",
+"kedia": "size + growth runway (promoter % display-only, verify NSE SHP)",
+"blackrock": "liquidity / scale / quality stability",
+"vanguard": "profit consistency / low volatility",
+"damani": "CFO/PAT conversion + margin + valuation"
+},
+"vetoes_triggered": [],
+"veto_details": {
+"de_ratio": 0.13,
+"cfo_trend": "stable/rising"
+},
+"manual_veto_checklist": {
+"V1": "SEBI / ED / exchange action - verify on SEBI + NSE surveillance lists",
+"V2": "Promoter pledge > 50% - verify NSE shareholding pattern",
+"V4": "Qualified audit opinion - verify latest annual report",
+"V5": "Promoter stake drop > 10% in 12 months - verify shareholding history",
+"V6": "Related-party transactions - verify RPT disclosures in annual report; value siphoning via related entities destroys more Indian small/midcaps than pledges do",
+"V7": "Auditor change / resignation in last 24 months - verify NSE announcements; a resigning auditor is a fire alarm"
+},
+"integrity": {
+"flags": [],
+"sessions": 247,
+"top3_vol_share": 0.33,
+"radar_ok": true
+},
+"fundamentals": {
+"mcap_cr": 62614,
+"pe": 372.5,
+"roe_pct": 35.9,
+"op_margin_pct": 32.7,
+"de": 0.13,
+"rev_cagr3y_pct": 31.2,
+"pat_cagr3y_pct": 50.8,
+"promoter_pct": 64.4,
+"sector": "Consumer Defensive",
+"latest_quarter": "2026-06-30"
+},
+"technical": {
+"above_200dma": true,
+"above_50dma": true,
+"dma200_dist_pct": 97.0,
+"dd_from_52wk": -5.5,
+"ret_6m_pct": 169.4,
+"turnover_cr": 637.66,
+"ann_vol_pct": 58.5,
+"rvol20": 0.43,
+"swing_low_20": 356.6,
+"swing_high_20": 475.0,
+"atr14": 21.64
+},
+"bear_case": [
+"Weakest lens: Damani scores just 3.4/10 (CFO/PAT conversion + margin + valuation)",
+"PE 372.5 is 12.1x the current universe median (31) - priced for perfection in this regime",
+"97% above its 200 DMA - buying here is paying for a move that already happened",
+"Already up 169% in 6 months - entry now is momentum confirmation, not discovery"
+],
+"suggested_weight_pct": 1.0
+},
+{
+"symbol": "IEX",
+"name": "Indian Energy Exchange Ltd.",
+"index": "smallcap250",
+"cmp": 109.32,
+"chg_pct": -0.11,
+"composite": 7.51,
+"grade": "B+",
+"coverage": 1.0,
+"coverage_penalty": 0.0,
+"frameworks": {
+"buffett": 9.99,
+"jhunjhunwala": 4.58,
+"pabrai": 7.63,
+"kacholia": 6.69,
+"kedia": 5.91,
+"blackrock": 8.26,
+"vanguard": 8.66,
+"damani": 7.9
+},
+"framework_notes": {
+"buffett": "ROE/margin/leverage/FCF quality",
+"jhunjhunwala": "earnings momentum vs valuation",
+"pabrai": "margin-of-safety / downside protection",
+"kacholia": "3y growth + operating leverage + size runway",
+"kedia": "size + growth runway (promoter % display-only, verify NSE SHP)",
+"blackrock": "liquidity / scale / quality stability",
+"vanguard": "profit consistency / low volatility",
+"damani": "CFO/PAT conversion + margin + valuation"
+},
+"vetoes_triggered": [],
+"veto_details": {
+"de_ratio": 0.01,
+"cfo_trend": "stable/rising"
+},
+"manual_veto_checklist": {
+"V1": "SEBI / ED / exchange action - verify on SEBI + NSE surveillance lists",
+"V2": "Promoter pledge > 50% - verify NSE shareholding pattern",
+"V4": "Qualified audit opinion - verify latest annual report",
+"V5": "Promoter stake drop > 10% in 12 months - verify shareholding history",
+"V6": "Related-party transactions - verify RPT disclosures in annual report; value siphoning via related entities destroys more Indian small/midcaps than pledges do",
+"V7": "Auditor change / resignation in last 24 months - verify NSE announcements; a resigning auditor is a fire alarm"
+},
+"integrity": {
+"flags": [],
+"sessions": 247,
+"top3_vol_share": 0.46,
+"radar_ok": true
+},
+"fundamentals": {
+"mcap_cr": 9864,
+"pe": 18.9,
+"roe_pct": 38.6,
+"op_margin_pct": 84.0,
+"de": 0.01,
+"rev_cagr3y_pct": 15.4,
+"pat_cagr3y_pct": 17.2,
+"promoter_pct": 13.2,
+"sector": "Financial Services",
+"latest_quarter": "2026-09-30"
+},
+"technical": {
+"above_200dma": false,
+"above_50dma": true,
+"dma200_dist_pct": -8.1,
+"dd_from_52wk": -27.4,
+"ret_6m_pct": -11.5,
+"turnover_cr": 60.72,
+"ann_vol_pct": 32.5,
+"rvol20": 0.09,
+"swing_low_20": 107.9,
+"swing_high_20": 119.0,
+"atr14": 2.71
+},
+"bear_case": [
+"Weakest lens: Jhunjhunwala scores just 4.6/10 (earnings momentum vs valuation)"
+],
+"suggested_weight_pct": 1.7
+},
+{
+"symbol": "KFINTECH",
+"name": "Kfin Technologies Ltd.",
+"index": "smallcap250",
+"cmp": 988.0,
+"chg_pct": -2.76,
+"composite": 7.5,
+"grade": "B+",
+"coverage": 0.73,
+"coverage_penalty": 0.54,
+"frameworks": {
+"buffett": 9.66,
+"jhunjhunwala": null,
+"pabrai": 7.2,
+"kacholia": 5.82,
+"kedia": null,
+"blackrock": 8.89,
+"vanguard": 8.58,
+"damani": 6.91
+},
+"framework_notes": {
+"buffett": "ROE/margin/leverage/FCF quality",
+"jhunjhunwala": "earnings momentum vs valuation",
+"pabrai": "margin-of-safety / downside protection",
+"kacholia": "3y growth + operating leverage + size runway",
+"kedia": "size + growth runway (promoter % display-only, verify NSE SHP)",
+"blackrock": "liquidity / scale / quality stability",
+"vanguard": "profit consistency / low volatility",
+"damani": "CFO/PAT conversion + margin + valuation"
+},
+"vetoes_triggered": [],
+"veto_details": {
+"de_ratio": 0.03,
+"cfo_trend": "declining"
+},
+"manual_veto_checklist": {
+"V1": "SEBI / ED / exchange action - verify on SEBI + NSE surveillance lists",
+"V2": "Promoter pledge > 50% - verify NSE shareholding pattern",
+"V4": "Qualified audit opinion - verify latest annual report",
+"V5": "Promoter stake drop > 10% in 12 months - verify shareholding history",
+"V6": "Related-party transactions - verify RPT disclosures in annual report; value siphoning via related entities destroys more Indian small/midcaps than pledges do",
+"V7": "Auditor change / resignation in last 24 months - verify NSE announcements; a resigning auditor is a fire alarm"
+},
+"integrity": {
+"flags": [],
+"sessions": 246,
+"top3_vol_share": 0.43,
+"radar_ok": true
+},
+"fundamentals": {
+"mcap_cr": 17067,
+"pe": 49.1,
+"roe_pct": 22.6,
+"op_margin_pct": 31.7,
+"de": 0.03,
+"rev_cagr3y_pct": 22.5,
+"pat_cagr3y_pct": 20.6,
+"promoter_pct": 14.4,
+"sector": "Technology",
+"latest_quarter": "2026-09-30"
+},
+"technical": {
+"above_200dma": true,
+"above_50dma": true,
+"dma200_dist_pct": 9.5,
+"dd_from_52wk": -9.1,
+"ret_6m_pct": 18.1,
+"turnover_cr": 110.09,
+"ann_vol_pct": 34.9,
+"rvol20": 0.31,
+"swing_low_20": 914.7,
+"swing_high_20": 1028.0,
+"atr14": 32.95
+},
+"bear_case": [
+"PE 49.1 is 1.6x the current universe median (31) - priced for perfection in this regime",
+"Operating cash flow is DECLINING year-over-year while the score rests on reported profits",
+"Only 73% framework coverage - jhunjhunwala, kedia could not be scored; the composite flatters what the data cannot see"
+],
+"suggested_weight_pct": 1.6
+},
+{
+"symbol": "COLPAL",
+"name": "Colgate Palmolive (India) Ltd.",
+"index": "midcap150",
+"cmp": 1719.5,
+"chg_pct": 1.75,
+"composite": 7.49,
+"grade": "B",
+"coverage": 0.73,
+"coverage_penalty": 0.54,
+"frameworks": {
+"buffett": 9.96,
+"jhunjhunwala": null,
+"pabrai": 7.08,
+"kacholia": 3.32,
+"kedia": null,
+"blackrock": 10.0,
+"vanguard": 8.88,
+"damani": 8.3
+},
+"framework_notes": {
+"buffett": "ROE/margin/leverage/FCF quality",
+"jhunjhunwala": "earnings momentum vs valuation",
+"pabrai": "margin-of-safety / downside protection",
+"kacholia": "3y growth + operating leverage + size runway",
+"kedia": "size + growth runway (promoter % display-only, verify NSE SHP)",
+"blackrock": "liquidity / scale / quality stability",
+"vanguard": "profit consistency / low volatility",
+"damani": "CFO/PAT conversion + margin + valuation"
+},
+"vetoes_triggered": [],
+"veto_details": {
+"de_ratio": 0.03,
+"cfo_trend": "stable/rising"
+},
+"manual_veto_checklist": {
+"V1": "SEBI / ED / exchange action - verify on SEBI + NSE surveillance lists",
+"V2": "Promoter pledge > 50% - verify NSE shareholding pattern",
+"V4": "Qualified audit opinion - verify latest annual report",
+"V5": "Promoter stake drop > 10% in 12 months - verify shareholding history",
+"V6": "Related-party transactions - verify RPT disclosures in annual report; value siphoning via related entities destroys more Indian small/midcaps than pledges do",
+"V7": "Auditor change / resignation in last 24 months - verify NSE announcements; a resigning auditor is a fire alarm"
+},
+"integrity": {
+"flags": [],
+"sessions": 246,
+"top3_vol_share": 0.38,
+"radar_ok": true
+},
+"fundamentals": {
+"mcap_cr": 46956,
+"pe": 34.5,
+"roe_pct": 85.1,
+"op_margin_pct": 27.7,
+"de": 0.03,
+"rev_cagr3y_pct": 4.9,
+"pat_cagr3y_pct": 8.2,
+"promoter_pct": 51.4,
+"sector": "Consumer Defensive",
+"latest_quarter": "2026-09-30"
+},
+"technical": {
+"above_200dma": false,
+"above_50dma": true,
+"dma200_dist_pct": -9.9,
+"dd_from_52wk": -23.0,
+"ret_6m_pct": -15.2,
+"turnover_cr": 61.34,
+"ann_vol_pct": 27.8,
+"rvol20": 0.33,
+"swing_low_20": 1680.8,
+"swing_high_20": 1833.9,
+"atr14": 38.64
+},
+"bear_case": [
+"Weakest lens: Kacholia scores just 3.3/10 (3y growth + operating leverage + size runway)",
+"Only 73% framework coverage - jhunjhunwala, kedia could not be scored; the composite flatters what the data cannot see"
+],
+"suggested_weight_pct": 2.0
+},
+{
+"symbol": "CAPLIPOINT",
+"name": "Caplin Point Laboratories Ltd.",
+"index": "smallcap250",
+"cmp": 2050.9,
+"chg_pct": 0.02,
+"composite": 7.48,
+"grade": "B",
+"coverage": 0.73,
+"coverage_penalty": 0.54,
+"frameworks": {
+"buffett": 9.32,
+"jhunjhunwala": null,
+"pabrai": 7.37,
+"kacholia": 6.47,
+"kedia": null,
+"blackrock": 8.34,
+"vanguard": 8.3,
+"damani": 7.4
+},
+"framework_notes": {
+"buffett": "ROE/margin/leverage/FCF quality",
+"jhunjhunwala": "earnings momentum vs valuation",
+"pabrai": "margin-of-safety / downside protection",
+"kacholia": "3y growth + operating leverage + size runway",
+"kedia": "size + growth runway (promoter % display-only, verify NSE SHP)",
+"blackrock": "liquidity / scale / quality stability",
+"vanguard": "profit consistency / low volatility",
+"damani": "CFO/PAT conversion + margin + valuation"
+},
+"vetoes_triggered": [],
+"veto_details": {
+"de_ratio": 0.0,
+"cfo_trend": "stable/rising"
+},
+"manual_veto_checklist": {
+"V1": "SEBI / ED / exchange action - verify on SEBI + NSE surveillance lists",
+"V2": "Promoter pledge > 50% - verify NSE shareholding pattern",
+"V4": "Qualified audit opinion - verify latest annual report",
+"V5": "Promoter stake drop > 10% in 12 months - verify shareholding history",
+"V6": "Related-party transactions - verify RPT disclosures in annual report; value siphoning via related entities destroys more Indian small/midcaps than pledges do",
+"V7": "Auditor change / resignation in last 24 months - verify NSE announcements; a resigning auditor is a fire alarm"
+},
+"integrity": {
+"flags": [],
+"sessions": 246,
+"top3_vol_share": 0.4,
+"radar_ok": true
+},
+"fundamentals": {
+"mcap_cr": 15768,
+"pe": 22.9,
+"roe_pct": 19.6,
+"op_margin_pct": 31.6,
+"de": 0.0,
+"rev_cagr3y_pct": 14.3,
+"pat_cagr3y_pct": 19.4,
+"promoter_pct": 73.4,
+"sector": "Healthcare",
+"latest_quarter": "2026-09-30"
+},
+"technical": {
+"above_200dma": false,
+"above_50dma": false,
+"dma200_dist_pct": -7.5,
+"dd_from_52wk": -28.5,
+"ret_6m_pct": -13.1,
+"turnover_cr": 30.45,
+"ann_vol_pct": 36.2,
+"rvol20": 0.31,
+"swing_low_20": 1965.0,
+"swing_high_20": 2387.5,
+"atr14": 53.7
+},
+"bear_case": [
+"Only 73% framework coverage - jhunjhunwala, kedia could not be scored; the composite flatters what the data cannot see"
+],
+"suggested_weight_pct": 1.5
+},
+{
+"symbol": "CDSL",
+"name": "Central Depository Services (India) Ltd.",
+"index": "smallcap250",
+"cmp": 1399.3,
+"chg_pct": -1.32,
+"composite": 7.48,
+"grade": "B",
+"coverage": 1.0,
+"coverage_penalty": 0.0,
+"frameworks": {
+"buffett": 10.0,
+"jhunjhunwala": 5.72,
+"pabrai": 7.06,
+"kacholia": 5.58,
+"kedia": 5.59,
+"blackrock": 9.92,
+"vanguard": 8.75,
+"damani": 6.25
+},
+"framework_notes": {
+"buffett": "ROE/margin/leverage/FCF quality",
+"jhunjhunwala": "earnings momentum vs valuation (high PAT growth but declining CFO - capped)",
+"pabrai": "margin-of-safety / downside protection",
+"kacholia": "3y growth + operating leverage + size runway",
+"kedia": "size + growth runway (promoter % display-only, verify NSE SHP)",
+"blackrock": "liquidity / scale / quality stability",
+"vanguard": "profit consistency / low volatility",
+"damani": "CFO/PAT conversion + margin + valuation"
+},
+"vetoes_triggered": [],
+"veto_details": {
+"de_ratio": 0.0,
+"cfo_trend": "declining"
+},
+"manual_veto_checklist": {
+"V1": "SEBI / ED / exchange action - verify on SEBI + NSE surveillance lists",
+"V2": "Promoter pledge > 50% - verify NSE shareholding pattern",
+"V4": "Qualified audit opinion - verify latest annual report",
+"V5": "Promoter stake drop > 10% in 12 months - verify shareholding history",
+"V6": "Related-party transactions - verify RPT disclosures in annual report; value siphoning via related entities destroys more Indian small/midcaps than pledges do",
+"V7": "Auditor change / resignation in last 24 months - verify NSE announcements; a resigning auditor is a fire alarm"
+},
+"integrity": {
+"flags": [],
+"sessions": 247,
+"top3_vol_share": 0.32,
+"radar_ok": true
+},
+"fundamentals": {
+"mcap_cr": 29076,
+"pe": 56.5,
+"roe_pct": 26.4,
+"op_margin_pct": 49.5,
+"de": 0.0,
+"rev_cagr3y_pct": 27.3,
+"pat_cagr3y_pct": 18.2,
+"promoter_pct": 0.0,
+"sector": "Financial Services",
+"latest_quarter": "2026-09-30"
+},
+"technical": {
+"above_200dma": true,
+"above_50dma": true,
+"dma200_dist_pct": 7.2,
+"dd_from_52wk": -7.0,
+"ret_6m_pct": 11.7,
+"turnover_cr": 272.61,
+"ann_vol_pct": 32.4,
+"rvol20": 0.26,
+"swing_low_20": 1357.0,
+"swing_high_20": 1511.0,
+"atr14": 42.79
+},
+"bear_case": [
+"PE 56.5 is 1.8x the current universe median (31) - priced for perfection in this regime",
+"Operating cash flow is DECLINING year-over-year while the score rests on reported profits",
+"PAT compounding slower than revenue - margins are being given up to buy growth"
+],
+"suggested_weight_pct": 1.7
+},
+{
+"symbol": "HONASA",
+"name": "Honasa Consumer Ltd.",
+"index": "smallcap250",
+"cmp": 540.65,
+"chg_pct": 2.08,
+"composite": 7.46,
+"grade": "B",
+"coverage": 1.0,
+"coverage_penalty": 0.0,
+"frameworks": {
+"buffett": 7.58,
+"jhunjhunwala": 9.21,
+"pabrai": 6.25,
+"kacholia": 6.3,
+"kedia": 8.67,
+"blackrock": 8.64,
+"vanguard": 8.55,
+"damani": 2.9
+},
+"framework_notes": {
+"buffett": "ROE/margin/leverage/FCF quality",
+"jhunjhunwala": "earnings momentum vs valuation",
+"pabrai": "margin-of-safety / downside protection",
+"kacholia": "3y growth + operating leverage + size runway",
+"kedia": "size + growth runway (promoter % display-only, verify NSE SHP)",
+"blackrock": "liquidity / scale / quality stability",
+"vanguard": "profit consistency / low volatility",
+"damani": "CFO/PAT conversion + margin + valuation"
+},
+"vetoes_triggered": [],
+"veto_details": {
+"de_ratio": 0.1,
+"cfo_trend": "stable/rising"
+},
+"manual_veto_checklist": {
+"V1": "SEBI / ED / exchange action - verify on SEBI + NSE surveillance lists",
+"V2": "Promoter pledge > 50% - verify NSE shareholding pattern",
+"V4": "Qualified audit opinion - verify latest annual report",
+"V5": "Promoter stake drop > 10% in 12 months - verify shareholding history",
+"V6": "Related-party transactions - verify RPT disclosures in annual report; value siphoning via related entities destroys more Indian small/midcaps than pledges do",
+"V7": "Auditor change / resignation in last 24 months - verify NSE announcements; a resigning auditor is a fire alarm"
+},
+"integrity": {
+"flags": [],
+"sessions": 245,
+"top3_vol_share": 0.34,
+"radar_ok": true
+},
+"fundamentals": {
+"mcap_cr": 17161,
+"pe": 61.7,
+"roe_pct": 20.6,
+"op_margin_pct": 11.0,
+"de": 0.1,
+"rev_cagr3y_pct": 17.0,
+"pat_cagr3y_pct": null,
+"promoter_pct": 38.7,
+"sector": "Consumer Defensive",
+"latest_quarter": "2026-09-30"
+},
+"technical": {
+"above_200dma": true,
+"above_50dma": true,
+"dma200_dist_pct": 28.3,
+"dd_from_52wk": -2.5,
+"ret_6m_pct": 33.6,
+"turnover_cr": 75.51,
+"ann_vol_pct": 33.5,
+"rvol20": 0.37,
+"swing_low_20": 501.4,
+"swing_high_20": 561.0,
+"atr14": 18.88
+},
+"bear_case": [
+"Weakest lens: Damani scores just 2.9/10 (CFO/PAT conversion + margin + valuation)",
+"PE 61.7 is 2.0x the current universe median (31) - priced for perfection in this regime"
+],
+"suggested_weight_pct": 1.7
+},
+{
+"symbol": "LODHA",
+"name": "Lodha Developers Ltd.",
+"index": "midcap150",
+"cmp": 1244.0,
+"chg_pct": -0.32,
+"composite": 7.46,
+"grade": "B",
+"coverage": 1.0,
+"coverage_penalty": 0.0,
+"frameworks": {
+"buffett": 8.67,
+"jhunjhunwala": 7.72,
+"pabrai": 7.16,
+"kacholia": 6.54,
+"kedia": 6.44,
+"blackrock": 9.03,
+"vanguard": 7.48,
+"damani": 5.37
+},
+"framework_notes": {
+"buffett": "ROE/margin/leverage/FCF quality",
+"jhunjhunwala": "earnings momentum vs valuation (high PAT growth but declining CFO - capped)",
+"pabrai": "margin-of-safety / downside protection",
+"kacholia": "3y growth + operating leverage + size runway",
+"kedia": "size + growth runway (promoter % display-only, verify NSE SHP)",
+"blackrock": "liquidity / scale / quality stability",
+"vanguard": "profit consistency / low volatility",
+"damani": "CFO/PAT conversion + margin + valuation"
+},
+"vetoes_triggered": [],
+"veto_details": {
+"de_ratio": 0.42,
+"cfo_trend": "declining"
+},
+"manual_veto_checklist": {
+"V1": "SEBI / ED / exchange action - verify on SEBI + NSE surveillance lists",
+"V2": "Promoter pledge > 50% - verify NSE shareholding pattern",
+"V4": "Qualified audit opinion - verify latest annual report",
+"V5": "Promoter stake drop > 10% in 12 months - verify shareholding history",
+"V6": "Related-party transactions - verify RPT disclosures in annual report; value siphoning via related entities destroys more Indian small/midcaps than pledges do",
+"V7": "Auditor change / resignation in last 24 months - verify NSE announcements; a resigning auditor is a fire alarm"
+},
+"integrity": {
+"flags": [],
+"sessions": 247,
+"top3_vol_share": 0.28,
+"radar_ok": true
+},
+"fundamentals": {
+"mcap_cr": 120480,
+"pe": 27.8,
+"roe_pct": 18.6,
+"op_margin_pct": 31.9,
+"de": 0.42,
+"rev_cagr3y_pct": 20.4,
+"pat_cagr3y_pct": 91.7,
+"promoter_pct": 70.3,
+"sector": "Real Estate",
+"latest_quarter": "2026-09-30"
+},
+"technical": {
+"above_200dma": true,
+"above_50dma": true,
+"dma200_dist_pct": 19.2,
+"dd_from_52wk": -5.2,
+"ret_6m_pct": 33.1,
+"turnover_cr": 217.64,
+"ann_vol_pct": 40.9,
+"rvol20": 0.33,
+"swing_low_20": 1147.5,
+"swing_high_20": 1328.5,
+"atr14": 50.51
+},
+"bear_case": [
+"Operating cash flow is DECLINING year-over-year while the score rests on reported profits"
+],
+"suggested_weight_pct": 1.4
+},
+{
+"symbol": "NAM-INDIA",
+"name": "Nippon Life India Asset Management Ltd.",
+"index": "midcap150",
+"cmp": 1015.95,
+"chg_pct": -3.1,
+"composite": 7.46,
+"grade": "B",
+"coverage": 0.73,
+"coverage_penalty": 0.54,
+"frameworks": {
+"buffett": 9.98,
+"jhunjhunwala": null,
+"pabrai": 6.13,
+"kacholia": 6.28,
+"kedia": null,
+"blackrock": 9.74,
+"vanguard": 7.63,
+"damani": 6.92
+},
+"framework_notes": {
+"buffett": "ROE/margin/leverage/FCF quality",
+"jhunjhunwala": "earnings momentum vs valuation",
+"pabrai": "margin-of-safety / downside protection",
+"kacholia": "3y growth + operating leverage + size runway",
+"kedia": "size + growth runway (promoter % display-only, verify NSE SHP)",
+"blackrock": "liquidity / scale / quality stability",
+"vanguard": "profit consistency / low volatility",
+"damani": "CFO/PAT conversion + margin + valuation"
+},
+"vetoes_triggered": [],
+"veto_details": {
+"de_ratio": 0.02,
+"cfo_trend": "stable/rising"
+},
+"manual_veto_checklist": {
+"V1": "SEBI / ED / exchange action - verify on SEBI + NSE surveillance lists",
+"V2": "Promoter pledge > 50% - verify NSE shareholding pattern",
+"V4": "Qualified audit opinion - verify latest annual report",
+"V5": "Promoter stake drop > 10% in 12 months - verify shareholding history",
+"V6": "Related-party transactions - verify RPT disclosures in annual report; value siphoning via related entities destroys more Indian small/midcaps than pledges do",
+"V7": "Auditor change / resignation in last 24 months - verify NSE announcements; a resigning auditor is a fire alarm"
+},
+"integrity": {
+"flags": [],
+"sessions": 247,
+"top3_vol_share": 0.27,
+"radar_ok": true
+},
+"fundamentals": {
+"mcap_cr": 64987,
+"pe": 40.8,
+"roe_pct": 35.3,
+"op_margin_pct": 68.1,
+"de": 0.02,
+"rev_cagr3y_pct": 26.1,
+"pat_cagr3y_pct": 28.3,
+"promoter_pct": 0.6,
+"sector": "Financial Services",
+"latest_quarter": "2026-09-30"
+},
+"technical": {
+"above_200dma": false,
+"above_50dma": false,
+"dma200_dist_pct": -3.3,
+"dd_from_52wk": -18.0,
+"ret_6m_pct": -9.2,
+"turnover_cr": 125.92,
+"ann_vol_pct": 40.8,
+"rvol20": 0.41,
+"swing_low_20": 950.1,
+"swing_high_20": 1098.0,
+"atr14": 33.42
+},
+"bear_case": [
+"Only 73% framework coverage - jhunjhunwala, kedia could not be scored; the composite flatters what the data cannot see"
+],
+"suggested_weight_pct": 1.4
+},
+{
+"symbol": "ABSLAMC",
+"name": "Aditya Birla Sun Life AMC Ltd.",
+"index": "smallcap250",
+"cmp": 872.8,
+"chg_pct": -1.96,
+"composite": 7.43,
+"grade": "B",
+"coverage": 0.73,
+"coverage_penalty": 0.54,
+"frameworks": {
+"buffett": 9.98,
+"jhunjhunwala": null,
+"pabrai": 6.49,
+"kacholia": 5.93,
+"kedia": null,
+"blackrock": 8.58,
+"vanguard": 8.26,
+"damani": 7.26
+},
+"framework_notes": {
+"buffett": "ROE/margin/leverage/FCF quality",
+"jhunjhunwala": "earnings momentum vs valuation",
+"pabrai": "margin-of-safety / downside protection",
+"kacholia": "3y growth + operating leverage + size runway",
+"kedia": "size + growth runway (promoter % display-only, verify NSE SHP)",
+"blackrock": "liquidity / scale / quality stability",
+"vanguard": "profit consistency / low volatility",
+"damani": "CFO/PAT conversion + margin + valuation"
+},
+"vetoes_triggered": [],
+"veto_details": {
+"de_ratio": 0.02,
+"cfo_trend": "stable/rising"
+},
+"manual_veto_checklist": {
+"V1": "SEBI / ED / exchange action - verify on SEBI + NSE surveillance lists",
+"V2": "Promoter pledge > 50% - verify NSE shareholding pattern",
+"V4": "Qualified audit opinion - verify latest annual report",
+"V5": "Promoter stake drop > 10% in 12 months - verify shareholding history",
+"V6": "Related-party transactions - verify RPT disclosures in annual report; value siphoning via related entities destroys more Indian small/midcaps than pledges do",
+"V7": "Auditor change / resignation in last 24 months - verify NSE announcements; a resigning auditor is a fire alarm"
+},
+"integrity": {
+"flags": [],
+"sessions": 247,
+"top3_vol_share": 0.37,
+"radar_ok": true
+},
+"fundamentals": {
+"mcap_cr": 25804,
+"pe": 26.4,
+"roe_pct": 26.5,
+"op_margin_pct": 60.3,
+"de": 0.02,
+"rev_cagr3y_pct": 14.6,
+"pat_cagr3y_pct": 17.8,
+"promoter_pct": 44.8,
+"sector": "Financial Services",
+"latest_quarter": "2026-09-30"
+},
+"technical": {
+"above_200dma": false,
+"above_50dma": false,
+"dma200_dist_pct": -12.0,
+"dd_from_52wk": -25.4,
+"ret_6m_pct": -20.2,
+"turnover_cr": 14.85,
+"ann_vol_pct": 39.4,
+"rvol20": 0.25,
+"swing_low_20": 857.8,
+"swing_high_20": 998.3,
+"atr14": 27.95
+},
+"bear_case": [
+"Only 73% framework coverage - jhunjhunwala, kedia could not be scored; the composite flatters what the data cannot see"
+],
+"suggested_weight_pct": 1.4
+},
+{
+"symbol": "ECLERX",
+"name": "eClerx Services Ltd.",
+"index": "smallcap250",
+"cmp": 1528.3,
+"chg_pct": -1.25,
+"composite": 7.42,
+"grade": "B",
+"coverage": 1.0,
+"coverage_penalty": 0.0,
+"frameworks": {
+"buffett": 9.24,
+"jhunjhunwala": 6.12,
+"pabrai": 6.65,
+"kacholia": 4.73,
+"kedia": 7.55,
+"blackrock": 8.65,
+"vanguard": 7.58,
+"damani": 8.72
+},
+"framework_notes": {
+"buffett": "ROE/margin/leverage/FCF quality",
+"jhunjhunwala": "earnings momentum vs valuation",
+"pabrai": "margin-of-safety / downside protection",
+"kacholia": "3y growth + operating leverage + size runway",
+"kedia": "size + growth runway (promoter % display-only, verify NSE SHP)",
+"blackrock": "liquidity / scale / quality stability",
+"vanguard": "profit consistency / low volatility",
+"damani": "CFO/PAT conversion + margin + valuation"
+},
+"vetoes_triggered": [],
+"veto_details": {
+"de_ratio": 0.15,
+"cfo_trend": "stable/rising"
+},
+"manual_veto_checklist": {
+"V1": "SEBI / ED / exchange action - verify on SEBI + NSE surveillance lists",
+"V2": "Promoter pledge > 50% - verify NSE shareholding pattern",
+"V4": "Qualified audit opinion - verify latest annual report",
+"V5": "Promoter stake drop > 10% in 12 months - verify shareholding history",
+"V6": "Related-party transactions - verify RPT disclosures in annual report; value siphoning via related entities destroys more Indian small/midcaps than pledges do",
+"V7": "Auditor change / resignation in last 24 months - verify NSE announcements; a resigning auditor is a fire alarm"
+},
+"integrity": {
+"flags": [],
+"sessions": 246,
+"top3_vol_share": 0.43,
+"radar_ok": true
+},
+"fundamentals": {
+"mcap_cr": 14341,
+"pe": 20.3,
+"roe_pct": 26.2,
+"op_margin_pct": 20.4,
+"de": 0.15,
+"rev_cagr3y_pct": 15.8,
+"pat_cagr3y_pct": 13.0,
+"promoter_pct": 60.2,
+"sector": "Technology",
+"latest_quarter": "2026-09-30"
+},
+"technical": {
+"above_200dma": false,
+"above_50dma": false,
+"dma200_dist_pct": -7.5,
+"dd_from_52wk": -38.2,
+"ret_6m_pct": 8.8,
+"turnover_cr": 25.59,
+"ann_vol_pct": 46.7,
+"rvol20": 0.18,
+"swing_low_20": 1437.5,
+"swing_high_20": 1634.0,
+"atr14": 47.26
+},
+"bear_case": [
+"Weakest lens: Kacholia scores just 4.7/10 (3y growth + operating leverage + size runway)"
+],
+"suggested_weight_pct": 1.2
+},
+{
+"symbol": "ZENTEC",
+"name": "Zen Technologies Ltd.",
+"index": "smallcap250",
+"cmp": 1881.7,
+"chg_pct": 1.63,
+"composite": 7.4,
+"grade": "B",
+"coverage": 0.73,
+"coverage_penalty": 0.54,
+"frameworks": {
+"buffett": 8.38,
+"jhunjhunwala": null,
+"pabrai": 7.0,
+"kacholia": 9.41,
+"kedia": null,
+"blackrock": 7.21,
+"vanguard": 8.23,
+"damani": 6.67
+},
+"framework_notes": {
+"buffett": "ROE/margin/leverage/FCF quality",
+"jhunjhunwala": "earnings momentum vs valuation",
+"pabrai": "margin-of-safety / downside protection",
+"kacholia": "3y growth + operating leverage + size runway",
+"kedia": "size + growth runway (promoter % display-only, verify NSE SHP)",
+"blackrock": "liquidity / scale / quality stability",
+"vanguard": "profit consistency / low volatility",
+"damani": "CFO/PAT conversion + margin + valuation"
+},
+"vetoes_triggered": [],
+"veto_details": {
+"de_ratio": 0.01,
+"cfo_trend": "stable/rising"
+},
+"manual_veto_checklist": {
+"V1": "SEBI / ED / exchange action - verify on SEBI + NSE surveillance lists",
+"V2": "Promoter pledge > 50% - verify NSE shareholding pattern",
+"V4": "Qualified audit opinion - verify latest annual report",
+"V5": "Promoter stake drop > 10% in 12 months - verify shareholding history",
+"V6": "Related-party transactions - verify RPT disclosures in annual report; value siphoning via related entities destroys more Indian small/midcaps than pledges do",
+"V7": "Auditor change / resignation in last 24 months - verify NSE announcements; a resigning auditor is a fire alarm"
+},
+"integrity": {
+"flags": [],
+"sessions": 247,
+"top3_vol_share": 0.59,
+"radar_ok": true
+},
+"fundamentals": {
+"mcap_cr": 18035,
+"pe": 85.7,
+"roe_pct": 12.1,
+"op_margin_pct": 30.8,
+"de": 0.01,
+"rev_cagr3y_pct": 46.5,
+"pat_cagr3y_pct": 65.4,
+"promoter_pct": 50.0,
+"sector": "Industrials",
+"latest_quarter": "2026-09-30"
+},
+"technical": {
+"above_200dma": true,
+"above_50dma": true,
+"dma200_dist_pct": 12.1,
+"dd_from_52wk": -7.8,
+"ret_6m_pct": 1.5,
+"turnover_cr": 174.98,
+"ann_vol_pct": 39.8,
+"rvol20": 0.35,
+"swing_low_20": 1661.3,
+"swing_high_20": 2124.0,
+"atr14": 82.53
+},
+"bear_case": [
+"PE 85.7 is 2.8x the current universe median (31) - priced for perfection in this regime",
+"Only 73% framework coverage - jhunjhunwala, kedia could not be scored; the composite flatters what the data cannot see"
+],
+"suggested_weight_pct": 1.4
+},
+{
+"symbol": "MSUMI",
+"name": "Motherson Sumi Wiring India Ltd.",
+"index": "smallcap250",
+"cmp": 42.92,
+"chg_pct": 0.14,
+"composite": 7.38,
+"grade": "B",
+"coverage": 1.0,
+"coverage_penalty": 0.0,
+"frameworks": {
+"buffett": 7.58,
+"jhunjhunwala": 9.21,
+"pabrai": 6.14,
+"kacholia": 4.01,
+"kedia": 7.77,
+"blackrock": 9.78,
+"vanguard": 8.79,
+"damani": 5.11
+},
+"framework_notes": {
+"buffett": "ROE/margin/leverage/FCF quality",
+"jhunjhunwala": "earnings momentum vs valuation",
+"pabrai": "margin-of-safety / downside protection",
+"kacholia": "3y growth + operating leverage + size runway",
+"kedia": "size + growth runway (promoter % display-only, verify NSE SHP)",
+"blackrock": "liquidity / scale / quality stability",
+"vanguard": "profit consistency / low volatility",
+"damani": "CFO/PAT conversion + margin + valuation"
+},
+"vetoes_triggered": [],
+"veto_details": {
+"de_ratio": 0.11,
+"cfo_trend": "stable/rising"
+},
+"manual_veto_checklist": {
+"V1": "SEBI / ED / exchange action - verify on SEBI + NSE surveillance lists",
+"V2": "Promoter pledge > 50% - verify NSE shareholding pattern",
+"V4": "Qualified audit opinion - verify latest annual report",
+"V5": "Promoter stake drop > 10% in 12 months - verify shareholding history",
+"V6": "Related-party transactions - verify RPT disclosures in annual report; value siphoning via related entities destroys more Indian small/midcaps than pledges do",
+"V7": "Auditor change / resignation in last 24 months - verify NSE announcements; a resigning auditor is a fire alarm"
+},
+"integrity": {
+"flags": [],
+"sessions": 247,
+"top3_vol_share": 0.39,
+"radar_ok": true
+},
+"fundamentals": {
+"mcap_cr": 27409,
+"pe": 39.7,
+"roe_pct": 34.4,
+"op_margin_pct": 6.7,
+"de": 0.11,
+"rev_cagr3y_pct": 17.6,
+"pat_cagr3y_pct": 8.7,
+"promoter_pct": 61.7,
+"sector": "Consumer Cyclical",
+"latest_quarter": "2026-09-30"
+},
+"technical": {
+"above_200dma": true,
+"above_50dma": true,
+"dma200_dist_pct": 11.2,
+"dd_from_52wk": -16.3,
+"ret_6m_pct": 15.8,
+"turnover_cr": 40.99,
+"ann_vol_pct": 32.0,
+"rvol20": 0.51,
+"swing_low_20": 39.32,
+"swing_high_20": 43.07,
+"atr14": 1.17
+},
+"bear_case": [
+"Weakest lens: Kacholia scores just 4.0/10 (3y growth + operating leverage + size runway)",
+"PAT compounding slower than revenue - margins are being given up to buy growth"
+],
+"suggested_weight_pct": 1.7
+},
+{
+"symbol": "DIXON",
+"name": "Dixon Technologies (India) Ltd.",
+"index": "midcap150",
+"cmp": 12583.0,
+"chg_pct": -0.17,
+"composite": 7.35,
+"grade": "B",
+"coverage": 1.0,
+"coverage_penalty": 0.0,
+"frameworks": {
+"buffett": 7.23,
+"jhunjhunwala": 9.01,
+"pabrai": 5.43,
+"kacholia": 7.5,
+"kedia": 6.67,
+"blackrock": 10.0,
+"vanguard": 8.14,
+"damani": 4.21
+},
+"framework_notes": {
+"buffett": "ROE/margin/leverage/FCF quality",
+"jhunjhunwala": "earnings momentum vs valuation",
+"pabrai": "margin-of-safety / downside protection",
+"kacholia": "3y growth + operating leverage + size runway",
+"kedia": "size + growth runway (promoter % display-only, verify NSE SHP)",
+"blackrock": "liquidity / scale / quality stability",
+"vanguard": "profit consistency / low volatility",
+"damani": "CFO/PAT conversion + margin + valuation"
+},
+"vetoes_triggered": [],
+"veto_details": {
+"de_ratio": 0.21,
+"cfo_trend": "stable/rising"
+},
+"manual_veto_checklist": {
+"V1": "SEBI / ED / exchange action - verify on SEBI + NSE surveillance lists",
+"V2": "Promoter pledge > 50% - verify NSE shareholding pattern",
+"V4": "Qualified audit opinion - verify latest annual report",
+"V5": "Promoter stake drop > 10% in 12 months - verify shareholding history",
+"V6": "Related-party transactions - verify RPT disclosures in annual report; value siphoning via related entities destroys more Indian small/midcaps than pledges do",
+"V7": "Auditor change / resignation in last 24 months - verify NSE announcements; a resigning auditor is a fire alarm"
+},
+"integrity": {
+"flags": [],
+"sessions": 247,
+"top3_vol_share": 0.28,
+"radar_ok": true
+},
+"fundamentals": {
+"mcap_cr": 75980,
+"pe": 47.2,
+"roe_pct": 30.6,
+"op_margin_pct": 2.5,
+"de": 0.21,
+"rev_cagr3y_pct": 58.6,
+"pat_cagr3y_pct": 77.9,
+"promoter_pct": 40.4,
+"sector": "Technology",
+"latest_quarter": "2026-09-30"
+},
+"technical": {
+"above_200dma": true,
+"above_50dma": true,
+"dma200_dist_pct": 2.0,
+"dd_from_52wk": -16.0,
+"ret_6m_pct": 2.9,
+"turnover_cr": 483.36,
+"ann_vol_pct": 41.0,
+"rvol20": 0.24,
+"swing_low_20": 12222.0,
+"swing_high_20": 13812.0,
+"atr14": 439.57
+},
+"bear_case": [
+"Weakest lens: Damani scores just 4.2/10 (CFO/PAT conversion + margin + valuation)",
+"PE 47.2 is 1.5x the current universe median (31) - priced for perfection in this regime"
+],
+"suggested_weight_pct": 1.4
+},
+{
+"symbol": "LAURUSLABS",
+"name": "Laurus Labs Ltd.",
+"index": "midcap150",
+"cmp": 2747.0,
+"chg_pct": -2.81,
+"composite": 7.35,
+"grade": "B",
+"coverage": 1.0,
+"coverage_penalty": 0.0,
+"frameworks": {
+"buffett": 9.17,
+"jhunjhunwala": 8.84,
+"pabrai": 5.38,
+"kacholia": 2.5,
+"kedia": 6.67,
+"blackrock": 10.0,
+"vanguard": 8.69,
+"damani": 6.47
+},
+"framework_notes": {
+"buffett": "ROE/margin/leverage/FCF quality",
+"jhunjhunwala": "earnings momentum vs valuation (PAT spike vs revenue - damped)",
+"pabrai": "margin-of-safety / downside protection",
+"kacholia": "3y growth + operating leverage + size runway",
+"kedia": "size + growth runway (promoter % display-only, verify NSE SHP)",
+"blackrock": "liquidity / scale / quality stability",
+"vanguard": "profit consistency / low volatility",
+"damani": "CFO/PAT conversion + margin + valuation"
+},
+"vetoes_triggered": [],
+"veto_details": {
+"de_ratio": 0.48,
+"cfo_trend": "stable/rising"
+},
+"manual_veto_checklist": {
+"V1": "SEBI / ED / exchange action - verify on SEBI + NSE surveillance lists",
+"V2": "Promoter pledge > 50% - verify NSE shareholding pattern",
+"V4": "Qualified audit opinion - verify latest annual report",
+"V5": "Promoter stake drop > 10% in 12 months - verify shareholding history",
+"V6": "Related-party transactions - verify RPT disclosures in annual report; value siphoning via related entities destroys more Indian small/midcaps than pledges do",
+"V7": "Auditor change / resignation in last 24 months - verify NSE announcements; a resigning auditor is a fire alarm"
+},
+"integrity": {
+"flags": [],
+"sessions": 247,
+"top3_vol_share": 0.25,
+"radar_ok": true
+},
+"fundamentals": {
+"mcap_cr": 147181,
+"pe": 109.9,
+"roe_pct": 24.0,
+"op_margin_pct": 24.1,
+"de": 0.48,
+"rev_cagr3y_pct": 3.8,
+"pat_cagr3y_pct": 4.0,
+"promoter_pct": 32.0,
+"sector": "Healthcare",
+"latest_quarter": "2026-09-30"
+},
+"technical": {
+"above_200dma": true,
+"above_50dma": true,
+"dma200_dist_pct": 63.6,
+"dd_from_52wk": -2.8,
+"ret_6m_pct": 99.7,
+"turnover_cr": 550.22,
+"ann_vol_pct": 33.4,
+"rvol20": 0.67,
+"swing_low_20": 2272.6,
+"swing_high_20": 2846.0,
+"atr14": 81.64
+},
+"bear_case": [
+"Weakest lens: Kacholia scores just 2.5/10 (3y growth + operating leverage + size runway)",
+"PE 109.9 is 3.6x the current universe median (31) - priced for perfection in this regime",
+"64% above its 200 DMA - buying here is paying for a move that already happened"
+],
+"suggested_weight_pct": 1.7
+},
+{
+"symbol": "PRIVISCL",
+"name": "Privi Speciality Chemicals Ltd.",
+"index": "smallcap250",
+"cmp": 3934.0,
+"chg_pct": 0.4,
+"composite": 7.35,
+"grade": "B",
+"coverage": 0.73,
+"coverage_penalty": 0.54,
+"frameworks": {
+"buffett": 8.41,
+"jhunjhunwala": null,
+"pabrai": 6.07,
+"kacholia": 8.19,
+"kedia": null,
+"blackrock": 8.72,
+"vanguard": 8.78,
+"damani": 6.94
+},
+"framework_notes": {
+"buffett": "ROE/margin/leverage/FCF quality",
+"jhunjhunwala": "earnings momentum vs valuation",
+"pabrai": "margin-of-safety / downside protection",
+"kacholia": "3y growth + operating leverage + size runway",
+"kedia": "size + growth runway (promoter % display-only, verify NSE SHP)",
+"blackrock": "liquidity / scale / quality stability",
+"vanguard": "profit consistency / low volatility",
+"damani": "CFO/PAT conversion + margin + valuation"
+},
+"vetoes_triggered": [],
+"veto_details": {
+"de_ratio": 0.72,
+"cfo_trend": "stable/rising"
+},
+"manual_veto_checklist": {
+"V1": "SEBI / ED / exchange action - verify on SEBI + NSE surveillance lists",
+"V2": "Promoter pledge > 50% - verify NSE shareholding pattern",
+"V4": "Qualified audit opinion - verify latest annual report",
+"V5": "Promoter stake drop > 10% in 12 months - verify shareholding history",
+"V6": "Related-party transactions - verify RPT disclosures in annual report; value siphoning via related entities destroys more Indian small/midcaps than pledges do",
+"V7": "Auditor change / resignation in last 24 months - verify NSE announcements; a resigning auditor is a fire alarm"
+},
+"integrity": {
+"flags": [],
+"sessions": 245,
+"top3_vol_share": 0.39,
+"radar_ok": true
+},
+"fundamentals": {
+"mcap_cr": 15169,
+"pe": 40.7,
+"roe_pct": 25.9,
+"op_margin_pct": 19.5,
+"de": 0.72,
+"rev_cagr3y_pct": 16.6,
+"pat_cagr3y_pct": 145.2,
+"promoter_pct": 58.8,
+"sector": "Basic Materials",
+"latest_quarter": "2026-09-30"
+},
+"technical": {
+"above_200dma": true,
+"above_50dma": true,
+"dma200_dist_pct": 16.8,
+"dd_from_52wk": 0.0,
+"ret_6m_pct": 13.9,
+"turnover_cr": 43.88,
+"ann_vol_pct": 32.1,
+"rvol20": 0.34,
+"swing_low_20": 3320.0,
+"swing_high_20": 3972.0,
+"atr14": 81.37
+},
+"bear_case": [
+"Only 73% framework coverage - jhunjhunwala, kedia could not be scored; the composite flatters what the data cannot see"
+],
+"suggested_weight_pct": 1.7
+},
+{
+"symbol": "EMCURE",
+"name": "Emcure Pharmaceuticals Ltd.",
+"index": "smallcap250",
+"cmp": 2180.7,
+"chg_pct": -2.25,
+"composite": 7.32,
+"grade": "B",
+"coverage": 1.0,
+"coverage_penalty": 0.0,
+"frameworks": {
+"buffett": 7.99,
+"jhunjhunwala": 8.23,
+"pabrai": 6.53,
+"kacholia": 5.48,
+"kedia": 5.51,
+"blackrock": 9.89,
+"vanguard": 8.7,
+"damani": 5.72
+},
+"framework_notes": {
+"buffett": "ROE/margin/leverage/FCF quality",
+"jhunjhunwala": "earnings momentum vs valuation",
+"pabrai": "margin-of-safety / downside protection",
+"kacholia": "3y growth + operating leverage + size runway",
+"kedia": "size + growth runway (promoter % display-only, verify NSE SHP)",
+"blackrock": "liquidity / scale / quality stability",
+"vanguard": "profit consistency / low volatility",
+"damani": "CFO/PAT conversion + margin + valuation"
+},
+"vetoes_triggered": [],
+"veto_details": {
+"de_ratio": 0.31,
+"cfo_trend": "stable/rising"
+},
+"manual_veto_checklist": {
+"V1": "SEBI / ED / exchange action - verify on SEBI + NSE surveillance lists",
+"V2": "Promoter pledge > 50% - verify NSE shareholding pattern",
+"V4": "Qualified audit opinion - verify latest annual report",
+"V5": "Promoter stake drop > 10% in 12 months - verify shareholding history",
+"V6": "Related-party transactions - verify RPT disclosures in annual report; value siphoning via related entities destroys more Indian small/midcaps than pledges do",
+"V7": "Auditor change / resignation in last 24 months - verify NSE announcements; a resigning auditor is a fire alarm"
+},
+"integrity": {
+"flags": [
+"76% of 20d volume came from 3 sessions - volume concentration consistent with manufactured activity"
+],
+"sessions": 246,
+"top3_vol_share": 0.76,
+"radar_ok": false
+},
+"fundamentals": {
+"mcap_cr": 41174,
+"pe": 38.0,
+"roe_pct": 21.4,
+"op_margin_pct": 15.6,
+"de": 0.31,
+"rev_cagr3y_pct": 15.4,
+"pat_cagr3y_pct": 20.2,
+"promoter_pct": 77.8,
+"sector": "Healthcare",
+"latest_quarter": "2026-09-30"
+},
+"technical": {
+"above_200dma": true,
+"above_50dma": true,
+"dma200_dist_pct": 19.0,
+"dd_from_52wk": -7.7,
+"ret_6m_pct": 28.1,
+"turnover_cr": 138.98,
+"ann_vol_pct": 33.2,
+"rvol20": 0.12,
+"swing_low_20": 2166.2,
+"swing_high_20": 2403.8,
+"atr14": 56.86
+},
+"bear_case": [
+"Volume integrity: 76% of 20d volume came from 3 sessions - volume concentration consistent with manufactured activity"
+],
+"suggested_weight_pct": 1.7
+},
+{
+"symbol": "FORCEMOT",
+"name": "Force Motors Ltd.",
+"index": "smallcap250",
+"cmp": 25195.0,
+"chg_pct": -1.77,
+"composite": 7.28,
+"grade": "B",
+"coverage": 1.0,
+"coverage_penalty": 0.0,
+"frameworks": {
+"buffett": 8.44,
+"jhunjhunwala": 5.0,
+"pabrai": 8.81,
+"kacholia": 7.92,
+"kedia": 4.0,
+"blackrock": 9.83,
+"vanguard": 7.4,
+"damani": 6.85
+},
+"framework_notes": {
+"buffett": "ROE/margin/leverage/FCF quality",
+"jhunjhunwala": "earnings momentum vs valuation",
+"pabrai": "margin-of-safety / downside protection",
+"kacholia": "3y growth + operating leverage + size runway",
+"kedia": "size + growth runway (promoter % display-only, verify NSE SHP)",
+"blackrock": "liquidity / scale / quality stability",
+"vanguard": "profit consistency / low volatility",
+"damani": "CFO/PAT conversion + margin + valuation"
+},
+"vetoes_triggered": [],
+"veto_details": {
+"de_ratio": 0.0,
+"cfo_trend": "declining"
+},
+"manual_veto_checklist": {
+"V1": "SEBI / ED / exchange action - verify on SEBI + NSE surveillance lists",
+"V2": "Promoter pledge > 50% - verify NSE shareholding pattern",
+"V4": "Qualified audit opinion - verify latest annual report",
+"V5": "Promoter stake drop > 10% in 12 months - verify shareholding history",
+"V6": "Related-party transactions - verify RPT disclosures in annual report; value siphoning via related entities destroys more Indian small/midcaps than pledges do",
+"V7": "Auditor change / resignation in last 24 months - verify NSE announcements; a resigning auditor is a fire alarm"
+},
+"integrity": {
+"flags": [],
+"sessions": 246,
+"top3_vol_share": 0.32,
+"radar_ok": true
+},
+"fundamentals": {
+"mcap_cr": 32440,
+"pe": 27.1,
+"roe_pct": 29.3,
+"op_margin_pct": 12.6,
+"de": 0.0,
+"rev_cagr3y_pct": 21.7,
+"pat_cagr3y_pct": 108.5,
+"promoter_pct": 63.2,
+"sector": "Consumer Cyclical",
+"latest_quarter": "2026-09-30"
+},
+"technical": {
+"above_200dma": true,
+"above_50dma": true,
+"dma200_dist_pct": 30.4,
+"dd_from_52wk": -2.0,
+"ret_6m_pct": 36.3,
+"turnover_cr": 293.47,
+"ann_vol_pct": 45.5,
+"rvol20": 0.78,
+"swing_low_20": 19280.0,
+"swing_high_20": 26295.0,
+"atr14": 1009.5
+},
+"bear_case": [
+"Weakest lens: Kedia scores just 4.0/10 (size + growth runway (promoter % display-only, verify NSE SHP))",
+"Operating cash flow is DECLINING year-over-year while the score rests on reported profits"
+],
+"suggested_weight_pct": 1.2
+},
+{
+"symbol": "FEDERALBNK",
+"name": "Federal Bank Ltd.",
+"index": "midcap150",
+"cmp": 344.95,
+"chg_pct": -1.51,
+"composite": 7.26,
+"grade": "B",
+"coverage": 1.0,
+"coverage_penalty": 0.0,
+"frameworks": {
+"buffett": 7.57,
+"jhunjhunwala": 8.03,
+"pabrai": 7.62,
+"kacholia": 2.6,
+"kedia": 6.67,
+"blackrock": 8.44,
+"vanguard": 9.11,
+"damani": 8.51
+},
+"framework_notes": {
+"buffett": "ROE/margin/leverage/FCF quality",
+"jhunjhunwala": "earnings momentum vs valuation (high PAT growth but declining CFO - capped)",
+"pabrai": "margin-of-safety / downside protection",
+"kacholia": "3y growth + operating leverage + size runway",
+"kedia": "size + growth runway (promoter % display-only, verify NSE SHP)",
+"blackrock": "liquidity / scale / quality stability",
+"vanguard": "profit consistency / low volatility",
+"damani": "CFO/PAT conversion + margin + valuation"
+},
+"vetoes_triggered": [],
+"veto_details": {
+"de_ratio": 0.77,
+"cfo_trend": "declining"
+},
+"manual_veto_checklist": {
+"V1": "SEBI / ED / exchange action - verify on SEBI + NSE surveillance lists",
+"V2": "Promoter pledge > 50% - verify NSE shareholding pattern",
+"V4": "Qualified audit opinion - verify latest annual report",
+"V5": "Promoter stake drop > 10% in 12 months - verify shareholding history",
+"V6": "Related-party transactions - verify RPT disclosures in annual report; value siphoning via related entities destroys more Indian small/midcaps than pledges do",
+"V7": "Auditor change / resignation in last 24 months - verify NSE announcements; a resigning auditor is a fire alarm"
+},
+"integrity": {
+"flags": [],
+"sessions": 247,
+"top3_vol_share": 0.29,
+"radar_ok": true
+},
+"fundamentals": {
+"mcap_cr": 85469,
+"pe": 17.2,
+"roe_pct": 13.3,
+"op_margin_pct": 42.9,
+"de": 0.77,
+"rev_cagr3y_pct": 16.6,
+"pat_cagr3y_pct": 11.1,
+"promoter_pct": 11.1,
+"sector": "Financial Services",
+"latest_quarter": "2026-09-30"
+},
+"technical": {
+"above_200dma": true,
+"above_50dma": false,
+"dma200_dist_pct": 7.1,
+"dd_from_52wk": -8.6,
+"ret_6m_pct": 8.0,
+"turnover_cr": 291.6,
+"ann_vol_pct": 27.5,
+"rvol20": 0.31,
+"swing_low_20": 339.95,
+"swing_high_20": 378.05,
+"atr14": 9.79
+},
+"bear_case": [
+"Weakest lens: Kacholia scores just 2.6/10 (3y growth + operating leverage + size runway)",
+"Operating cash flow is DECLINING year-over-year while the score rests on reported profits",
+"PAT compounding slower than revenue - margins are being given up to buy growth"
+],
+"suggested_weight_pct": 2.0
+},
+{
+"symbol": "SYRMA",
+"name": "Syrma SGS Technology Ltd.",
+"index": "smallcap250",
+"cmp": 1603.6,
+"chg_pct": -0.32,
+"composite": 7.23,
+"grade": "B",
+"coverage": 1.0,
+"coverage_penalty": 0.0,
+"frameworks": {
+"buffett": 6.7,
+"jhunjhunwala": 8.98,
+"pabrai": 5.51,
+"kacholia": 8.69,
+"kedia": 7.41,
+"blackrock": 8.73,
+"vanguard": 7.81,
+"damani": 2.95
+},
+"framework_notes": {
+"buffett": "ROE/margin/leverage/FCF quality",
+"jhunjhunwala": "earnings momentum vs valuation",
+"pabrai": "margin-of-safety / downside protection",
+"kacholia": "3y growth + operating leverage + size runway",
+"kedia": "size + growth runway (promoter % display-only, verify NSE SHP)",
+"blackrock": "liquidity / scale / quality stability",
+"vanguard": "profit consistency / low volatility",
+"damani": "CFO/PAT conversion + margin + valuation"
+},
+"vetoes_triggered": [],
+"veto_details": {
+"de_ratio": 0.14,
+"cfo_trend": "stable/rising"
+},
+"manual_veto_checklist": {
+"V1": "SEBI / ED / exchange action - verify on SEBI + NSE surveillance lists",
+"V2": "Promoter pledge > 50% - verify NSE shareholding pattern",
+"V4": "Qualified audit opinion - verify latest annual report",
+"V5": "Promoter stake drop > 10% in 12 months - verify shareholding history",
+"V6": "Related-party transactions - verify RPT disclosures in annual report; value siphoning via related entities destroys more Indian small/midcaps than pledges do",
+"V7": "Auditor change / resignation in last 24 months - verify NSE announcements; a resigning auditor is a fire alarm"
+},
+"integrity": {
+"flags": [],
+"sessions": 247,
+"top3_vol_share": 0.28,
+"radar_ok": true
+},
+"fundamentals": {
+"mcap_cr": 31542,
+"pe": 76.2,
+"roe_pct": 14.9,
+"op_margin_pct": 10.1,
+"de": 0.14,
+"rev_cagr3y_pct": 32.8,
+"pat_cagr3y_pct": 38.6,
+"promoter_pct": 58.3,
+"sector": "Technology",
+"latest_quarter": "2026-09-30"
+},
+"technical": {
+"above_200dma": true,
+"above_50dma": true,
+"dma200_dist_pct": 23.1,
+"dd_from_52wk": -10.1,
+"ret_6m_pct": 23.5,
+"turnover_cr": 183.22,
+"ann_vol_pct": 45.6,
+"rvol20": 0.44,
+"swing_low_20": 1426.2,
+"swing_high_20": 1740.0,
+"atr14": 60.01
+},
+"bear_case": [
+"Weakest lens: Damani scores just 3.0/10 (CFO/PAT conversion + margin + valuation)",
+"PE 76.2 is 2.5x the current universe median (31) - priced for perfection in this regime"
+],
+"suggested_weight_pct": 1.2
+},
+{
+"symbol": "KPIL",
+"name": "Kalpataru Projects International Ltd.",
+"index": "smallcap250",
+"cmp": 1297.7,
+"chg_pct": -0.2,
+"composite": 7.22,
+"grade": "B",
+"coverage": 1.0,
+"coverage_penalty": 0.0,
+"frameworks": {
+"buffett": 5.89,
+"jhunjhunwala": 9.02,
+"pabrai": 7.22,
+"kacholia": 7.57,
+"kedia": 6.0,
+"blackrock": 7.4,
+"vanguard": 8.85,
+"damani": 6.19
+},
+"framework_notes": {
+"buffett": "ROE/margin/leverage/FCF quality",
+"jhunjhunwala": "earnings momentum vs valuation",
+"pabrai": "margin-of-safety / downside protection",
+"kacholia": "3y growth + operating leverage + size runway",
+"kedia": "size + growth runway (promoter % display-only, verify NSE SHP)",
+"blackrock": "liquidity / scale / quality stability",
+"vanguard": "profit consistency / low volatility",
+"damani": "CFO/PAT conversion + margin + valuation"
+},
+"vetoes_triggered": [],
+"veto_details": {
+"de_ratio": 0.46,
+"cfo_trend": "stable/rising"
+},
+"manual_veto_checklist": {
+"V1": "SEBI / ED / exchange action - verify on SEBI + NSE surveillance lists",
+"V2": "Promoter pledge > 50% - verify NSE shareholding pattern",
+"V4": "Qualified audit opinion - verify latest annual report",
+"V5": "Promoter stake drop > 10% in 12 months - verify shareholding history",
+"V6": "Related-party transactions - verify RPT disclosures in annual report; value siphoning via related entities destroys more Indian small/midcaps than pledges do",
+"V7": "Auditor change / resignation in last 24 months - verify NSE announcements; a resigning auditor is a fire alarm"
+},
+"integrity": {
+"flags": [],
+"sessions": 245,
+"top3_vol_share": 0.37,
+"radar_ok": true
+},
+"fundamentals": {
+"mcap_cr": 22200,
+"pe": 18.7,
+"roe_pct": 15.2,
+"op_margin_pct": 6.4,
+"de": 0.46,
+"rev_cagr3y_pct": 18.4,
+"pat_cagr3y_pct": 33.1,
+"promoter_pct": 34.7,
+"sector": "Industrials",
+"latest_quarter": "2026-09-30"
+},
+"technical": {
+"above_200dma": true,
+"above_50dma": false,
+"dma200_dist_pct": 0.2,
+"dd_from_52wk": -11.0,
+"ret_6m_pct": 0.3,
+"turnover_cr": 18.11,
+"ann_vol_pct": 29.8,
+"rvol20": 0.49,
+"swing_low_20": 1277.3,
+"swing_high_20": 1378.8,
+"atr14": 29.94
+},
+"bear_case": [
+"No structural negatives surfaced from reported data - which itself deserves suspicion: the un-scorable risks (V1/V2/V4/V5/V6/V7 checklist) are exactly where clean screens die"
+],
+"suggested_weight_pct": 1.9
+},
+{
+"symbol": "OBEROIRLTY",
+"name": "Oberoi Realty Ltd.",
+"index": "midcap150",
+"cmp": 1854.4,
+"chg_pct": -2.67,
+"composite": 7.22,
+"grade": "B",
+"coverage": 1.0,
+"coverage_penalty": 0.0,
+"frameworks": {
+"buffett": 8.51,
+"jhunjhunwala": 7.97,
+"pabrai": 7.76,
+"kacholia": 2.12,
+"kedia": 6.67,
+"blackrock": 8.69,
+"vanguard": 9.03,
+"damani": 6.1
+},
+"framework_notes": {
+"buffett": "ROE/margin/leverage/FCF quality",
+"jhunjhunwala": "earnings momentum vs valuation (high PAT growth but declining CFO - capped)",
+"pabrai": "margin-of-safety / downside protection",
+"kacholia": "3y growth + operating leverage + size runway",
+"kedia": "size + growth runway (promoter % display-only, verify NSE SHP)",
+"blackrock": "liquidity / scale / quality stability",
+"vanguard": "profit consistency / low volatility",
+"damani": "CFO/PAT conversion + margin + valuation"
+},
+"vetoes_triggered": [],
+"veto_details": {
+"de_ratio": 0.16,
+"cfo_trend": "declining"
+},
+"manual_veto_checklist": {
+"V1": "SEBI / ED / exchange action - verify on SEBI + NSE surveillance lists",
+"V2": "Promoter pledge > 50% - verify NSE shareholding pattern",
+"V4": "Qualified audit opinion - verify latest annual report",
+"V5": "Promoter stake drop > 10% in 12 months - verify shareholding history",
+"V6": "Related-party transactions - verify RPT disclosures in annual report; value siphoning via related entities destroys more Indian small/midcaps than pledges do",
+"V7": "Auditor change / resignation in last 24 months - verify NSE announcements; a resigning auditor is a fire alarm"
+},
+"integrity": {
+"flags": [],
+"sessions": 246,
+"top3_vol_share": 0.29,
+"radar_ok": true
+},
+"fundamentals": {
+"mcap_cr": 68648,
+"pe": 26.1,
+"roe_pct": 14.7,
+"op_margin_pct": 55.3,
+"de": 0.16,
+"rev_cagr3y_pct": 12.9,
+"pat_cagr3y_pct": 9.6,
+"promoter_pct": 67.7,
+"sector": "Real Estate",
+"latest_quarter": "2026-09-30"
+},
+"technical": {
+"above_200dma": true,
+"above_50dma": true,
+"dma200_dist_pct": 7.6,
+"dd_from_52wk": -6.6,
+"ret_6m_pct": 11.3,
+"turnover_cr": 98.43,
+"ann_vol_pct": 28.5,
+"rvol20": 0.15,
+"swing_low_20": 1761.7,
+"swing_high_20": 2002.3,
+"atr14": 58.89
+},
+"bear_case": [
+"Weakest lens: Kacholia scores just 2.1/10 (3y growth + operating leverage + size runway)",
+"Operating cash flow is DECLINING year-over-year while the score rests on reported profits"
+],
+"suggested_weight_pct": 2.0
+},
+{
+"symbol": "NAVA",
+"name": "Nava Ltd.",
+"index": "smallcap250",
+"cmp": 527.7,
+"chg_pct": -1.57,
+"composite": 7.19,
+"grade": "B",
+"coverage": 1.0,
+"coverage_penalty": 0.0,
+"frameworks": {
+"buffett": 7.96,
+"jhunjhunwala": 7.79,
+"pabrai": 6.5,
+"kacholia": 3.2,
+"kedia": 8.81,
+"blackrock": 5.6,
+"vanguard": 8.27,
+"damani": 9.4
+},
+"framework_notes": {
+"buffett": "ROE/margin/leverage/FCF quality",
+"jhunjhunwala": "earnings momentum vs valuation (PAT spike vs revenue - damped)",
+"pabrai": "margin-of-safety / downside protection",
+"kacholia": "3y growth + operating leverage + size runway",
+"kedia": "size + growth runway (promoter % display-only, verify NSE SHP)",
+"blackrock": "liquidity / scale / quality stability",
+"vanguard": "profit consistency / low volatility",
+"damani": "CFO/PAT conversion + margin + valuation"
+},
+"vetoes_triggered": [],
+"veto_details": {
+"de_ratio": 0.25,
+"cfo_trend": "stable/rising"
+},
+"manual_veto_checklist": {
+"V1": "SEBI / ED / exchange action - verify on SEBI + NSE surveillance lists",
+"V2": "Promoter pledge > 50% - verify NSE shareholding pattern",
+"V4": "Qualified audit opinion - verify latest annual report",
+"V5": "Promoter stake drop > 10% in 12 months - verify shareholding history",
+"V6": "Related-party transactions - verify RPT disclosures in annual report; value siphoning via related entities destroys more Indian small/midcaps than pledges do",
+"V7": "Auditor change / resignation in last 24 months - verify NSE announcements; a resigning auditor is a fire alarm"
+},
+"integrity": {
+"flags": [],
+"sessions": 246,
+"top3_vol_share": 0.48,
+"radar_ok": true
+},
+"fundamentals": {
+"mcap_cr": 15442,
+"pe": 16.2,
+"roe_pct": 11.2,
+"op_margin_pct": 30.7,
+"de": 0.25,
+"rev_cagr3y_pct": 6.8,
+"pat_cagr3y_pct": -5.3,
+"promoter_pct": 52.3,
+"sector": "Industrials",
+"latest_quarter": "2026-09-30"
+},
+"technical": {
+"above_200dma": false,
+"above_50dma": false,
+"dma200_dist_pct": -8.3,
+"dd_from_52wk": -27.1,
+"ret_6m_pct": -11.8,
+"turnover_cr": 13.37,
+"ann_vol_pct": 36.4,
+"rvol20": 0.34,
+"swing_low_20": 520.95,
+"swing_high_20": 571.25,
+"atr14": 15.09
+},
+"bear_case": [
+"Weakest lens: Kacholia scores just 3.2/10 (3y growth + operating leverage + size runway)",
+"PAT compounding slower than revenue - margins are being given up to buy growth"
+],
+"suggested_weight_pct": 1.5
+},
+{
+"symbol": "EMAMILTD",
+"name": "Emami Ltd.",
+"index": "smallcap250",
+"cmp": 409.5,
+"chg_pct": 0.69,
+"composite": 7.18,
+"grade": "B",
+"coverage": 1.0,
+"coverage_penalty": 0.0,
+"frameworks": {
+"buffett": 9.34,
+"jhunjhunwala": 5.0,
+"pabrai": 7.59,
+"kacholia": 4.55,
+"kedia": 5.31,
+"blackrock": 8.18,
+"vanguard": 9.17,
+"damani": 8.18
+},
+"framework_notes": {
+"buffett": "ROE/margin/leverage/FCF quality",
+"jhunjhunwala": "earnings momentum vs valuation",
+"pabrai": "margin-of-safety / downside protection",
+"kacholia": "3y growth + operating leverage + size runway",
+"kedia": "size + growth runway (promoter % display-only, verify NSE SHP)",
+"blackrock": "liquidity / scale / quality stability",
+"vanguard": "profit consistency / low volatility",
+"damani": "CFO/PAT conversion + margin + valuation"
+},
+"vetoes_triggered": [],
+"veto_details": {
+"de_ratio": 0.06,
+"cfo_trend": "declining"
+},
+"manual_veto_checklist": {
+"V1": "SEBI / ED / exchange action - verify on SEBI + NSE surveillance lists",
+"V2": "Promoter pledge > 50% - verify NSE shareholding pattern",
+"V4": "Qualified audit opinion - verify latest annual report",
+"V5": "Promoter stake drop > 10% in 12 months - verify shareholding history",
+"V6": "Related-party transactions - verify RPT disclosures in annual report; value siphoning via related entities destroys more Indian small/midcaps than pledges do",
+"V7": "Auditor change / resignation in last 24 months - verify NSE announcements; a resigning auditor is a fire alarm"
+},
+"integrity": {
+"flags": [],
+"sessions": 247,
+"top3_vol_share": 0.35,
+"radar_ok": true
+},
+"fundamentals": {
+"mcap_cr": 17477,
+"pe": 23.9,
+"roe_pct": 25.5,
+"op_margin_pct": 20.2,
+"de": 0.06,
+"rev_cagr3y_pct": 3.7,
+"pat_cagr3y_pct": 6.6,
+"promoter_pct": 59.0,
+"sector": "Consumer Defensive",
+"latest_quarter": "2026-09-30"
+},
+"technical": {
+"above_200dma": true,
+"above_50dma": true,
+"dma200_dist_pct": 1.5,
+"dd_from_52wk": -22.7,
+"ret_6m_pct": 3.6,
+"turnover_cr": 17.87,
+"ann_vol_pct": 26.6,
+"rvol20": 0.29,
+"swing_low_20": 401.8,
+"swing_high_20": 434.4,
+"atr14": 10.14
+},
+"bear_case": [
+"Weakest lens: Kacholia scores just 4.5/10 (3y growth + operating leverage + size runway)",
+"Operating cash flow is DECLINING year-over-year while the score rests on reported profits"
+],
+"suggested_weight_pct": 2.1
+},
+{
+"symbol": "GVT&D",
+"name": "GE Vernova T&D India Ltd.",
+"index": "midcap150",
+"cmp": 4157.5,
+"chg_pct": 1.19,
+"composite": 7.18,
+"grade": "B",
+"coverage": 0.73,
+"coverage_penalty": 0.54,
+"frameworks": {
+"buffett": 9.99,
+"jhunjhunwala": null,
+"pabrai": 5.94,
+"kacholia": 5.0,
+"kedia": null,
+"blackrock": 9.88,
+"vanguard": 7.47,
+"damani": 6.67
+},
+"framework_notes": {
+"buffett": "ROE/margin/leverage/FCF quality",
+"jhunjhunwala": "earnings momentum vs valuation",
+"pabrai": "margin-of-safety / downside protection",
+"kacholia": "3y growth + operating leverage + size runway",
+"kedia": "size + growth runway (promoter % display-only, verify NSE SHP)",
+"blackrock": "liquidity / scale / quality stability",
+"vanguard": "profit consistency / low volatility",
+"damani": "CFO/PAT conversion + margin + valuation"
+},
+"vetoes_triggered": [],
+"veto_details": {
+"de_ratio": 0.01,
+"cfo_trend": "stable/rising"
+},
+"manual_veto_checklist": {
+"V1": "SEBI / ED / exchange action - verify on SEBI + NSE surveillance lists",
+"V2": "Promoter pledge > 50% - verify NSE shareholding pattern",
+"V4": "Qualified audit opinion - verify latest annual report",
+"V5": "Promoter stake drop > 10% in 12 months - verify shareholding history",
+"V6": "Related-party transactions - verify RPT disclosures in annual report; value siphoning via related entities destroys more Indian small/midcaps than pledges do",
+"V7": "Auditor change / resignation in last 24 months - verify NSE announcements; a resigning auditor is a fire alarm"
+},
+"integrity": {
+"flags": [],
+"sessions": 247,
+"top3_vol_share": 0.27,
+"radar_ok": true
+},
+"fundamentals": {
+"mcap_cr": 106413,
+"pe": 72.6,
+"roe_pct": 53.4,
+"op_margin_pct": 27.1,
+"de": 0.01,
+"rev_cagr3y_pct": 31.1,
+"pat_cagr3y_pct": null,
+"promoter_pct": 51.8,
+"sector": "Industrials",
+"latest_quarter": "2026-09-30"
+},
+"technical": {
+"above_200dma": false,
+"above_50dma": false,
+"dma200_dist_pct": -3.4,
+"dd_from_52wk": -24.7,
+"ret_6m_pct": -14.5,
+"turnover_cr": 293.89,
+"ann_vol_pct": 45.3,
+"rvol20": 0.48,
+"swing_low_20": 4025.0,
+"swing_high_20": 4518.0,
+"atr14": 149.76
+},
+"bear_case": [
+"PE 72.6 is 2.3x the current universe median (31) - priced for perfection in this regime",
+"Only 73% framework coverage - jhunjhunwala, kedia could not be scored; the composite flatters what the data cannot see"
+],
+"suggested_weight_pct": 1.2
+},
+{
+"symbol": "IPCALAB",
+"name": "Ipca Laboratories Ltd.",
+"index": "midcap150",
+"cmp": 1795.1,
+"chg_pct": 1.55,
+"composite": 7.18,
+"grade": "B",
+"coverage": 1.0,
+"coverage_penalty": 0.0,
+"frameworks": {
+"buffett": 7.94,
+"jhunjhunwala": 7.22,
+"pabrai": 7.09,
+"kacholia": 6.28,
+"kedia": 4.27,
+"blackrock": 8.86,
+"vanguard": 9.11,
+"damani": 6.55
+},
+"framework_notes": {
+"buffett": "ROE/margin/leverage/FCF quality",
+"jhunjhunwala": "earnings momentum vs valuation (high PAT growth but declining CFO - capped)",
+"pabrai": "margin-of-safety / downside protection",
+"kacholia": "3y growth + operating leverage + size runway",
+"kedia": "size + growth runway (promoter % display-only, verify NSE SHP)",
+"blackrock": "liquidity / scale / quality stability",
+"vanguard": "profit consistency / low volatility",
+"damani": "CFO/PAT conversion + margin + valuation"
+},
+"vetoes_triggered": [],
+"veto_details": {
+"de_ratio": 0.1,
+"cfo_trend": "declining"
+},
+"manual_veto_checklist": {
+"V1": "SEBI / ED / exchange action - verify on SEBI + NSE surveillance lists",
+"V2": "Promoter pledge > 50% - verify NSE shareholding pattern",
+"V4": "Qualified audit opinion - verify latest annual report",
+"V5": "Promoter stake drop > 10% in 12 months - verify shareholding history",
+"V6": "Related-party transactions - verify RPT disclosures in annual report; value siphoning via related entities destroys more Indian small/midcaps than pledges do",
+"V7": "Auditor change / resignation in last 24 months - verify NSE announcements; a resigning auditor is a fire alarm"
+},
+"integrity": {
+"flags": [],
+"sessions": 245,
+"top3_vol_share": 0.43,
+"radar_ok": true
+},
+"fundamentals": {
+"mcap_cr": 45920,
+"pe": 32.7,
+"roe_pct": 15.6,
+"op_margin_pct": 18.9,
+"de": 0.1,
+"rev_cagr3y_pct": 15.5,
+"pat_cagr3y_pct": 34.3,
+"promoter_pct": 45.1,
+"sector": "Healthcare",
+"latest_quarter": "2026-09-30"
+},
+"technical": {
+"above_200dma": true,
+"above_50dma": false,
+"dma200_dist_pct": 3.8,
+"dd_from_52wk": -10.7,
+"ret_6m_pct": 14.3,
+"turnover_cr": 60.21,
+"ann_vol_pct": 27.4,
+"rvol20": 0.45,
+"swing_low_20": 1458.4,
+"swing_high_20": 1890.5,
+"atr14": 76.13
+},
+"bear_case": [
+"Weakest lens: Kedia scores just 4.3/10 (size + growth runway (promoter % display-only, verify NSE SHP))",
+"Operating cash flow is DECLINING year-over-year while the score rests on reported profits"
+],
+"suggested_weight_pct": 2.0
+},
+{
+"symbol": "CUB",
+"name": "City Union Bank Ltd.",
+"index": "smallcap250",
+"cmp": 197.95,
+"chg_pct": -2.06,
+"composite": 7.13,
+"grade": "B",
+"coverage": 0.85,
+"coverage_penalty": 0.3,
+"frameworks": {
+"buffett": 8.07,
+"jhunjhunwala": null,
+"pabrai": 7.62,
+"kacholia": 5.24,
+"kedia": 7.59,
+"blackrock": 7.76,
+"vanguard": 8.22,
+"damani": 7.12
+},
+"framework_notes": {
+"buffett": "ROE/margin/leverage/FCF quality",
+"jhunjhunwala": "earnings momentum vs valuation",
+"pabrai": "margin-of-safety / downside protection",
+"kacholia": "3y growth + operating leverage + size runway",
+"kedia": "size + growth runway (promoter % display-only, verify NSE SHP)",
+"blackrock": "liquidity / scale / quality stability",
+"vanguard": "profit consistency / low volatility",
+"damani": "CFO/PAT conversion + margin + valuation"
+},
+"vetoes_triggered": [],
+"veto_details": {
+"de_ratio": 0.46,
+"cfo_trend": "declining"
+},
+"manual_veto_checklist": {
+"V1": "SEBI / ED / exchange action - verify on SEBI + NSE surveillance lists",
+"V2": "Promoter pledge > 50% - verify NSE shareholding pattern",
+"V4": "Qualified audit opinion - verify latest annual report",
+"V5": "Promoter stake drop > 10% in 12 months - verify shareholding history",
+"V6": "Related-party transactions - verify RPT disclosures in annual report; value siphoning via related entities destroys more Indian small/midcaps than pledges do",
+"V7": "Auditor change / resignation in last 24 months - verify NSE announcements; a resigning auditor is a fire alarm"
+},
+"integrity": {
+"flags": [],
+"sessions": 247,
+"top3_vol_share": 0.35,
+"radar_ok": true
+},
+"fundamentals": {
+"mcap_cr": 20331,
+"pe": 12.9,
+"roe_pct": 14.1,
+"op_margin_pct": 48.7,
+"de": 0.46,
+"rev_cagr3y_pct": 9.1,
+"pat_cagr3y_pct": 12.3,
+"promoter_pct": 9.2,
+"sector": "Financial Services",
+"latest_quarter": "2026-09-30"
+},
+"technical": {
+"above_200dma": false,
+"above_50dma": false,
+"dma200_dist_pct": -5.6,
+"dd_from_52wk": -20.4,
+"ret_6m_pct": -2.7,
+"turnover_cr": 149.69,
+"ann_vol_pct": 39.9,
+"rvol20": 0.44,
+"swing_low_20": 196.77,
+"swing_high_20": 253.99,
+"atr14": 9.44
+},
+"bear_case": [
+"Operating cash flow is DECLINING year-over-year while the score rests on reported profits"
+],
+"suggested_weight_pct": 1.4
+},
+{
+"symbol": "NAVINFLUOR",
+"name": "Navin Fluorine International Ltd.",
+"index": "smallcap250",
+"cmp": 11718.0,
+"chg_pct": -0.07,
+"composite": 7.12,
+"grade": "B",
+"coverage": 0.73,
+"coverage_penalty": 0.54,
+"frameworks": {
+"buffett": 9.3,
+"jhunjhunwala": null,
+"pabrai": 5.95,
+"kacholia": 4.85,
+"kedia": null,
+"blackrock": 10.0,
+"vanguard": 8.46,
+"damani": 6.67
+},
+"framework_notes": {
+"buffett": "ROE/margin/leverage/FCF quality",
+"jhunjhunwala": "earnings momentum vs valuation",
+"pabrai": "margin-of-safety / downside protection",
+"kacholia": "3y growth + operating leverage + size runway",
+"kedia": "size + growth runway (promoter % display-only, verify NSE SHP)",
+"blackrock": "liquidity / scale / quality stability",
+"vanguard": "profit consistency / low volatility",
+"damani": "CFO/PAT conversion + margin + valuation"
+},
+"vetoes_triggered": [],
+"veto_details": {
+"de_ratio": 0.32,
+"cfo_trend": "stable/rising"
+},
+"manual_veto_checklist": {
+"V1": "SEBI / ED / exchange action - verify on SEBI + NSE surveillance lists",
+"V2": "Promoter pledge > 50% - verify NSE shareholding pattern",
+"V4": "Qualified audit opinion - verify latest annual report",
+"V5": "Promoter stake drop > 10% in 12 months - verify shareholding history",
+"V6": "Related-party transactions - verify RPT disclosures in annual report; value siphoning via related entities destroys more Indian small/midcaps than pledges do",
+"V7": "Auditor change / resignation in last 24 months - verify NSE announcements; a resigning auditor is a fire alarm"
+},
+"integrity": {
+"flags": [],
+"sessions": 245,
+"top3_vol_share": 0.25,
+"radar_ok": true
+},
+"fundamentals": {
+"mcap_cr": 58549,
+"pe": 63.8,
+"roe_pct": 22.6,
+"op_margin_pct": 30.6,
+"de": 0.32,
+"rev_cagr3y_pct": 16.5,
+"pat_cagr3y_pct": 20.9,
+"promoter_pct": 28.6,
+"sector": "Basic Materials",
+"latest_quarter": "2026-09-30"
+},
+"technical": {
+"above_200dma": true,
+"above_50dma": true,
+"dma200_dist_pct": 49.6,
+"dd_from_52wk": -0.1,
+"ret_6m_pct": 61.0,
+"turnover_cr": 223.84,
+"ann_vol_pct": 36.6,
+"rvol20": 0.49,
+"swing_low_20": 9756.0,
+"swing_high_20": 11860.0,
+"atr14": 328.75
+},
+"bear_case": [
+"Weakest lens: Kacholia scores just 4.8/10 (3y growth + operating leverage + size runway)",
+"PE 63.8 is 2.1x the current universe median (31) - priced for perfection in this regime",
+"50% above its 200 DMA - buying here is paying for a move that already happened",
+"Only 73% framework coverage - jhunjhunwala, kedia could not be scored; the composite flatters what the data cannot see"
+],
+"suggested_weight_pct": 1.5
+},
+{
+"symbol": "GILLETTE",
+"name": "Gillette India Ltd.",
+"index": "smallcap250",
+"cmp": 7567.0,
+"chg_pct": 0.83,
+"composite": 7.1,
+"grade": "B",
+"coverage": 1.0,
+"coverage_penalty": 0.0,
+"frameworks": {
+"buffett": 10.0,
+"jhunjhunwala": 4.23,
+"pabrai": 7.72,
+"kacholia": 6.62,
+"kedia": 2.78,
+"blackrock": 8.17,
+"vanguard": 9.46,
+"damani": 7.15
+},
+"framework_notes": {
+"buffett": "ROE/margin/leverage/FCF quality",
+"jhunjhunwala": "earnings momentum vs valuation",
+"pabrai": "margin-of-safety / downside protection",
+"kacholia": "3y growth + operating leverage + size runway",
+"kedia": "size + growth runway (promoter % display-only, verify NSE SHP)",
+"blackrock": "liquidity / scale / quality stability",
+"vanguard": "profit consistency / low volatility",
+"damani": "CFO/PAT conversion + margin + valuation"
+},
+"vetoes_triggered": [],
+"veto_details": {
+"de_ratio": 0.0,
+"cfo_trend": "stable/rising"
+},
+"manual_veto_checklist": {
+"V1": "SEBI / ED / exchange action - verify on SEBI + NSE surveillance lists",
+"V2": "Promoter pledge > 50% - verify NSE shareholding pattern",
+"V4": "Qualified audit opinion - verify latest annual report",
+"V5": "Promoter stake drop > 10% in 12 months - verify shareholding history",
+"V6": "Related-party transactions - verify RPT disclosures in annual report; value siphoning via related entities destroys more Indian small/midcaps than pledges do",
+"V7": "Auditor change / resignation in last 24 months - verify NSE announcements; a resigning auditor is a fire alarm"
+},
+"integrity": {
+"flags": [],
+"sessions": 247,
+"top3_vol_share": 0.31,
+"radar_ok": true
+},
+"fundamentals": {
+"mcap_cr": 24025,
+"pe": 34.8,
+"roe_pct": 61.1,
+"op_margin_pct": 28.6,
+"de": 0.0,
+"rev_cagr3y_pct": 11.1,
+"pat_cagr3y_pct": 31.3,
+"promoter_pct": 77.9,
+"sector": "Consumer Defensive",
+"latest_quarter": "2026-09-30"
+},
+"technical": {
+"above_200dma": true,
+"above_50dma": true,
+"dma200_dist_pct": 0.0,
+"dd_from_52wk": -13.3,
+"ret_6m_pct": -1.1,
+"turnover_cr": 12.39,
+"ann_vol_pct": 22.5,
+"rvol20": 0.55,
+"swing_low_20": 7055.0,
+"swing_high_20": 7680.0,
+"atr14": 134.54
+},
+"bear_case": [
+"Weakest lens: Kedia scores just 2.8/10 (size + growth runway (promoter % display-only, verify NSE SHP))"
+],
+"suggested_weight_pct": 2.5
+},
+{
+"symbol": "NMDC",
+"name": "NMDC Ltd.",
+"index": "midcap150",
+"cmp": 66.54,
+"chg_pct": 0.74,
+"composite": 7.1,
+"grade": "B",
+"coverage": 0.73,
+"coverage_penalty": 0.54,
+"frameworks": {
+"buffett": 9.32,
+"jhunjhunwala": null,
+"pabrai": 6.98,
+"kacholia": 3.11,
+"kedia": null,
+"blackrock": 9.64,
+"vanguard": 8.51,
+"damani": 7.69
+},
+"framework_notes": {
+"buffett": "ROE/margin/leverage/FCF quality",
+"jhunjhunwala": "earnings momentum vs valuation",
+"pabrai": "margin-of-safety / downside protection",
+"kacholia": "3y growth + operating leverage + size runway",
+"kedia": "size + growth runway (promoter % display-only, verify NSE SHP)",
+"blackrock": "liquidity / scale / quality stability",
+"vanguard": "profit consistency / low volatility",
+"damani": "CFO/PAT conversion + margin + valuation"
+},
+"vetoes_triggered": [],
+"veto_details": {
+"de_ratio": 0.19,
+"cfo_trend": "stable/rising"
+},
+"manual_veto_checklist": {
+"V1": "SEBI / ED / exchange action - verify on SEBI + NSE surveillance lists",
+"V2": "Promoter pledge > 50% - verify NSE shareholding pattern",
+"V4": "Qualified audit opinion - verify latest annual report",
+"V5": "Promoter stake drop > 10% in 12 months - verify shareholding history",
+"V6": "Related-party transactions - verify RPT disclosures in annual report; value siphoning via related entities destroys more Indian small/midcaps than pledges do",
+"V7": "Auditor change / resignation in last 24 months - verify NSE announcements; a resigning auditor is a fire alarm"
+},
+"integrity": {
+"flags": [],
+"sessions": 247,
+"top3_vol_share": 0.29,
+"radar_ok": true
+},
+"fundamentals": {
+"mcap_cr": 58703,
+"pe": 7.9,
+"roe_pct": 21.4,
+"op_margin_pct": 27.9,
+"de": 0.19,
+"rev_cagr3y_pct": 22.0,
+"pat_cagr3y_pct": 10.0,
+"promoter_pct": 60.8,
+"sector": "Basic Materials",
+"latest_quarter": "2026-09-30"
+},
+"technical": {
+"above_200dma": false,
+"above_50dma": false,
+"dma200_dist_pct": -16.9,
+"dd_from_52wk": -29.8,
+"ret_6m_pct": -23.4,
+"turnover_cr": 84.9,
+"ann_vol_pct": 28.3,
+"rvol20": 0.23,
+"swing_low_20": 65.72,
+"swing_high_20": 69.58,
+"atr14": 1.11
+},
+"bear_case": [
+"Weakest lens: Kacholia scores just 3.1/10 (3y growth + operating leverage + size runway)",
+"PAT compounding slower than revenue - margins are being given up to buy growth",
+"Only 73% framework coverage - jhunjhunwala, kedia could not be scored; the composite flatters what the data cannot see"
+],
+"suggested_weight_pct": 2.0
+},
+{
+"symbol": "RUBICON",
+"name": "Rubicon Research Ltd.",
+"index": "smallcap250",
+"cmp": 2141.1,
+"chg_pct": 7.1,
+"composite": 7.1,
+"grade": "B",
+"coverage": 1.0,
+"coverage_penalty": 0.0,
+"frameworks": {
+"buffett": 7.21,
+"jhunjhunwala": 8.32,
+"pabrai": 6.13,
+"kacholia": 7.47,
+"kedia": 7.3,
+"blackrock": 10.0,
+"vanguard": 4.79,
+"damani": 4.57
+},
+"framework_notes": {
+"buffett": "ROE/margin/leverage/FCF quality",
+"jhunjhunwala": "earnings momentum vs valuation",
+"pabrai": "margin-of-safety / downside protection",
+"kacholia": "3y growth + operating leverage + size runway",
+"kedia": "size + growth runway (promoter % display-only, verify NSE SHP)",
+"blackrock": "liquidity / scale / quality stability",
+"vanguard": "profit consistency / low volatility",
+"damani": "CFO/PAT conversion + margin + valuation"
+},
+"vetoes_triggered": [],
+"veto_details": {
+"de_ratio": 0.24,
+"cfo_trend": "insufficient data"
+},
+"manual_veto_checklist": {
+"V1": "SEBI / ED / exchange action - verify on SEBI + NSE surveillance lists",
+"V2": "Promoter pledge > 50% - verify NSE shareholding pattern",
+"V4": "Qualified audit opinion - verify latest annual report",
+"V5": "Promoter stake drop > 10% in 12 months - verify shareholding history",
+"V6": "Related-party transactions - verify RPT disclosures in annual report; value siphoning via related entities destroys more Indian small/midcaps than pledges do",
+"V7": "Auditor change / resignation in last 24 months - verify NSE announcements; a resigning auditor is a fire alarm"
+},
+"integrity": {
+"flags": [],
+"sessions": 245,
+"top3_vol_share": 0.33,
+"radar_ok": true
+},
+"fundamentals": {
+"mcap_cr": 32808,
+"pe": 102.6,
+"roe_pct": 31.3,
+"op_margin_pct": 21.1,
+"de": 0.24,
+"rev_cagr3y_pct": 36.6,
+"pat_cagr3y_pct": null,
+"promoter_pct": 70.5,
+"sector": "Healthcare",
+"latest_quarter": "2026-09-30"
+},
+"technical": {
+"above_200dma": true,
+"above_50dma": true,
+"dma200_dist_pct": 56.7,
+"dd_from_52wk": 0.0,
+"ret_6m_pct": 59.4,
+"turnover_cr": 40.18,
+"ann_vol_pct": 45.2,
+"rvol20": 2.91,
+"swing_low_20": 1640.0,
+"swing_high_20": 2163.0,
+"atr14": 79.1
+},
+"bear_case": [
+"Weakest lens: Damani scores just 4.6/10 (CFO/PAT conversion + margin + valuation)",
+"PE 102.6 is 3.3x the current universe median (31) - priced for perfection in this regime",
+"57% above its 200 DMA - buying here is paying for a move that already happened"
+],
+"suggested_weight_pct": 1.2
+},
+{
+"symbol": "IKS",
+"name": "Inventurus Knowledge Solutions Ltd.",
+"index": "smallcap250",
+"cmp": 1552.8,
+"chg_pct": -0.51,
+"composite": 7.07,
+"grade": "B",
+"coverage": 0.73,
+"coverage_penalty": 0.54,
+"frameworks": {
+"buffett": 9.66,
+"jhunjhunwala": null,
+"pabrai": 5.88,
+"kacholia": 7.03,
+"kedia": null,
+"blackrock": 9.61,
+"vanguard": 4.78,
+"damani": 7.23
+},
+"framework_notes": {
+"buffett": "ROE/margin/leverage/FCF quality",
+"jhunjhunwala": "earnings momentum vs valuation",
+"pabrai": "margin-of-safety / downside protection",
+"kacholia": "3y growth + operating leverage + size runway",
+"kedia": "size + growth runway (promoter % display-only, verify NSE SHP)",
+"blackrock": "liquidity / scale / quality stability",
+"vanguard": "profit consistency / low volatility",
+"damani": "CFO/PAT conversion + margin + valuation"
+},
+"vetoes_triggered": [],
+"veto_details": {
+"de_ratio": 0.27,
+"cfo_trend": "stable/rising"
+},
+"manual_veto_checklist": {
+"V1": "SEBI / ED / exchange action - verify on SEBI + NSE surveillance lists",
+"V2": "Promoter pledge > 50% - verify NSE shareholding pattern",
+"V4": "Qualified audit opinion - verify latest annual report",
+"V5": "Promoter stake drop > 10% in 12 months - verify shareholding history",
+"V6": "Related-party transactions - verify RPT disclosures in annual report; value siphoning via related entities destroys more Indian small/midcaps than pledges do",
+"V7": "Auditor change / resignation in last 24 months - verify NSE announcements; a resigning auditor is a fire alarm"
+},
+"integrity": {
+"flags": [],
+"sessions": 246,
+"top3_vol_share": 0.33,
+"radar_ok": true
+},
+"fundamentals": {
+"mcap_cr": 26573,
+"pe": 33.8,
+"roe_pct": 28.2,
+"op_margin_pct": 25.6,
+"de": 0.27,
+"rev_cagr3y_pct": 45.8,
+"pat_cagr3y_pct": 33.2,
+"promoter_pct": 73.2,
+"sector": "Healthcare",
+"latest_quarter": "2026-09-30"
+},
+"technical": {
+"above_200dma": false,
+"above_50dma": false,
+"dma200_dist_pct": -6.2,
+"dd_from_52wk": -19.9,
+"ret_6m_pct": -5.4,
+"turnover_cr": 25.24,
+"ann_vol_pct": 34.8,
+"rvol20": 0.28,
+"swing_low_20": 1545.2,
+"swing_high_20": 1676.9,
+"atr14": 47.29
+},
+"bear_case": [
+"Weakest lens: Vanguard scores just 4.8/10 (profit consistency / low volatility)",
+"PAT compounding slower than revenue - margins are being given up to buy growth",
+"Only 73% framework coverage - jhunjhunwala, kedia could not be scored; the composite flatters what the data cannot see"
+],
+"suggested_weight_pct": 1.6
+}
+]
+}
