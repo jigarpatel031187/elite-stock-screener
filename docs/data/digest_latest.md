@@ -1,13 +1,13 @@
-### Deep-Dive Queue — 2026-12-23
+### Deep-Dive Queue — 2026-12-24
 
 **🟢 NEW in Lane 1 (volume-confirmed today)** — run these deep-dives first:
-- **SCI** (Shipping Corporation of India Ltd.) — B 7.06, RVol 48.61x, ₹206.31 (+0.9%) [worksheet ready in queue_latest.json]
+- **ECLERX** (eClerx Services Ltd.) — B 7.12, RVol 2.22x, ₹1605.6 (+2.0%) [worksheet ready in queue_latest.json]
 
-**🟡 New to Lane 2 (watching for volume):** ACE, BLS, HONASA
+**🟡 New to Lane 2 (watching for volume):** ENGINERSIN
 
-**⚪ Left Lane 1** (composite fell below bar, vetoed, or volume no longer confirming): ACE, BLS, CUB, HONASA
+**⚪ Left Lane 1** (composite fell below bar, vetoed, or volume no longer confirming): ENGINERSIN, PRIVISCL
 
-Current queue: Lane 1 = 4, Lane 2 = 20.
+Current queue: Lane 1 = 3, Lane 2 = 20.
 A queue entry is an invitation to run the ACE deep-dive, never a buy signal.
 
 _Auto-updated by the Elite Screener pipeline. Full worksheets: `docs/data/queue_latest.json` -> each candidate's `ace_worksheet`._
